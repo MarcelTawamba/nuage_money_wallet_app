@@ -8,9 +8,11 @@ import {
   getUserCurrencies,
   getUserCurrency,
   getUserExchangeRates
-} from 'util/rehive';
-import { useSelector } from 'react-redux';
-import { authUserSelector } from 'redux/auth/selectors';
+} from '../utils/rehive'; // Updated import path
+// TODO: Redux selectors are web-specific. Consider passing user as props or
+// implementing a shared context/state management solution for cross-platform use.
+// import { useSelector } from 'react-redux';
+// import { authUserSelector } from 'redux/auth/selectors';
 import { useState, useEffect, useRef } from 'react';
 
 /**
@@ -26,7 +28,8 @@ import { useState, useEffect, useRef } from 'react';
  * @param {object} options - Additional React Query options
  */
 export function useKYCLink(redirectUrl, enabled = true, options = {}) {
-  const user = useSelector(authUserSelector);
+  // TODO: Replace with shared user context or pass as props
+  const user = { id: 'mockUserId', groups: [{ name: 'user' }] }; // useSelector(authUserSelector);
   const userId = user?.id;
   const isBusinessUser = user?.groups?.[0]?.name === 'business';
 
@@ -152,7 +155,8 @@ export function useKYCLink(redirectUrl, enabled = true, options = {}) {
 }
 
 export function useBridgeCryptoDepositAddress(currencyCode, accountCurrency, chain, enabled = true, options = {}) {
-  const user = useSelector(authUserSelector);
+  // TODO: Replace with shared user context or pass as props
+  const user = { id: 'mockUserId' }; // useSelector(authUserSelector);
   const userId = user?.id;
 
   const queryResult = useQuery(
@@ -173,7 +177,8 @@ export function useBridgeCryptoDepositAddress(currencyCode, accountCurrency, cha
 
 // Virtual Accounts hooks
 export function useUserVirtualAccounts(enabled = false, options = {}) {
-  const user = useSelector(authUserSelector);
+  // TODO: Replace with shared user context or pass as props
+  const user = { id: 'mockUserId' }; // useSelector(authUserSelector);
   const userId = user?.id;
 
   return useQuery(
@@ -198,7 +203,8 @@ export function useCreateVirtualAccount(options = {}) {
 }
 
 export function useUserVirtualAccount(identifier, enabled = true, options = {}) {
-  const user = useSelector(authUserSelector);
+  // TODO: Replace with shared user context or pass as props
+  const user = { id: 'mockUserId' }; // useSelector(authUserSelector);
   const userId = user?.id;
 
   return useQuery(
@@ -214,7 +220,8 @@ export function useUserVirtualAccount(identifier, enabled = true, options = {}) 
 }
 
 export function useUserCurrencies(enabled = true, options = {}) {
-  const user = useSelector(authUserSelector);
+  // TODO: Replace with shared user context or pass as props
+  const user = { id: 'mockUserId' }; // useSelector(authUserSelector);
   const userId = user?.id;
 
   return useQuery(
@@ -230,7 +237,8 @@ export function useUserCurrencies(enabled = true, options = {}) {
 }
 
 export function useUserCurrency(currencyCode, enabled = true, options = {}) {
-  const user = useSelector(authUserSelector);
+  // TODO: Replace with shared user context or pass as props
+  const user = { id: 'mockUserId' }; // useSelector(authUserSelector);
   const userId = user?.id;
 
   return useQuery(
@@ -246,7 +254,8 @@ export function useUserCurrency(currencyCode, enabled = true, options = {}) {
 }
 
 export function useUserExchangeRates(from, to, enabled = true, options = {}) {
-  const user = useSelector(authUserSelector);
+  // TODO: Replace with shared user context or pass as props
+  const user = { id: 'mockUserId' }; // useSelector(authUserSelector);
   const userId = user?.id;
 
   return useQuery(
@@ -260,4 +269,4 @@ export function useUserExchangeRates(from, to, enabled = true, options = {}) {
       ...options,
     }
   );
-} 
+}

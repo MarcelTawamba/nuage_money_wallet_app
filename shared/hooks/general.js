@@ -1,8 +1,10 @@
 import moment from 'moment';
 import { useRef, useEffect, useState } from 'react';
-import { useSelector } from 'react-redux';
-import { currentCompanySelector, authUserSelector } from 'redux/auth/selectors';
-import { formatTime } from 'util/general';
+// TODO: Redux selectors are web-specific. Consider passing user and company as props or
+// implementing a shared context/state management solution for cross-platform use.
+// import { useSelector } from 'react-redux';
+// import { currentCompanySelector, authUserSelector } from 'redux/auth/selectors';
+import { formatTime } from '../utils/general';
 
 export function useTraceUpdate(props) {
   const prev = useRef(props);
@@ -45,8 +47,9 @@ export function useDismissed(id) {
   //   context: { user, company },
   // } = useRehiveContext();
 
-  const company = useSelector(currentCompanySelector);
-  const user = useSelector(authUserSelector);
+  // TODO: Replace with shared user/company context or pass as props
+  const company = { id: 'mockCompanyId' }; // useSelector(currentCompanySelector);
+  const user = { id: 'mockUserId' }; // useSelector(authUserSelector);
 
   const [dismissed, setDismissed] = useState({});
   const [loading, setLoading] = useState(true);

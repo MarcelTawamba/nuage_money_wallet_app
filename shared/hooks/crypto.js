@@ -1,4 +1,4 @@
-import { getStellarAssets, getCryptoUser, getCryptoCompany } from 'util/rehive';
+import { getStellarAssets, getCryptoUser, getCryptoCompany } from '../utils/rehive'; // Updated import path
 import { useMemo, useEffect } from 'react';
 import { useQueries, useQueryClient } from 'react-query';
 
