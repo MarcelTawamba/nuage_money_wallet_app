@@ -23,10 +23,7 @@ const envPrefix = ['VITE_', 'REACT_APP_', 'NODE_ENV', 'VERSION'];
 // https://vitejs.dev/config/
 export default defineConfig({
   plugins: [
-    react({
-      // This is needed to support JSX in .js files
-      include: "**/*.js",
-    }),
+    react(),
     svgr(),
     tsconfigPaths(),
   ],
