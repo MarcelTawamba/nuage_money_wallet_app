@@ -1,5 +1,5 @@
 import { useEffect, useState, useCallback } from 'react';
-import { useGetProfile } from 'hooks/rehive';
+import { useGetProfile } from './rehive'; // Updated import path
 
 export function useMfaSuccess({ tempAuth, setTempAuth, onSuccess }) {
   const [mfaStepCompleted, setMfaStepCompleted] = useState(false);
