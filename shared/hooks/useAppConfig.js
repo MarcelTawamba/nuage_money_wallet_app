@@ -1,9 +1,11 @@
 import React from 'react';
 import { useQuery, useQueryClient } from 'react-query';
-import { getCompanyAppConfig, getUserAppConfig } from 'util/rehive';
-import { useSelector } from 'react-redux';
-import { currentCompanySelector } from 'redux/auth/selectors';
-import { configActionsSelector } from 'redux/rehive/selectors';
+import { getCompanyAppConfig, getUserAppConfig } from '../utils/rehive'; // Updated import path
+// TODO: Redux selectors are web-specific. Consider passing company/user as props or
+// implementing a shared context/state management solution for cross-platform use.
+// import { useSelector } from 'react-redux';
+// import { currentCompanySelector } from 'redux/auth/selectors';
+// import { configActionsSelector } from 'redux/rehive/selectors';
 
 /**
  * React Query hook to fetch company app configuration
@@ -116,7 +118,8 @@ export function useAppConfig(companyId, enabled = true) {
  * @returns {object} App configuration for current company
  */
 export function useCurrentCompanyAppConfig() {
-  const currentCompany = useSelector(currentCompanySelector);
+  // TODO: Replace with shared company context or pass as props
+  const currentCompany = { id: 'mockCompanyId' }; // useSelector(currentCompanySelector);
   return useAppConfig(currentCompany?.id, !!currentCompany?.id);
 }
 
@@ -127,7 +130,8 @@ export function useCurrentCompanyAppConfig() {
  * @returns {object} Specific section of the configuration
  */
 export function useAppConfigSection(section, companyId) {
-  const currentCompany = useSelector(currentCompanySelector);
+  // TODO: Replace with shared company context or pass as props
+  const currentCompany = { id: 'mockCompanyId' }; // useSelector(currentCompanySelector);
   const targetCompanyId = companyId || currentCompany?.id;
   
   const { data: config, ...rest } = useAppConfig(targetCompanyId, !!targetCompanyId);
@@ -158,7 +162,8 @@ export const useCheckoutConfig = (companyId) => useAppConfigSection('checkout', 
  */
 export function useWithdrawSubtypeConfig(companyId, currencyCode) {
   // Use the same Redux-based actions config that other parts of the app use
-  const reduxActionsConfig = useSelector(configActionsSelector);
+  // TODO: Replace with shared config or pass as props
+  const reduxActionsConfig = {}; // useSelector(configActionsSelector);
   
   const config = React.useMemo(() => {
     if (!reduxActionsConfig) {
@@ -210,7 +215,7 @@ export function useWithdrawSubtypeConfig(companyId, currencyCode) {
       isLoading: false,
       config: withdrawConfig,
     };
-  }, [reduxActionsConfig, currencyCode]);
+  }, [/* reduxActionsConfig, */ currencyCode]); // reduxActionsConfig removed from dependencies
   
   return config;
 }
