@@ -1,5 +1,5 @@
 import { useQuery } from 'react-query';
-import { fetchCurrencyDetail } from 'util/rehive';
+import { fetchCurrencyDetail } from 'shared/utils/rehive';
 
 export function useFetchCurrencyDetails(
   accountRef,

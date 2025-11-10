@@ -1,5 +1,5 @@
 import { useQuery } from 'react-query';
-import { getAddresses } from 'util/rehive';
+import { getAddresses } from 'shared/utils/rehive';
 
 export function useAddressesFetch(key = '', enabled = true) {
   const queryResult = useQuery(

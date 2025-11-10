@@ -1,5 +1,5 @@
 import { useQuery } from 'react-query';
-import { getBusinessServiceSettings, getManagerSellers } from 'util/rehive';
+import { getBusinessServiceSettings, getManagerSellers } from 'shared/utils/rehive';
 
 export function useBusinessSettings(key = '', enabled = true) {
   const queryResult = useQuery(

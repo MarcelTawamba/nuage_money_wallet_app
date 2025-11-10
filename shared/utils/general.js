@@ -158,13 +158,13 @@ export const snakeString = string => {
   const baseString = string
     ?.toLowerCase()
     .replace(/ /g, '_')
-    .replace(/[^\w\s]/gi, '') ?? '';
+    .replace(/[^\\w\s]/gi, '') ?? '';
   const randomSuffix = Math.floor(Math.random() * 10000).toString().padStart(4, '0');
   return baseString + '_' + randomSuffix;
 };
 
 export const toTitleCase = str => {
-  return str.replace(/\w\S*/g, function (txt) {
+  return str.replace(/\\w\\S*/g, function (txt) {
     return txt.charAt(0).toUpperCase() + txt.substr(1).toLowerCase();
   });
 };
@@ -498,7 +498,7 @@ export const concatCryptoAccountNoName = (account, multiline) => {
   return value;
 };
 
-export const safe = (item, field, value = '') =>
+export const safe = (item, field, value = '') =
   item && item[field] ? item[field] : value;
 
 export const bounds = (value, min, max) => Math.min(max, Math.max(min, value));
@@ -655,7 +655,7 @@ export function scientificToDecimal(num) {
   //remove the sign
   num = Math.abs(num);
   //if the number is in scientific notation remove it
-  if (/\d+\.?\d*e[+-]*\d+/i.test(num)) {
+  if (/\\d+\\.?\\d*e[+-]*\\d+/i.test(num)) {
     var zero = '0',
       parts = String(num).toLowerCase().split('e'), //split into coeff and exponent
       e = parts.pop(), //store the exponential part
@@ -781,7 +781,7 @@ export function formatOutputValue(value, variant, item = {}) {
 export function formatVoucherCode(code, separator = '-') {
   if (code.match(/-/)) return code;
 
-  var parts = code.match(/[\s\S]{1,4}/g) || [];
+  var parts = code.match(/[\\s\\S]{1,4}/g) || [];
 
   return parts.join(separator);
 }
@@ -845,7 +845,7 @@ export function searchToObj(search = '') {
           .replace(/"/g, '\\"')
           .replace(/&/g, '","')
           .replace(/=/g, '":"') +
-        '"}',
+        '"}'
     );
   } catch (e) {
     return {};
@@ -936,7 +936,7 @@ export function shiftToStart(array, field, value) {
   }
   array.unshift(array.splice(index, 1)[0]);
   return array;
-}
+};
 
 export function uuidv4() {
   return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function (c) {
@@ -1120,4 +1120,3 @@ const valueColors = {
 export function statusToColor(status) {
   return valueColors?.[status] ?? 'font';
 }
-

@@ -13416,7 +13416,7 @@ regjsparser@^0.13.0:
   dependencies:
     jsesc "~3.1.0"
 
-rehive@^2.1.1:
+rehive@^2.1.1, rehive@^5.0.0:
   version "2.1.1"
   resolved "https://registry.npmjs.org/rehive/-/rehive-2.1.1.tgz"
   integrity sha512-saG+nIczCnV9iYKt5S+v+thNUuyv4InhvJNLmyWTbUNSPc2md/pmOVYVunCcSxiXiGjHcVZ1EtnLusjxu+HCAQ==
