@@ -4,7 +4,7 @@ import {
   getTier,
   getTierRequirementSets,
   getTiers,
-} from 'util/rehive';
+} from '../utils/rehive'; // Updated import path
 
 const STALE_TIME = 60000 * 10;
 

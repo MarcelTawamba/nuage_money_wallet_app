@@ -1,6 +1,6 @@
 import { useQuery, useMutation, useQueryClient } from 'react-query';
 import { useEffect } from 'react';
-import { getStatements, getStatement, createStatement, deleteStatement } from 'util/rehive';
+import { getStatements, getStatement, createStatement, deleteStatement } from '../utils/rehive'; // Updated import path
 
 const STALE_TIME = 60000 * 10; // 10 minutes
 const POLL_INTERVAL = 1000; // 1 second polling
