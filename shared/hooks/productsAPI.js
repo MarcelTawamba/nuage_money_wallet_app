@@ -1,6 +1,6 @@
-import { paramsToSearch } from 'util/general';
+import { paramsToSearch } from '../utils/general'; // Updated import path
 import { useQueries } from 'react-query';
-import { getProducts } from 'util/rehive';
+import { getProducts } from '../utils/rehive'; // Updated import path
 
 export const useAvailableCurrenciesForProducts = (
   primaryCurrencies,
