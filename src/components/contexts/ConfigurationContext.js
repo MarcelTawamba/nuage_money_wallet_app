@@ -73,7 +73,7 @@ function ConfigurationProvider({ children }) {
 
   async function fetchConfig({ domain }) {
     setCompanyDataLoading(true);
-    const resp = await getCompanyByDomain(domain);
+    const resp = await getCompanyByID(defaultConfig.company);
 
     if (!resp?.id) {
       setCompanyDataLoading(false);

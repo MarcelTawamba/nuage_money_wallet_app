@@ -51,7 +51,7 @@ yarn start
 yarn dev
 ```
 
-The application will start on `http://localhost:5173` (Vite default port).
+The application will start on `http://localhost:3000` (Vite default port).
 
 ### Build for Production
 
