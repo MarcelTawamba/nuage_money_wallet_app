@@ -4,7 +4,7 @@ import {
   getOrderItems,
   getOrderPayments,
   getOrderRefunds,
-} from 'screens/orders/util/rehive';
+} from '../utils/rehive'; // Updated import path
 
 export function useGetOrder(sellerId, orderId, enabled = true) {
   const queryResult = useQuery(

@@ -1,5 +1,5 @@
 import { useQuery } from 'react-query';
-import { getDocuments, getDocumentTypes } from 'util/rehive';
+import { getDocuments, getDocumentTypes } from '../utils/rehive'; // Updated import path
 
 const STALE_TIME = 60000 * 10;
 
