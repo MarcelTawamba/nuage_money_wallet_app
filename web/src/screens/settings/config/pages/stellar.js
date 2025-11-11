@@ -1,4 +1,4 @@
-import { concatCryptoAccount, concatCryptoAccountNoName } from 'util/general';
+import { concatCryptoAccount, concatCryptoAccountNoName } from '@nuage/shared/utils/general';
 import { statusText } from 'screens/settings/util';
 import { EMPTY_STELLAR_MAINNET, EMPTY_STELLAR_TESTNET } from 'config/empty';
 
@@ -6,7 +6,7 @@ import {
   updateItem,
   deleteItem,
   getStellarKnownPublicAddresses,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import FormList from 'screens/settings/components/FormList';
 
 function mapDefaultValues(values) {

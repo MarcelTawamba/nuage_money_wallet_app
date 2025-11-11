@@ -9,12 +9,12 @@ import ExpiredTimerQuote from 'screens/checkout/components/ExpiredTimerQuote';
 import Text from 'components/outputs/Text';
 import { currentSessionsSelector } from 'redux/auth/selectors';
 import { useSelector } from 'react-redux';
-import { initWithoutToken, initWithToken } from 'util/rehive';
+import { initWithoutToken, initWithToken } from '@nuage/shared/utils/rehive';
 import {
   formatDivisibility,
   formatAmountString,
   formatDecimals,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 
 export default function CustomProcessorPending(props) {
   const { context, company, onNext } = props;

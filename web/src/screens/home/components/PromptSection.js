@@ -1,16 +1,16 @@
 import React, { useState, useEffect, useRef } from 'react';
 import Skeleton from '@material-ui/lab/Skeleton';
 import PromptCard from './PromptCard';
-import { getBankAccounts, getAddresses, getTiers } from 'util/rehive';
+import { getBankAccounts, getAddresses, getTiers } from '@nuage/shared/utils/rehive';
 import { max } from 'lodash';
 import { View } from 'components/layout/View';
 import Text from 'components/outputs/Text';
 import { useRehiveContext, useRehiveMethods } from 'contexts';
 import { validateTierAndReqCompletion } from 'screens/onboarding/util/tierCompletion';
-import { useDocumentsFetch } from 'hooks/documentAPI';
-import { useAddressesFetch } from 'hooks/addressAPI';
-import { useFetchMultiTierRequirementSets } from 'hooks/tierRequirementAPI';
-import { useFetchDocumentTypes } from 'hooks/documentAPI';
+import { useDocumentsFetch } from '@nuage/shared/hooks/documentAPI';
+import { useAddressesFetch } from '@nuage/shared/hooks/addressAPI';
+import { useFetchMultiTierRequirementSets } from '@nuage/shared/hooks/tierRequirementAPI';
+import { useFetchDocumentTypes } from '@nuage/shared/hooks/documentAPI';
 import { getTierConfiguration } from 'screens/onboarding/config';
 import Image from './images';
 

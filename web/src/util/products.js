@@ -1,4 +1,4 @@
-import { formatAmountString, displayFormatDivisibility } from 'util/general';
+import { formatAmountString, displayFormatDivisibility } from '@nuage/shared/utils/general';
 
 /**
  * Formats the variants of a product into a readable string

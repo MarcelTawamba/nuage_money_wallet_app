@@ -11,7 +11,7 @@ import { Button } from 'components/inputs/Button';
 import { useForm } from 'react-hook-form';
 import { useToast } from 'components/contexts/ToastContext';
 import { useHistory } from 'react-router-dom';
-import { formatDivisibility, multiplyDivisibility } from 'util/general';
+import { formatDivisibility, multiplyDivisibility } from '@nuage/shared/utils/general';
 
 import CurrencySelect from './CurrencySelect';
 import DropdownSelector from 'components/inputs/DropdownSelector';
@@ -28,7 +28,7 @@ import {
   getSEP24Transaction,
   getBankAccounts,
   getStellarCompany,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import Text from 'components/outputs/Text';
 
 const defaultValues = {

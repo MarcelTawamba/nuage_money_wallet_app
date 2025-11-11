@@ -5,13 +5,13 @@ import { makeStyles } from '@material-ui/core/styles';
 
 import { ResponsiveLine } from '@nivo/line';
 import Text from 'components/outputs/Text';
-import { getMetrics, getMetricPoints } from 'util/rehive';
+import { getMetrics, getMetricPoints } from '@nuage/shared/utils/rehive';
 import { userProfileSelector } from 'redux/rehive/selectors';
 import { useSelector } from 'react-redux';
 import Spinner from 'components/outputs/Spinner';
 import { useTheme } from 'components/app/context';
 import { formatAmountString, formatConvAmount } from 'util/rates';
-import { formatTime } from 'util/general';
+import { formatTime } from '@nuage/shared/utils/general';
 import { useBusiness } from 'contexts';
 // import Header from 'components/layouts/Screen/Header';
 

@@ -5,7 +5,7 @@ import CircularProgress from '@material-ui/core/CircularProgress';
 import Tooltip from '@material-ui/core/Tooltip';
 import { View } from 'components/layout/View';
 import Icon from 'components/outputs/Icon';
-import useI18Language from 'hooks/useI18Language';
+import useI18Language from '@nuage/shared/hooks/useI18Language';
 
 export default function IconButton(props) {
   let {

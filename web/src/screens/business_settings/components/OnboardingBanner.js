@@ -8,14 +8,11 @@ import {
   getBusinesses,
   getDocuments,
   getBankAccounts,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import { BusinessConfig } from '../config';
 import { UserConfig } from '../config';
 import { useHistory } from 'react-router-dom';
 import { withStyles, makeStyles } from '@material-ui/core/styles';
-import Text from 'components/outputs/Text';
-import LinearProgress from '@material-ui/core/LinearProgress';
-import Skeleton from '@material-ui/lab/Skeleton';
 import Icon from 'components/outputs/NewIcon';
 
 export default function OnboardingBanner(props) {

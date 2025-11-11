@@ -2,7 +2,7 @@
 import React, { useEffect } from 'react';
 import { View } from 'components/layout/View';
 import { useQuery } from 'react-query';
-import { getTransactions } from 'util/rehive';
+import { getTransactions } from '@nuage/shared/utils/rehive';
 import { useTheme } from 'components/app/context';
 import PaymentPending from 'components/outputs/PaymentPending';
 

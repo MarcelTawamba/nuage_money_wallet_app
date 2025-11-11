@@ -7,7 +7,7 @@ import Screen from 'components/layouts/Screen';
 import screenConfig from './config';
 
 import { useBusiness } from 'contexts';
-import { editBusinessUser } from 'util/rehive';
+import { editBusinessUser } from '@nuage/shared/utils/rehive';
 
 export default function TeamContainer(props) {
   const { business } = useBusiness();

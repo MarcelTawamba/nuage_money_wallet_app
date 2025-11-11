@@ -1,5 +1,5 @@
 import { useQuery } from 'react-query';
-import { getBusinessServiceSettings, getManagerSellers } from 'shared/utils/rehive';
+import { getBusinessServiceSettings, getManagerSellers } from '@nuage/shared/utils/rehive';
 
 export function useBusinessSettings(key = '', enabled = true) {
   const queryResult = useQuery(

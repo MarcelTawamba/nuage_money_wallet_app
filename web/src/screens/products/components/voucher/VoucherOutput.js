@@ -4,7 +4,7 @@ import Text from 'components/outputs/Text';
 import QR from 'components/outputs/QR';
 import { View } from 'components/layout/View';
 import IconButton from 'components/inputs/IconButton';
-import { copyToClipboard } from 'util/general';
+import { copyToClipboard } from '@nuage/shared/utils/general';
 import { useToast } from 'components/contexts/ToastContext';
 import FileCopyIcon from '@material-ui/icons/FileCopy';
 import CheckIcon from '@material-ui/icons/Check';

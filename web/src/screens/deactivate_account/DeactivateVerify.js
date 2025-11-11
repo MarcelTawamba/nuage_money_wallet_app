@@ -4,7 +4,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { Button } from 'components/inputs/Button';
 import { View } from 'components/layout/View';
 import ErrorOutput from 'components/outputs/Error';
-import { paramsToObj } from 'util/general';
+import { paramsToObj } from '@nuage/shared/utils/general';
 import * as _inputs from 'config/inputs';
 import Text from 'components/outputs/Text';
 import Logo from 'components/rehive/Logo';
@@ -12,7 +12,7 @@ import {
   getPublicCompany,
   getCompanyAppConfig,
   makeDeactivateRequestVerify,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import { SplashScreen } from 'components/rehive/SplashScreen';
 import { Checkbox, makeStyles } from '@material-ui/core';
 import { useTheme, ThemeProvider } from 'components/app/context';

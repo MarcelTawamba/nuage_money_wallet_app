@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 
 import SendForm from './SendForm';
-import { getStellarKnownPublicAddresses } from 'util/rehive';
+import { getStellarKnownPublicAddresses } from '@nuage/shared/utils/rehive';
 import { checkIfStellar } from 'util/crypto';
 
 export default function SendFormContainer(props) {

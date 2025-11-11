@@ -982,7 +982,7 @@ import {
   useAuthConfig,
   useActionPermission,
   useMenuItemVisibility 
-} from 'hooks/useAppConfig';
+} from '@nuage/shared/hooks/useAppConfig';
 
 function MyComponent({ currency, userGroup, accountId }) {
   // Get full app configuration
@@ -1093,7 +1093,7 @@ import {
   useMenuConfig,
   useBusinessConfig,
   useMenuItemVisibility 
-} from 'hooks/useAppConfig';
+} from '@nuage/shared/hooks/useAppConfig';
 
 function AppFeatures() {
   // Get specific configuration sections

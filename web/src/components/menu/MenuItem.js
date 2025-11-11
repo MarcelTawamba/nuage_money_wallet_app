@@ -6,7 +6,7 @@ import SubMenuItem from './SubMenuItem';
 import makeStyles from '@material-ui/styles/makeStyles';
 import Hover from 'components/layout/Hover';
 import Icon from 'components/rehive/Icon';
-import { standardizeString, reservedPages } from 'util/general';
+import { standardizeString, reservedPages } from '@nuage/shared/utils/general';
 import MenuItemFocus from './MenuItemFocus';
 
 export default function MenuItem(props) {

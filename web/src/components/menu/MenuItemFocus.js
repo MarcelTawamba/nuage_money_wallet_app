@@ -6,7 +6,7 @@ import SubMenuItem from './SubMenuItem';
 import makeStyles from '@material-ui/styles/makeStyles';
 import Hover from 'components/layout/Hover';
 import Icon from 'components/rehive/Icon';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 
 const MenuItemFocus = props => {
   const classes = useStyles();

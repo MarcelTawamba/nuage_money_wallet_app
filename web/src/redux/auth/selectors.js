@@ -1,7 +1,7 @@
 import { createSelector } from 'reselect';
 
 import { get, reverse, sortBy } from 'lodash';
-import { arrayToObject } from 'util/general';
+import { arrayToObject } from '@nuage/shared/utils/general';
 // import { rehiveStateSelector } from '../rehive/selectors';// TODO: public company fetch to auth redux
 
 export const authStateSelector = state => state.auth;

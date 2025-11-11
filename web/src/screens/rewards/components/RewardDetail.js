@@ -1,7 +1,7 @@
 import React from 'react';
 import moment from 'moment';
 import IconLabelButton from 'components/inputs/IconLabelButton';
-import { displayFormatDivisibility, standardizeString } from 'util/general';
+import { displayFormatDivisibility, standardizeString } from '@nuage/shared/utils/general';
 import { View } from 'components/layout/View';
 import PlaceholderImage from 'screens/rewards/components/PlaceholderImage';
 import Text from 'components/outputs/Text';

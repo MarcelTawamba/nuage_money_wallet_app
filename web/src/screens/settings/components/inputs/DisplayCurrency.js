@@ -3,14 +3,14 @@ import { makeStyles } from '@material-ui/core/styles';
 import TextField from '@material-ui/core/TextField';
 import Autocomplete from '@material-ui/lab/Autocomplete';
 import { Controller } from 'react-hook-form';
-import { getConversionCurrencies } from 'util/rehive';
+import { getConversionCurrencies } from '@nuage/shared/utils/rehive';
 import { useEffect } from 'react';
 import { Box } from '@material-ui/core';
 import { View } from 'components/layout/View';
 import Text from 'components/outputs/Text';
 import CurrencyBadge from 'screens/accounts/components/currency/CurrencyBadge';
-import { getCurrencyCode } from 'util/general';
-import useI18Language from 'hooks/useI18Language';
+import { getCurrencyCode } from '@nuage/shared/utils/general';
+import useI18Language from '@nuage/shared/hooks/useI18Language';
 import { useSelector, useDispatch } from 'react-redux';
 import { SET_CONVERSION_CURRENCIES } from 'redux/rehive/reducer';
 

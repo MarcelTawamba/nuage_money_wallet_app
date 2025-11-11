@@ -1,7 +1,7 @@
 /* eslint-disable react-hooks/exhaustive-deps */
 import React, { useState, useEffect, useMemo } from 'react';
 import { trackFlow } from 'util/tracking';
-import { convertToFormData } from 'util/methods';
+import { convertToFormData } from '@nuage/shared/utils/methods';
 import { useSelector, useDispatch } from 'react-redux';
 import {
   displayCurrencySelector,
@@ -41,9 +41,9 @@ import {
   deleteBusinessCategory,
   getBusinessCategories,
   getProfile,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import { createSeller, getSellers } from 'screens/products_admin/util/rehive';
-import { snakeString } from 'util/general';
+import { snakeString } from '@nuage/shared/utils/general';
 import { useTheme } from 'components/app/context';
 import {
   BusinessConfig,
@@ -65,8 +65,8 @@ import { updateUserProfile } from 'redux/auth/actions';
 import { configSettingsSelector } from 'redux/rehive/selectors';
 import { useQuery } from 'react-query';
 import { useBusiness, useRehiveContext, useRehiveMethods } from 'contexts';
-import { useFetchMultiTierRequirementSets } from 'hooks/tierRequirementAPI';
-import { useFetchDocumentTypes } from 'hooks/documentAPI';
+import { useFetchMultiTierRequirementSets } from '@nuage/shared/hooks/tierRequirementAPI';
+import { useFetchDocumentTypes } from '@nuage/shared/hooks/documentAPI';
 
 export default function CombinedOnboarding(props) {
   const { colors } = useTheme();

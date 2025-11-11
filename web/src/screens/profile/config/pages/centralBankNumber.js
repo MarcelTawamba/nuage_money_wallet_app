@@ -1,5 +1,5 @@
 import { EMPTY_PROFILE } from 'config/empty';
-import { updateItem } from 'util/rehive';
+import { updateItem } from '@nuage/shared/utils/rehive';
 
 function mapDefaultValues(values) {
   return values;

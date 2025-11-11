@@ -6,8 +6,8 @@ import {
   getPaymentRequests,
   getReceivedPaymentRequests,
   getNextPaymentRequests,
-} from 'util/rehive';
-import { copyToClipboard } from 'util/general';
+} from '@nuage/shared/utils/rehive';
+import { copyToClipboard } from '@nuage/shared/utils/general';
 import { useToast } from 'components/contexts/ToastContext';
 import { calculateRate } from 'util/rates';
 import PageTitle from 'components/layout/page/PageTitle';

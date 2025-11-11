@@ -2,8 +2,8 @@ import React from 'react';
 import { get } from 'lodash';
 import makeStyles from '@material-ui/styles/makeStyles';
 import Text from 'components/outputs/Text';
-import { formatAmountString, addCommas } from 'util/general';
-import { objectToArray } from 'util/general';
+import { formatAmountString, addCommas } from '@nuage/shared/utils/general';
+import { objectToArray } from '@nuage/shared/utils/general';
 import EmptyListMessage from '../lists/EmptyListMessage';
 
 function calculateInvoiceTotal(items) {

@@ -7,8 +7,8 @@ import IconButton from 'components/inputs/IconButton';
 import DownloadIcon from '@material-ui/icons/SaveAltOutlined';
 import DeleteIcon from '@material-ui/icons/Delete';
 import { Chip } from '@material-ui/core';
-import { useStatementFetch, useDeleteStatement } from 'hooks/statementAPI';
-import useI18Language from 'hooks/useI18Language';
+import { useStatementFetch, useDeleteStatement } from '@nuage/shared/hooks/statementAPI';
+import useI18Language from '@nuage/shared/hooks/useI18Language';
 
 const StatementListItem = ({ item, wallet }) => {
   const classes = useStyles();

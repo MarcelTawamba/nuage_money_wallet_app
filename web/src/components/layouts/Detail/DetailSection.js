@@ -2,7 +2,7 @@ import React from 'react';
 import { get } from 'lodash';
 
 import { makeStyles, useTheme as useMuiTheme } from '@material-ui/core/styles';
-import { standardizeString, formatOutputValue, isOdd } from 'util/general';
+import { standardizeString, formatOutputValue, isOdd } from '@nuage/shared/utils/general';
 import OutputList from 'components/lists/OutputList';
 import Output from 'components/outputs/Output';
 import { useMediaQuery } from '@material-ui/core';

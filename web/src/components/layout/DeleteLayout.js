@@ -1,10 +1,10 @@
 import React, { useState, useRef } from 'react';
 
-import { deleteItem } from 'util/rehive';
+import { deleteItem } from '@nuage/shared/utils/rehive';
 import { View } from './View';
 import Text from 'components/outputs/Text';
 import { Button } from 'components/inputs/Button';
-import { getValue } from 'util/general';
+import { getValue } from '@nuage/shared/utils/general';
 
 export default function DeleteLayout(props) {
   const { type, item = {}, onCancel, onSuccess, showToast } = props;

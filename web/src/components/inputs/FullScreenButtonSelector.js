@@ -1,7 +1,7 @@
 import React from 'react';
 import { makeStyles } from '@material-ui/core';
 import { Link } from 'react-router-dom';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 import Text from 'components/outputs/Text';
 import PoSPlaceholderImage from 'screens/pos/components/images/PoSPlaceholderImages';
 import { View } from 'components/layout/View';

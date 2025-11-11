@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { useHistory } from 'react-router-dom';
 import { MuiThemeProvider, createTheme } from '@material-ui/core/styles';
 
-import { safeParams } from 'util/general';
+import { safeParams } from '@nuage/shared/utils/general';
 import ErrorOutput from 'components/outputs/Error';
 import { SplashScreen } from 'components/rehive/SplashScreen';
 
@@ -14,7 +14,7 @@ import CustomCheckoutPage from './pages/CustomCheckoutPage';
 import InvoiceDetails from './pages/InvoiceDetails';
 import { useMachine } from '@xstate/react';
 import { checkoutMachine } from './config/machines';
-import { getPaymentRequest, getPublicCompany } from 'util/rehive';
+import { getPaymentRequest, getPublicCompany } from '@nuage/shared/utils/rehive';
 import { ThemeContext } from 'components/app/context';
 import defaultColors from 'config/config/defaults/colors.json';
 import { useQuery } from 'react-query';

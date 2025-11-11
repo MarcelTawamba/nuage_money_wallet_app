@@ -1,7 +1,7 @@
 import React from 'react';
 import Typography from '@material-ui/core/Typography';
 
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 import { useTheme } from '../app/context';
 import Tooltip from '@material-ui/core/Tooltip';
 import { useLanguage } from 'components/contexts/LanguageContext';

@@ -1,6 +1,6 @@
 import React from 'react';
 import { makeStyles } from '@material-ui/core/styles';
-import { hexToRgb, standardizeString } from 'util/general';
+import { hexToRgb, standardizeString } from '@nuage/shared/utils/general';
 import Text from 'components/outputs/Text';
 
 const useStyles = makeStyles(theme => ({

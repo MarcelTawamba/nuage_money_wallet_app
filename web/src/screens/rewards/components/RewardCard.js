@@ -6,7 +6,7 @@ import {
   displayFormatDivisibility,
   getCurrencyCode,
   standardizeString,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 import CardLayout from 'components/card/CardLayout';
 import moment from 'moment';
 import { View } from 'components/layout/View';

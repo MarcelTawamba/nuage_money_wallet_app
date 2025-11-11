@@ -5,7 +5,7 @@ import { Slide as CarouselSlide } from 'pure-react-carousel';
 import { Typography } from '@material-ui/core';
 import PlaceholderImage from './PlaceholderImage';
 import { SimpleImg } from 'react-simple-img';
-import useI18Language from 'hooks/useI18Language';
+import useI18Language from '@nuage/shared/hooks/useI18Language';
 
 const useStyles = makeStyles(theme => ({
   container: {

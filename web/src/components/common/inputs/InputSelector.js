@@ -23,7 +23,7 @@ import Hidden from '@material-ui/core/Hidden';
 // } from '@material-ui/pickers';
 
 import { getName } from 'country-list';
-import useCapsLock from 'hooks/capsLock';
+import useCapsLock from '@nuage/shared/hooks/capsLock';
 
 const Input = props => {
   return <FormikInput {...props} />;

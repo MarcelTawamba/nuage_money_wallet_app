@@ -8,12 +8,12 @@ import ConfirmPage from 'components/layout/page/ConfirmPageNew';
 
 import { renderRate, formatAmountString } from 'util/rates';
 import Spinner from 'components/outputs/Spinner';
-import { createConversion } from 'util/rehive';
+import { createConversion } from '@nuage/shared/utils/rehive';
 import ErrorOutput from 'components/outputs/Error';
 import PageButtons from 'components/layout/page/PageButtons';
 import PageContent from 'components/layout/page/PageContent';
 import { useFee } from 'util/fees';
-import { useWithdrawSubtypeConfig } from 'hooks/useAppConfig';
+import { useWithdrawSubtypeConfig } from '@nuage/shared/hooks/useAppConfig';
 
 function pad(num) {
   return ('0' + num).slice(-2);

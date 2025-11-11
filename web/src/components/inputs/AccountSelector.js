@@ -11,7 +11,7 @@ import {
   formatDivisibility,
   getCurrencyCode,
   displayFormatDivisibility,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 import AccountIcon from 'screens/accounts/components/account/AccountIcon';
 import { useTranslation } from 'react-i18next';
 import { useConversion } from 'util/rates';

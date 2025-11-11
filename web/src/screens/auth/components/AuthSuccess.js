@@ -4,9 +4,9 @@ import { onAuthSuccess } from 'redux/auth/actions';
 import { intersection } from 'lodash';
 import { appLoadedSelector, currentCompanyServicesSelector } from 'redux/auth/selectors';
 import { useHistory, useLocation } from 'react-router-dom';
-import { parseUrl } from 'util/general';
+import { parseUrl } from '@nuage/shared/utils/general';
 import { configOnboardingSelector } from 'redux/rehive/selectors';
-import { useKYCLink } from 'hooks/bridgeAPI';
+import { useKYCLink } from '@nuage/shared/hooks/bridgeAPI';
 import { SplashScreen } from 'components/rehive/SplashScreen';
 
 const AuthSuccess = props => {

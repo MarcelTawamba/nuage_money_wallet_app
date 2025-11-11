@@ -4,7 +4,7 @@ import Text from 'components/outputs/Text';
 import { Button } from 'components/inputs/Button';
 import Filter from './Filter';
 import Spinner from 'components/outputs/Spinner';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 
 export default function FilterLayout(props) {
   let { id, applyFilter, loading, initialValue = '', label, onDelete } = props;

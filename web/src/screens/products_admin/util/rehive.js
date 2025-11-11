@@ -1,5 +1,5 @@
-import { callApi, product_service_url } from 'util/rehive';
-import { convertToFormData } from 'util/methods';
+import { callApi, product_service_url } from '@nuage/shared/utils/rehive';
+import { convertToFormData } from '@nuage/shared/utils/methods';
 
 // seller
 export const getSellers = () =>

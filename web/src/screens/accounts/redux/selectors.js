@@ -12,7 +12,7 @@ import {
   arrayToObjectNested,
   shiftToStart,
   removeDuplicates,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 import { cryptoSelector } from 'redux/crypto/selectors';
 import { calculateRate } from 'util/rates';
 import { addCryptoToAccount } from 'util/crypto';

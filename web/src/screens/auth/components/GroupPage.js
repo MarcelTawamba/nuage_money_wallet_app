@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { get } from 'lodash';
-import { getPublicCompanyGroups } from 'util/rehive';
-import { shiftToStart } from 'util/general';
+import { getPublicCompanyGroups } from '@nuage/shared/utils/rehive';
+import { shiftToStart } from '@nuage/shared/utils/general';
 import { trackFlow } from 'util/tracking';
 import Spinner from 'components/outputs/Spinner';
 import GroupSelector from './GroupSelector';

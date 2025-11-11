@@ -1,7 +1,7 @@
 import React from 'react';
 
 import CampaignCard from '../../components/CampaignCard';
-import { getCampaigns } from 'util/rehive';
+import { getCampaigns } from '@nuage/shared/utils/rehive';
 
 async function fetchData() {
   try {

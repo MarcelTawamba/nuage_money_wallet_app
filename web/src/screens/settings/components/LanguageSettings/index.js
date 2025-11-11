@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import _ from 'lodash';
-import { getUserLocales, updateProfile } from 'util/rehive';
+import { getUserLocales, updateProfile } from '@nuage/shared/utils/rehive';
 import Spinner from 'components/outputs/Spinner';
 import PageContent from 'components/layout/page/PageContent';
 import { View } from 'components/layout/View';

@@ -9,7 +9,7 @@ import Text from 'components/outputs/Text';
 import AccountReference from 'screens/settings/components/AccountReference';
 import CompanyBankAccountsSelector from '../../selectors/CompanyBankAccountSelector';
 import OutputList from 'components/lists/OutputList';
-import { concatAddress } from 'util/general';
+import { concatAddress } from '@nuage/shared/utils/general';
 
 const CompanyBankAccountDeposit = props => {
   const { currency, TextComponent } = props;

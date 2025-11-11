@@ -5,7 +5,7 @@ import {
   getBusinessUsers,
   getBusinessUser,
   getBusinesses,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 
 const defaultValues = {
   email: '',

@@ -8,7 +8,7 @@ import {
   getStellarAssets,
   getStellarCompany,
   getBitcoinCompany,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import { AUTH_SUCCESS } from '../auth/actions';
 
 function* fetchCrypto(action) {

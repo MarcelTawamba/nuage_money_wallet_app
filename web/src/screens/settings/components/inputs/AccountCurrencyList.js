@@ -8,7 +8,7 @@ import { useSelector } from 'react-redux';
 import { walletsSelector } from 'screens/accounts/redux/selectors';
 
 // Import the getCurrencyCode function
-import { getCurrencyCode } from 'util/general';
+import { getCurrencyCode } from '@nuage/shared/utils/general';
 
 const useStyles = makeStyles(theme => ({
   text: {

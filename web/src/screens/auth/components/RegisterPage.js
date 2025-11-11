@@ -11,18 +11,18 @@ import {
   initWithToken,
   register,
   setRefereeCode,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import FormikForm from 'components/inputs/FormikForm';
 import TermsLabel from './TermsLabel';
 
 import { useConfiguration } from 'components/contexts/ConfigurationContext';
-import { paramsToObj, parseUrl } from 'util/general';
+import { paramsToObj, parseUrl } from '@nuage/shared/utils/general';
 import { getCode } from 'country-list';
 import { configProfileStateSelector } from 'redux/rehive/selectors';
 import IconLabelButton from 'components/inputs/IconLabelButton';
 import { useHistory } from 'react-router-dom';
 import Spinner from 'components/outputs/Spinner';
-import { useKYCLink } from 'hooks/bridgeAPI';
+import { useKYCLink } from '@nuage/shared/hooks/bridgeAPI';
 import { currentCompanyServicesSelector } from 'redux/auth/selectors';
 import { SplashScreen } from 'components/rehive/SplashScreen';
 

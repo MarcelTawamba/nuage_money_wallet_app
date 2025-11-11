@@ -7,8 +7,8 @@ import {
   standardizeString,
   formatAmountString,
   formatDecimals,
-} from 'util/general';
-import { updateConversion } from 'util/rehive';
+} from '@nuage/shared/utils/general';
+import { updateConversion } from '@nuage/shared/utils/rehive';
 import moment from 'moment';
 import Text from 'components/outputs/Text';
 import { Grid } from '@material-ui/core';

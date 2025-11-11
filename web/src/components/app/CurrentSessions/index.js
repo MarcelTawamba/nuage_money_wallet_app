@@ -10,12 +10,12 @@ import {
 import DrawerTitle from 'components/layout/drawer/DrawerTitle';
 import makeStyles from '@material-ui/styles/makeStyles';
 import ListItem from 'components/outputs/ListItem';
-import { logout } from 'util/rehive';
+import { logout } from '@nuage/shared/utils/rehive';
 import { removeAllAuthSessions } from 'redux/auth/actions';
 import { useHistory } from 'react-router-dom';
 
 import { useConfiguration } from 'components/contexts/ConfigurationContext';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 
 const CurrentSessions = props => {
   const {

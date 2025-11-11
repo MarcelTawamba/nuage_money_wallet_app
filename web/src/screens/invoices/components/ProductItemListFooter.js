@@ -6,7 +6,7 @@ import {
   calculateInvoiceTotal,
   multiplyDivisibility,
   toDivisibility,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 import AmountCell from 'components/layouts/Page/Table/TableCell/AmountCell';
 import Text from 'components/outputs/Text';
 import Big from 'big.js';

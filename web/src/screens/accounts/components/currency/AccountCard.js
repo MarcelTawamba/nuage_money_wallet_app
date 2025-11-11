@@ -6,7 +6,7 @@ import {
   getSmartBankAccountDisplay,
   getCurrencyCode,
   hexToRgb,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 import { isV2Config } from 'util/bankConfig';
 
 import CurrencyBadge from './CurrencyBadge';

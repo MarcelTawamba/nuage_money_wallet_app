@@ -3,14 +3,14 @@ import { makeStyles } from '@material-ui/core/styles';
 import Paper from '@material-ui/core/Paper';
 import Grid from '@material-ui/core/Grid';
 import Text from 'components/outputs/Text';
-import { formatTime, formatAmountString } from 'util/general';
+import { formatTime, formatAmountString } from '@nuage/shared/utils/general';
 import { updateOrder, updateOrderItem } from 'screens/orders/util/rehive';
 import {
   useGetOrder,
   useGetOrderItems,
   useGetOrderPayments,
   useGetOrderRefunds,
-} from 'hooks/orderAPI';
+} from '@nuage/shared/hooks/orderAPI';
 import Spinner from 'components/outputs/Spinner';
 import { SimpleImg } from 'react-simple-img';
 import { Button } from 'components/inputs/Button';

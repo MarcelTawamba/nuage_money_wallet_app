@@ -7,7 +7,7 @@ import Text from 'components/outputs/Text';
 import Modal from 'components/layout/Modal';
 import ButtonList from 'components/lists/ButtonList';
 import Image from 'components/outputs/Image';
-import { createEmail, resendVerification } from 'util/rehive';
+import { createEmail, resendVerification } from '@nuage/shared/utils/rehive';
 import { useToast } from 'components/contexts/ToastContext';
 import Spinner from 'components/outputs/Spinner';
 import Status from 'components/outputs/Status';

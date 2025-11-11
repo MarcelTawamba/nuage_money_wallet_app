@@ -7,7 +7,7 @@ import {
   productsSelector,
   vouchersSelector,
 } from './redux/selectors';
-import { getProductCategories } from 'util/rehive';
+import { getProductCategories } from '@nuage/shared/utils/rehive';
 import { currentCompanySelector } from 'redux/auth/selectors';
 import {
   // fetchOrders,
@@ -31,9 +31,9 @@ import EmptyListPlaceholderImage from 'components/outputs/PlaceholderImage/empty
 import { CartProvider } from './util/contexts/CartContext';
 import NewCartModal from './components/cart/NewCartModal';
 import { useToast } from 'components/contexts/ToastContext';
-import { useAvailableCurrenciesForProducts } from 'hooks/productsAPI';
+import { useAvailableCurrenciesForProducts } from '@nuage/shared/hooks/productsAPI';
 import { ProductsPopupModal } from './components/product/ProductsPopupModal';
-import { useDismissed } from 'hooks/general';
+import { useDismissed } from '@nuage/shared/hooks/general';
 
 export default function ProductsContainer(props) {
   const { location, history } = props;

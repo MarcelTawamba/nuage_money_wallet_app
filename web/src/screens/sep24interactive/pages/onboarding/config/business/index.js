@@ -2,7 +2,7 @@ import * as _inputs from 'config/inputs';
 import * as _customInputs from './inputs';
 import * as Yup from 'yup';
 import { checkBusinessGroup } from 'util/business';
-import { sum } from 'util/general';
+import { sum } from '@nuage/shared/utils/general';
 import {
   completedRequiredFields,
   intersectTierRequirements,

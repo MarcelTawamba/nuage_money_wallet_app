@@ -4,7 +4,7 @@ import { makeStyles } from '@material-ui/styles';
 import StatementListItem from './StatementListItem';
 import EmptyListMessage from 'components/lists/EmptyListMessage';
 import PaginationControls from 'components/lists/PaginationControls';
-import { useStatementsFetch } from 'hooks/statementAPI';
+import { useStatementsFetch } from '@nuage/shared/hooks/statementAPI';
 
 const StatementList = ({ wallet }) => {
   const [page, setPage] = useState(1);

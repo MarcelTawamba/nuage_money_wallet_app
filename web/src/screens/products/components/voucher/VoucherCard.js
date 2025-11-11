@@ -1,5 +1,5 @@
 import React, { useState, useCallback } from 'react';
-import { formatAmountString } from 'util/general';
+import { formatAmountString } from '@nuage/shared/utils/general';
 import CardLayout from 'components/card/CardLayout';
 import { get } from 'lodash';
 import moment from 'moment';
@@ -8,7 +8,7 @@ import { View } from 'components/layout/View';
 import Text from 'components/outputs/Text';
 import VoucherOutput from './VoucherOutput';
 import ButtonList from 'components/lists/ButtonList';
-import { updateVoucher } from 'util/rehive';
+import { updateVoucher } from '@nuage/shared/utils/rehive';
 import Status from 'components/outputs/Status';
 import IconButton from 'components/inputs/IconButton';
 import { useTheme } from '@material-ui/core/styles';

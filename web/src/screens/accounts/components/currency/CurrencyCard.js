@@ -9,7 +9,7 @@ import {
   standardizeString,
   copyToClipboard,
   displayFormatDivisibility,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 import { useTheme } from '@material-ui/core/styles';
 import useMediaQuery from '@material-ui/core/useMediaQuery';
 import Overlay from 'components/outputs/Overlays';

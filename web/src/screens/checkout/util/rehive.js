@@ -21,7 +21,7 @@ import {
   lightning_service_url,
   google_places_predictions,
   google_places_details,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 
 export const verifyToken = token =>
   callApi('GET', rehive_base_url + '/auth/', null, { customToken: token });

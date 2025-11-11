@@ -2,7 +2,7 @@ import {
   getCampaignsAdmin,
   updateCampaignAdmin,
   createCampaignAdmin,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import Inputs from '../../components/inputs';
 import moment from 'moment';
 

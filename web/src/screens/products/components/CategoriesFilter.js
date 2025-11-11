@@ -5,7 +5,7 @@ import { View } from 'components/layout/View';
 import Text from 'components/outputs/Text';
 import { Button } from 'components/inputs/Button';
 import CategoryFilter from 'components/filter/CategoriesFilter';
-import { paramsToObj, paramsToSearch } from 'util/general';
+import { paramsToObj, paramsToSearch } from '@nuage/shared/utils/general';
 import { useHistory } from 'react-router-dom';
 import { categoriesFilterMap } from 'util/filters';
 import Drawer from '@material-ui/core/Drawer';

@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { connect } from 'react-redux';
 import { Route, Switch } from 'react-router-dom';
-import { claimReward } from 'util/rehive';
+import { claimReward } from '@nuage/shared/utils/rehive';
 import { useToast } from 'components/contexts/ToastContext';
 import GridContainer from 'components/layout/GridContainer';
 import { rewardsSelector, campaignsSelector } from './redux/selectors';

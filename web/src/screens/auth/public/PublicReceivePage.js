@@ -6,7 +6,7 @@ import AuthForm from 'components/layout/AuthForm';
 import QR from 'components/outputs/QR';
 import OutputList from 'components/lists/OutputList';
 import { useToast } from 'components/contexts/ToastContext';
-import { generateUrl } from 'util/general';
+import { generateUrl } from '@nuage/shared/utils/general';
 import Text from 'components/outputs/Text';
 
 const PublicReceivePage = props => {

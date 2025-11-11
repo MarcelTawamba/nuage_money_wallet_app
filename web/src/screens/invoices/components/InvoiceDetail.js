@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 
 import { useState } from 'react';
-import { getBusinessUser, getInvoiceRefunds } from 'util/rehive';
+import { getBusinessUser, getInvoiceRefunds } from '@nuage/shared/utils/rehive';
 import Detail from 'components/layouts/Detail';
 import DetailSkeleton from 'components/layouts/Detail/DetailSkeleton';
 

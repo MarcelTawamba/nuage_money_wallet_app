@@ -9,7 +9,7 @@ import {
   formatDivisibility,
   formatAmountString,
   formatDecimals,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 import { choosePaymentRequestMethod } from 'screens/checkout/util/rehive';
 import { Box } from '@material-ui/core';
 import BitcoinTransactionList from '../../components/CheckoutTransactionList';

@@ -1,15 +1,14 @@
 import React, { useContext, useState, useEffect } from 'react';
 import { pick, isNull } from 'lodash';
 import {
-  getCompanyByDomain,
   getPublicCompany,
   getCompanyByID,
   servicesInit,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import { currentCompanySelector } from 'redux/auth/selectors';
 import { useSelector } from 'react-redux';
 import { enableTracking } from 'util/tracking';
-import { getEnvVar } from 'utils/env';
+import { getEnvVar } from '@nuage/shared/utils/env';
 
 const defaultConfig = {
   company: getEnvVar('VITE_COMPANY_ID'),
@@ -73,7 +72,7 @@ function ConfigurationProvider({ children }) {
 
   async function fetchConfig({ domain }) {
     setCompanyDataLoading(true);
-    const resp = await getCompanyByDomain(domain);
+    const resp = await getCompanyByID(defaultConfig.company);
 
     if (!resp?.id) {
       setCompanyDataLoading(false);

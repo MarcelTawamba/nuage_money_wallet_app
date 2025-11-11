@@ -10,7 +10,7 @@ import {
   objectToArray,
   formatDivisibility,
   getCurrencyCode,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 
 export default function VoucherAmount(props) {
   const { formikProps, providers } = props;

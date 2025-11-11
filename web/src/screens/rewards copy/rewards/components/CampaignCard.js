@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { displayFormatDivisibility } from 'util/general';
+import { displayFormatDivisibility } from '@nuage/shared/utils/general';
 import CardLayout from 'components/card/CardLayout';
 import moment from 'moment';
 import { View } from 'components/layout/View';
@@ -8,7 +8,7 @@ import PlaceholderImage from './PlaceholderImage';
 import Text from 'components/outputs/Text';
 import IconLabelButton from 'components/inputs/IconLabelButton';
 import Title from 'components/outputs/Title';
-import { claimReward } from 'util/rehive';
+import { claimReward } from '@nuage/shared/utils/rehive';
 import { useToast } from 'components/contexts/ToastContext';
 
 function CampaignCard(props) {

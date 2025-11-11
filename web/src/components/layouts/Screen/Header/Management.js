@@ -6,7 +6,7 @@ import Text from 'components/outputs/Text';
 import IconLabelButton from 'components/inputs/IconLabelButton';
 import FilterBar from 'components/filter/FilterBar';
 import HeaderAction from './HeaderAction';
-import { objectToArray } from 'util/general';
+import { objectToArray } from '@nuage/shared/utils/general';
 import Tabs from './Tabs';
 
 const useStyles = makeStyles(theme => ({

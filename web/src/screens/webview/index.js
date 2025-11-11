@@ -2,9 +2,9 @@ import React from 'react';
 import { useRehiveContext } from 'contexts';
 
 import configs from './config';
-import { useModal } from 'hooks/general';
+import { useModal } from '@nuage/shared/hooks/general';
 import WebViewDisclaimerLayout from './components/WebViewDisclaimerLayout';
-import { useRehive } from 'hooks/rehive';
+import { useRehive } from '@nuage/shared/hooks/rehive';
 import Modal from 'components/layout/Modal';
 
 export default function WebView(props) {

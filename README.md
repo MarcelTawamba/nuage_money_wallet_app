@@ -17,7 +17,7 @@ This repository contains the source code for the Nuage Money application suite, 
 
 2.  **Run the web application**:
     ```bash
-    yarn new-wallet start
+    yarn web start
     ```
 
 ## AI Assistant Guidelines

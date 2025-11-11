@@ -3,7 +3,7 @@ import { isEmpty } from 'lodash';
 import { Route, Switch, useLocation } from 'react-router-dom';
 
 import ErrorBoundary from 'components/error/ErrorBoundary';
-import { parseUrl } from 'util/general';
+import { parseUrl } from '@nuage/shared/utils/general';
 import { SplashScreen } from 'components/rehive/SplashScreen';
 import Spinner from 'components/outputs/Spinner';
 import { useConfiguration } from 'components/contexts/ConfigurationContext';

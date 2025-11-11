@@ -2,7 +2,7 @@ import React, { useMemo } from 'react';
 import makeStyles from '@material-ui/styles/makeStyles';
 
 import ReceivePaymentQR from 'screens/accounts/components/forms/ReceivePaymentQR';
-import { getPaymentRequest } from 'util/rehive';
+import { getPaymentRequest } from '@nuage/shared/utils/rehive';
 import Text from 'components/outputs/Text';
 import { View } from 'components/layout/View';
 import Spinner from 'components/outputs/Spinner';

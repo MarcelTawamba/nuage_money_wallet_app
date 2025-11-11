@@ -5,7 +5,7 @@ import {
   getPublicCompanies,
   getPublicCompany,
   getCompanyAppConfig,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import { setTempCompany } from 'redux/auth/actions';
 import CompanyForm from './CompanyForm';
 import { useHistory } from 'react-router-dom';

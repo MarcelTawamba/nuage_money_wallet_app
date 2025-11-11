@@ -2,7 +2,7 @@ import React from 'react';
 import { View } from 'components/layout/View';
 import Text from 'components/outputs/Text';
 // import Header from 'components/layout/HeaderNew';
-import { arrayToObject } from 'util/general';
+import { arrayToObject } from '@nuage/shared/utils/general';
 import Markdown from 'components/outputs/Markdown';
 
 export default function QuestionsList(props) {

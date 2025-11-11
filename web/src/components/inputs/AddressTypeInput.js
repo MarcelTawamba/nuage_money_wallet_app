@@ -1,6 +1,6 @@
 import React, { useEffect, useCallback, useState } from 'react';
 import RadioSelector from 'components/inputs/RadioSelector';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 import CheckboxList from 'components/inputs/CheckboxList';
 import { useSelector } from 'react-redux';
 import { configProfileStateSelector } from 'redux/rehive/selectors';

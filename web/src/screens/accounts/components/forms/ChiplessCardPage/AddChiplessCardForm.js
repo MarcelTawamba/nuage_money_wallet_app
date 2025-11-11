@@ -2,7 +2,7 @@ import React from 'react';
 import * as yup from 'yup';
 import { Formik } from 'formik';
 
-import { createChiplessCard, updateChiplessCard } from 'util/rehive';
+import { createChiplessCard, updateChiplessCard } from '@nuage/shared/utils/rehive';
 import Input from 'components/inputs/Input';
 import PageButtons from 'components/layout/page/PageButtons';
 

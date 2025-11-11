@@ -10,8 +10,8 @@ import Select from '@material-ui/core/Select';
 import Icon from 'components/outputs/Icon';
 import Text from 'components/outputs/Text';
 import { Box } from '@material-ui/core';
-import { standardizeString } from 'util/general';
-import useI18Language from 'hooks/useI18Language';
+import { standardizeString } from '@nuage/shared/utils/general';
+import useI18Language from '@nuage/shared/hooks/useI18Language';
 
 export function hasProcessorType(invoice, name) {
   const { available_payment_processors: processors = [] } = invoice;

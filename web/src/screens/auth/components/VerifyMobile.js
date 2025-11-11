@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Formik } from 'formik';
 import { get } from 'lodash';
-import { submitOTP, resendVerification, getProfile } from 'util/rehive';
+import { submitOTP, resendVerification, getProfile } from '@nuage/shared/utils/rehive';
 import Text from 'components/outputs/Text';
 import { View } from 'components/layout/View';
 

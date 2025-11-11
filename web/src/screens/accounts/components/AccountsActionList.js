@@ -2,9 +2,9 @@ import React from 'react';
 import { View } from 'components/layout/View';
 import { Button } from 'components/inputs/Button';
 import Menu from '@material-ui/core/Menu';
-import { useModal } from 'hooks/general';
+import { useModal } from '@nuage/shared/hooks/general';
 import { Divider } from '@material-ui/core';
-import { useFetchCurrencyDetails } from 'hooks/accountsAPI';
+import { useFetchCurrencyDetails } from '@nuage/shared/hooks/accountsAPI';
 
 export default function AccountsActionList(props) {
   const {

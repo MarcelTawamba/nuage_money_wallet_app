@@ -3,7 +3,7 @@ import { makeStyles } from '@material-ui/styles';
 import Spinner from 'components/outputs/Spinner';
 import Input from 'components/inputs/Input';
 import { Formik } from 'formik';
-import { arrayToObject } from 'util/general';
+import { arrayToObject } from '@nuage/shared/utils/general';
 import Output from 'components/outputs/Output';
 import { View } from 'components/layout/View';
 

@@ -5,7 +5,7 @@ import { findIndex, omit } from 'lodash';
 import { View } from 'components/layout/View';
 import { Button } from 'components/inputs/Button';
 import { makeStyles } from '@material-ui/styles';
-// import { createDocumentNew as createDocument } from 'util/rehive';
+// import { createDocumentNew as createDocument } from '@nuage/shared/utils/rehive';
 import { ListItem } from '@material-ui/core';
 import Icon from 'components/outputs/NewIcon';
 import Text from 'components/outputs/Text';

@@ -9,7 +9,7 @@ import {
   getAddresses,
   getBusinessServiceSettings,
   getTiers,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import { authUserSelector } from 'redux/auth/selectors';
 import { userTierSelector } from 'screens/accounts/redux/selectors';
 import { useSelector } from 'react-redux';

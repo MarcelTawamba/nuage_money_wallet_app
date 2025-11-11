@@ -1,7 +1,7 @@
 /* eslint-disable react-hooks/exhaustive-deps */
 import React, { useState, useEffect } from 'react';
 import { trackFlow } from 'util/tracking';
-import { convertToFormData } from 'util/methods';
+import { convertToFormData } from '@nuage/shared/utils/methods';
 import { useSelector, useDispatch } from 'react-redux';
 import {
   displayCurrencySelector,
@@ -39,9 +39,9 @@ import {
   updateBusinessCategories,
   deleteBusinessCategory,
   getBusinessCategories,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import { createSeller, getSellers } from 'screens/products_admin/util/rehive';
-import { snakeString } from 'util/general';
+import { snakeString } from '@nuage/shared/utils/general';
 import { useTheme } from 'components/app/context';
 import { BusinessConfig, UserConfig } from 'screens/onboarding/config';
 import momentTz from 'moment-timezone';

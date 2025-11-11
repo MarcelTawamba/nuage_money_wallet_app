@@ -5,7 +5,7 @@ import {
   getSellers,
   getVouchers,
 } from 'screens/products_admin/util/rehive';
-import { convertToFormData } from 'util/methods';
+import { convertToFormData } from '@nuage/shared/utils/methods';
 
 const defaultValues = {
   product: '',

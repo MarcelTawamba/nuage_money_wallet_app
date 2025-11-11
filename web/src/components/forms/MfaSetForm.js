@@ -16,13 +16,13 @@ import {
   verifyMFA,
   getMFAAuthenticators,
   deleteMfaAuthenticator,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import { useToast } from 'components/contexts/ToastContext';
 import { useQuery } from 'react-query';
 import { useSelector } from 'react-redux';
 import { configSettingsSelector } from 'redux/rehive/selectors';
 import OutputList from 'components/lists/OutputList';
-import { useMfaSuccess } from 'hooks/useMfaSuccess';
+import { useMfaSuccess } from '@nuage/shared/hooks/useMfaSuccess';
 import QRCode from 'qrcode';
 import { useTranslation } from 'react-i18next';
 

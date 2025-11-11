@@ -1,6 +1,6 @@
 import React from 'react';
 import ListItem from 'components/outputs/ListItem';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 
 const CurrentSessionsSectionListHeader = props => {
   const { item, onPress, onBack, ...restProps } = props;

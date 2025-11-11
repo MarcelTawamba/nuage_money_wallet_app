@@ -2,7 +2,7 @@ import {
   concatBankAccount,
   concatCryptoAccount,
   getCurrencyCode,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 
 const cryptoAccounts = {
   value: data => data?.primary?.currency?.code ?? 'None',

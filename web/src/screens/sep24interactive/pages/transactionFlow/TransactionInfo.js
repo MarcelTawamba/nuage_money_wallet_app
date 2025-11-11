@@ -8,7 +8,7 @@ import PageContent from 'components/layout/page/PageContent';
 import Text from 'components/outputs/Text';
 import PageButtons from 'components/layout/page/PageButtons';
 
-import { getSEP24Transaction } from 'util/rehive';
+import { getSEP24Transaction } from '@nuage/shared/utils/rehive';
 
 
 const status_messages = {

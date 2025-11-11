@@ -8,7 +8,7 @@ import { useSelector } from 'react-redux';
 import { conversionRatesSelector } from 'screens/accounts/redux/selectors';
 import { walletsSelector } from 'screens/accounts/redux/selectors';
 import { formatAmountString, useConversion } from 'util/rates';
-import { objectToArray } from 'util/general';
+import { objectToArray } from '@nuage/shared/utils/general';
 import ErrorOutput from 'components/outputs/Error';
 
 export default function OrderSummary(props) {

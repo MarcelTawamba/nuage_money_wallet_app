@@ -11,7 +11,7 @@ import PageContent from './PageContent';
 // import { SimpleImg } from 'react-simple-img';
 import Badge from 'components/outputs/Badge';
 import LottieImage from 'components/outputs/LottieImage';
-import { arrayToObject, copyToClipboard } from 'util/general';
+import { arrayToObject, copyToClipboard } from '@nuage/shared/utils/general';
 import PageButtons from 'components/layout/page/PageButtons';
 import PageTitle from './PageTitle';
 import { View } from '../View';

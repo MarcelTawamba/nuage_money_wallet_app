@@ -1,10 +1,10 @@
 import React from 'react';
 import screenConfig from './config';
 import Screen from 'components/layouts/Screen';
-import { parseScreenUrl } from 'util/general';
+import { parseScreenUrl } from '@nuage/shared/utils/general';
 import { useHistory } from 'react-router-dom';
 import { useQuery } from 'react-query';
-import { getInvoiceRefunds, getBusinessInvoice } from 'util/rehive';
+import { getInvoiceRefunds, getBusinessInvoice } from '@nuage/shared/utils/rehive';
 import { useBusiness } from 'contexts';
 import Spinner from 'components/outputs/Spinner';
 

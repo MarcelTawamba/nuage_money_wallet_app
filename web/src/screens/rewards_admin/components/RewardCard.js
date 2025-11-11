@@ -1,6 +1,6 @@
 import React from 'react';
 import IconLabelButton from 'components/inputs/IconLabelButton';
-import { displayFormatDivisibility } from 'util/general';
+import { displayFormatDivisibility } from '@nuage/shared/utils/general';
 import { View } from 'components/layout/View';
 import Text from 'components/outputs/Text';
 import PlaceholderImage from 'screens/rewards/components/PlaceholderImage';

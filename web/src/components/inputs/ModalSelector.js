@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import makeStyles from '@material-ui/styles/makeStyles';
 
-import { shiftToStart } from 'util/general';
+import { shiftToStart } from '@nuage/shared/utils/general';
 import KeyboardArrowDownIcon from '@material-ui/icons/KeyboardArrowDown';
 import KeyboardArrowUpIcon from '@material-ui/icons/KeyboardArrowUp';
 import ToggleIcon from 'material-ui-toggle-icon';

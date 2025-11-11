@@ -1,10 +1,10 @@
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 import PaymentDetailHeader from '../components/PaymentDetailHeader';
 import {
   getBusinessTransactions,
   getBusinesses,
   getBusinessTransaction,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import SessionSection from '../components/SessionSection';
 
 async function fetchData(props, page) {

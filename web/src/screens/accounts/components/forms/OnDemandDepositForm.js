@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useMemo } from 'react';
 import { makeStyles } from '@material-ui/core/styles';
-import { MenuItem, CircularProgress, IconButton as MuiIconButton, Modal, Paper, TextField, IconButton } from '@material-ui/core';
+import { MenuItem, CircularProgress, IconButton as MuiIconButton, Modal, Paper, TextField, IconButton, Box } from '@material-ui/core';
 import { InfoOutlined, Close, FileCopyOutlined } from '@material-ui/icons';
 import Skeleton from '@material-ui/lab/Skeleton';
 import Flag from 'react-world-flags';
@@ -15,21 +15,30 @@ import { View } from 'components/layout/View';
 import Image from 'components/outputs/Image';
 import SensitiveText from 'components/outputs/SensitiveText';
 
-import { useCreateVirtualAccount, useUserCurrencies, useUserExchangeRates } from 'hooks/bridgeAPI';
+import { useCreateVirtualAccount, useUserCurrencies, useUserExchangeRates } from '@nuage/shared/hooks/bridgeAPI';
 import { useQuery } from 'react-query';
-import { getBankAccountsByFilter, getCompanyCurrencies, getConversionRates } from 'util/rehive';
+import { getBankAccountsByFilter, getCompanyCurrencies, getConversionRates } from '@nuage/shared/utils/rehive';
 import Big from 'big.js';
 import { useTranslation } from 'react-i18next';
 import { useSelector } from 'react-redux';
 import { configSettingsSelector } from 'redux/rehive/selectors';
 import { authUserSelector } from 'redux/auth/selectors';
 import { userTierSelector, companyBankAccountsSelector, conversionRatesSelector } from 'screens/accounts/redux/selectors';
-import { concatAddress } from 'util/general';
+import { concatAddress } from '@nuage/shared/utils/general';
 import { 
   getFees
 } from 'util/fees';
-import { useFetchGroupFees } from 'hooks/groupAPI';
+import { useFetchGroupFees } from '@nuage/shared/hooks/groupAPI';
 import { calculateRate } from 'util/rates';
+
+import {
+  getAvailableSourceCurrencies,
+  getSupportedZonesCount,
+  getZoneFeeSubtypes,
+  isV2Config,
+  checkSwiftAndLocalSupport,
+  getZoneForPaymentType
+} from 'util/bankConfig';
 
 const useStyles = makeStyles(theme => ({
   sourceSelector: {
@@ -209,15 +218,6 @@ const useStyles = makeStyles(theme => ({
   primaryColor: theme.palette.primary.main,
   exchangeQuoteBackground: theme.palette.primary.main + '0A', // 4% opacity
 }));
-
-import {
-  getAvailableSourceCurrencies,
-  getSupportedZonesCount,
-  getZoneFeeSubtypes,
-  isV2Config,
-  checkSwiftAndLocalSupport,
-  getZoneForPaymentType
-} from 'util/bankConfig';
 
 // Helper function to get country code for currency flag
 const getCurrencyCountryCode = (currencyCode) => {

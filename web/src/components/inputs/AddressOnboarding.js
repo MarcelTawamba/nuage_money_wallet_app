@@ -1,9 +1,9 @@
 import React, { useEffect, useState } from 'react';
 import { View } from 'components/layout/View';
 import Text from 'components/outputs/Text';
-import { useAddressesFetch } from 'hooks/addressAPI';
+import { useAddressesFetch } from '@nuage/shared/hooks/addressAPI';
 import { ListItem } from '@material-ui/core';
-import { concatAddress, getValue } from 'util/general';
+import { concatAddress, getValue } from '@nuage/shared/utils/general';
 import RadioSelector from './RadioSelector';
 import { Basic, Country } from './Input';
 import * as inputConfigs from 'config/inputs';
@@ -11,7 +11,7 @@ import { useTranslation } from 'react-i18next';
 import { Button } from './Button';
 import Icon from 'components/outputs/Icon';
 import Modal from 'components/layout/Modal';
-import { deleteItem, updateItem } from 'util/rehive';
+import { deleteItem, updateItem } from '@nuage/shared/utils/rehive';
 import { showToast } from 'components/outputs/Toast';
 import { STATUS_COLORS } from './OnboardingDocumentUpload';
 

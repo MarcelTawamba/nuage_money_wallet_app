@@ -4,7 +4,7 @@ import Form from 'components/form';
 import Modal from 'components/layout/Modal';
 import VerifyLayout from 'components/layout/VerifyLayout';
 import DeleteLayout from 'components/layout/DeleteLayout';
-import { resendVerification } from 'util/rehive';
+import { resendVerification, fetchItem, submitOTP } from '@nuage/shared/utils/rehive';
 import { useSelector, useDispatch } from 'react-redux';
 import { currentCompanySelector } from 'redux/auth/selectors';
 

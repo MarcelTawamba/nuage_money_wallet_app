@@ -3,7 +3,7 @@ import {
   createUserRequestWebook,
   updateUserRequestWebook,
   deleteUserRequestWebook,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 
 const defaultValues = {
   url: '',

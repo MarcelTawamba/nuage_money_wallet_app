@@ -5,7 +5,7 @@ import { makeStyles } from '@material-ui/core/styles';
 import 'react-phone-input-2/lib/material.css';
 import { useSelector } from 'react-redux';
 import { configAuthSelector } from 'redux/rehive/selectors';
-import useI18Language from 'hooks/useI18Language';
+import useI18Language from '@nuage/shared/hooks/useI18Language';
 
 export default function MobileInput(props) {
   const { getI18Translation } = useI18Language();

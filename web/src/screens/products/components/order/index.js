@@ -3,7 +3,7 @@ import { uniqBy } from 'lodash';
 import { useSelector } from 'react-redux';
 import { View } from 'components/layout/View';
 import { useQuery } from 'react-query';
-import { getOrders } from 'util/rehive';
+import { getOrders } from '@nuage/shared/utils/rehive';
 import { userProfileSelector } from 'redux/rehive/selectors';
 import Scrollbars from 'react-custom-scrollbars-better';
 import OrderHeader from './OrderHeader';

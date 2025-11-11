@@ -5,7 +5,7 @@ import {
   formatAmountString,
   concatCryptoAccount,
   concatBankAccount,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 import Text from 'components/outputs/Text';
 import OutputList from 'components/lists/OutputList';
 

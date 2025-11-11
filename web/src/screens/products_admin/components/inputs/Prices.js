@@ -1,6 +1,6 @@
 import React from 'react';
 import PricesInput from './PricesInput';
-import { mapOptions, formatDivisibility } from 'util/general';
+import { mapOptions, formatDivisibility } from '@nuage/shared/utils/general';
 import { walletsSelector } from 'screens/accounts/redux/selectors';
 import { useSelector } from 'react-redux';
 

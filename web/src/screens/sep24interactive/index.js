@@ -4,11 +4,11 @@ import { connect } from 'react-redux';
 import { get, keyBy } from 'lodash';
 import { Providers, useRehiveContext } from 'contexts';
 import { useHistory } from 'react-router-dom';
-import { safeParams } from 'util/general';
+import { safeParams } from '@nuage/shared/utils/general';
 import { currentSessionsSelector } from 'redux/auth/selectors';
 import { onAuthSuccess } from 'redux/auth/actions';
 import { userTierSelector } from 'screens/accounts/redux/selectors';
-import { isAdmin } from 'util/general';
+import { isAdmin } from '@nuage/shared/utils/general';
 import { useSelector, useDispatch } from 'react-redux';
 import { configAuthSelector } from 'redux/rehive/selectors';
 import { setCompany, setTempCompany } from 'redux/auth/actions';
@@ -25,7 +25,7 @@ import { SplashScreen } from 'components/rehive/SplashScreen';
 import Text from 'components/outputs/Text';
 import RegisterPage from './pages/register';
 
-import { useBusinessSettings } from 'hooks/businessAPI';
+import { useBusinessSettings } from '@nuage/shared/hooks/businessAPI';
 import Onboarding from 'screens/onboarding';
 
 import {
@@ -37,7 +37,7 @@ import {
   validateInternalSep24Session,
   getCompanyAppConfig,
   getStellarCompany,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 
 // Core state object
 const state_init = {};

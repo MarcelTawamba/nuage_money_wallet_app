@@ -2,7 +2,7 @@ import {
   formatDivisibility,
   formatAmountString,
   getCurrencyCode,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 
 // Local implementation to avoid circular import
 function formatVariantsString(options) {

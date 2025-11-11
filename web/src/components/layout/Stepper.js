@@ -1,6 +1,6 @@
 import React from 'react';
 
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 import { View } from './View';
 import { Button } from 'components/inputs/Button';
 import Text from 'components/outputs/Text';

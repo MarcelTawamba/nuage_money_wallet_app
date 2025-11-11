@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { View } from 'components/layout/View';
 import Text from 'components/outputs/Text';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 
 import { useConfiguration } from 'components/contexts/ConfigurationContext';
 import { Button } from 'components/inputs/Button';

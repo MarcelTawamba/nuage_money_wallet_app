@@ -5,7 +5,7 @@ import Modal from 'components/layout/Modal';
 import EmptyListMessage from 'components/lists/EmptyListMessage';
 import { Button } from 'components/inputs/Button';
 import CurrencyCard from './CurrencyCard';
-import { useModal } from 'hooks/general';
+import { useModal } from '@nuage/shared/hooks/general';
 
 export default function CurrencySelector(props) {
   const {

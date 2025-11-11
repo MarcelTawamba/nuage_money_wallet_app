@@ -1,7 +1,7 @@
 import React from 'react';
 
 import { useConfiguration } from 'components/contexts/ConfigurationContext';
-import { getEnvVar } from '../../../utils/env';
+import { getEnvVar } from '@nuage/shared/utils/env';
 import Title from 'components/outputs/Title';
 import { View } from 'components/layout/View';
 import Text from 'components/outputs/Text';

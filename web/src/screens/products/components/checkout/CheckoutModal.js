@@ -4,7 +4,7 @@ import { useSelector } from 'react-redux';
 import { makeStyles } from '@material-ui/core/styles';
 import { SimpleImg } from 'react-simple-img';
 import { View } from 'components/layout/View';
-import { formatAmountString, objectToArray } from 'util/general';
+import { formatAmountString, objectToArray } from '@nuage/shared/utils/general';
 import { useConversion } from 'util/rates';
 import { currentCompanySelector } from 'redux/auth/selectors';
 import { conversionRatesSelector } from 'screens/accounts/redux/selectors';

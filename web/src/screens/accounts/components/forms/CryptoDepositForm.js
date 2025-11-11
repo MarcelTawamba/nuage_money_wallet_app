@@ -7,15 +7,15 @@ import PageContent from 'components/layout/page/PageContent';
 import Text from 'components/outputs/Text';
 import QR from 'components/outputs/QR';
 import OutputList from 'components/lists/OutputList';
-import { callApi, getBridgeCryptoDepositAddress } from 'util/rehive';
+import { callApi, getBridgeCryptoDepositAddress } from '@nuage/shared/utils/rehive';
 import { View } from 'components/layout/View';
-import { getCurrencyCode } from 'util/general';
+import { getCurrencyCode } from '@nuage/shared/utils/general';
 import Spinner from 'components/outputs/Spinner';
 import Info from 'components/outputs/Info';
 import { SimpleImg } from 'react-simple-img';
 import Skeleton from '@material-ui/lab/Skeleton';
 import AccountCircleIcon from '@material-ui/icons/AccountCircle';
-import { useBridgeCryptoDepositAddress } from 'hooks/bridgeAPI';
+import { useBridgeCryptoDepositAddress } from '@nuage/shared/hooks/bridgeAPI';
 import { useTranslation } from 'react-i18next';
 
 const useStyles = makeStyles(theme => ({

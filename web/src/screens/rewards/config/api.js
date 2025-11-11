@@ -1,4 +1,4 @@
-import { getCampaigns, getRewards } from 'util/rehive';
+import { getCampaigns, getRewards } from '@nuage/shared/utils/rehive';
 
 export function fetchData(variant, id, query) {
   let response = null;

@@ -1,7 +1,7 @@
 import { get } from 'lodash';
 import SubtypeCopyConfig, { getSubtypeCopyConfig } from '../config/SubtypeCopy';
-import { standardizeString } from 'util/general';
-import { useAppConfig } from 'hooks/useAppConfig';
+import { standardizeString } from '@nuage/shared/utils/general';
+import { useAppConfig } from '@nuage/shared/hooks/useAppConfig';
 import { getManualProcessingSubtypes } from 'util/bankConfig';
 
 export function getMainTransaction(transactions) {

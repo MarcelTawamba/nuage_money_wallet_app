@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { get } from 'lodash';
 import { trackFlow } from 'util/tracking';
 import { View, Text, Button } from 'components';
-import { resendVerification, getProfile } from 'util/rehive';
+import { resendVerification, getProfile } from '@nuage/shared/utils/rehive';
 import { Toast } from 'native-base';
 
 import ErrorOutput from 'components/outputs/ErrorOutput';

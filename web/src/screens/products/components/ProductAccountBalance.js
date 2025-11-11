@@ -1,6 +1,6 @@
 import React from 'react';
 import { makeStyles } from '@material-ui/styles';
-import { displayFormatDivisibility, getCurrencyCode } from 'util/general';
+import { displayFormatDivisibility, getCurrencyCode } from '@nuage/shared/utils/general';
 import CurrencySelector from '../../accounts/components/currency/CurrencySelector';
 import Text from 'components/outputs/Text';
 import { Hidden } from '@material-ui/core';

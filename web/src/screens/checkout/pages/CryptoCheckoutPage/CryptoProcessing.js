@@ -5,7 +5,7 @@ import Text from 'components/outputs/Text';
 
 import Spinner from 'components/outputs/Spinner';
 import OutputList from 'components/lists/OutputList';
-import { formatDivisibility, formatAmountString } from 'util/general';
+import { formatDivisibility, formatAmountString } from '@nuage/shared/utils/general';
 import { Box } from '@material-ui/core';
 import BitcoinTransactionList from '../../components/CheckoutTransactionList';
 import LottieImage from 'components/outputs/LottieImage';

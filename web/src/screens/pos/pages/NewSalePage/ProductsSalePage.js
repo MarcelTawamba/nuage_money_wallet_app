@@ -20,7 +20,7 @@ import {
   objectToArray,
   calculateInvoiceTotal,
   displayFormatDivisibility,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 import PageTitle from 'components/layout/page/PageTitle';
 import { View } from 'components/layout/View';
 

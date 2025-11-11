@@ -4,7 +4,7 @@ import Typography from 'components/outputs/Text';
 import { View } from 'components/layout/View';
 import Icon from 'components/outputs/NewIcon';
 import makeStyles from '@material-ui/styles/makeStyles';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 
 export default function Info(props) {
   let { id, langContext = {}, children, variant = 'info' } = props;

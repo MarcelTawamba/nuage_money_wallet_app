@@ -2,8 +2,8 @@ import React from 'react';
 import { get } from 'lodash';
 
 import { makeStyles } from '@material-ui/core/styles';
-import { standardizeString, formatOutputValue } from 'util/general';
-import { createBusinessUser } from 'util/rehive';
+import { standardizeString, formatOutputValue } from '@nuage/shared/utils/general';
+import { createBusinessUser } from '@nuage/shared/utils/rehive';
 import OutputList from 'components/lists/OutputList';
 import { useState } from 'react';
 import Text from 'components/outputs/Text';

@@ -3,7 +3,7 @@ import { makeStyles } from '@material-ui/core/styles';
 import IconButton from 'components/inputs/IconButton';
 import EmptyListMessage from 'components/lists/EmptyListMessage';
 
-import { formatAmountString } from 'util/general';
+import { formatAmountString } from '@nuage/shared/utils/general';
 import { useFieldArray, Controller } from 'react-hook-form';
 import Selector from './Selector';
 import Text from 'components/outputs/Text';

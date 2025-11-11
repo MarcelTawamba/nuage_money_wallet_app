@@ -24,7 +24,7 @@ import Toolbar from '@material-ui/core/Toolbar';
 import IconButton from '@material-ui/core/IconButton';
 import MenuIcon from '@material-ui/icons/Menu';
 import Icon from 'components/outputs/NewIcon';
-import useI18Language from 'hooks/useI18Language';
+import useI18Language from '@nuage/shared/hooks/useI18Language';
 export default function OnboardingContainer(props) {
   const theme = UI_useTheme();
   const horizontal = useMediaQuery(theme.breakpoints.down(950));

@@ -1,8 +1,8 @@
 import React from 'react';
 import { View } from 'components/layout/View';
 import { useSelector } from 'react-redux';
-import { getReferralCode } from 'util/rehive';
-import { copyToClipboard } from 'util/general';
+import { getReferralCode } from '@nuage/shared/utils/rehive';
+import { copyToClipboard } from '@nuage/shared/utils/general';
 import { useQuery } from 'react-query';
 import { userProfileSelector } from 'redux/rehive/selectors';
 import { currentCompanySelector } from 'redux/auth/selectors';

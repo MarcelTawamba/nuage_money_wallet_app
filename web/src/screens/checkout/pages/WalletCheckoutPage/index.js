@@ -8,7 +8,7 @@ import PaymentSuccess from 'screens/checkout/components/PaymentSuccess';
 import ExpiredTimerQuote from 'screens/checkout/components/ExpiredTimerQuote';
 import { currentSessionsSelector } from 'redux/auth/selectors';
 import { useSelector } from 'react-redux';
-import { initWithoutToken, initWithToken } from 'util/rehive';
+import { initWithoutToken, initWithToken } from '@nuage/shared/utils/rehive';
 
 export default function WalletCheckoutPage(props) {
   const { context, company } = props;

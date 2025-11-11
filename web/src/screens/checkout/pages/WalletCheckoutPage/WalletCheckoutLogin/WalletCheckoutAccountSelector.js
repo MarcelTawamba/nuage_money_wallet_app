@@ -8,13 +8,13 @@ import {
   getConversionPairs,
   getAccounts,
 } from 'screens/checkout/util/rehive';
-import { initWithoutToken, getProfile } from 'util/rehive';
+import { initWithoutToken, getProfile } from '@nuage/shared/utils/rehive';
 import {
   objectToArray,
   standardizeString,
   uuidv4,
   formatAmountString,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 import CardTitle from 'components/card/CardTitle';
 import Text from 'components/outputs/Text';
 import WalletCard from 'screens/accounts/components/currency/CurrencyCard';
@@ -24,7 +24,7 @@ import PageContent from 'components/layout/page/PageContent';
 import ErrorOutput from 'components/common/outputs/Error';
 import { renderRate } from 'util/rates';
 import { useQuery } from 'react-query';
-import { useRehive } from 'hooks/rehive';
+import { useRehive } from '@nuage/shared/hooks/rehive';
 import { View } from 'components/layout/View';
 
 function calculateAllowedConversionCurrencies(pairs, currencyCode) {

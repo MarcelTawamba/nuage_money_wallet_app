@@ -16,7 +16,7 @@ import {
   objectToArray,
   getCurrencyCode,
   formatDivisibility,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 import { conversionRatesSelector } from 'screens/accounts/redux/selectors';
 import chroma from 'chroma-js';
 import { makeStyles } from '@material-ui/core/styles';

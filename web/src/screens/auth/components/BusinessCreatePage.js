@@ -9,13 +9,13 @@ import {
   getBusinesses,
   initWithToken,
   getAccounts,
-} from 'util/rehive';
-import { getUserGroup, snakeString } from 'util/general';
+} from '@nuage/shared/utils/rehive';
+import { getUserGroup, snakeString } from '@nuage/shared/utils/general';
 import Dropdown from 'components/inputs/Dropdown';
 import { useQuery } from 'react-query';
 import { checkBusinessGroup } from 'util/business';
 import { useTranslation } from 'react-i18next';
-import { useBusinessSettings } from 'hooks/businessAPI';
+import { useBusinessSettings } from '@nuage/shared/hooks/businessAPI';
 import Spinner from 'components/outputs/Spinner';
 
 export default function BusinessCreatePage(props) {

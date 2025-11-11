@@ -20,7 +20,7 @@ import {
   removeEmptyFields,
   multiplyDivisibility,
   displayFormatDivisibility,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 import { difference, differenceWith, isEmpty, isEqual } from 'lodash';
 import ProductPricing from '../components/detail/ProductPricing';
 import ProductImages from '../components/detail/ProductImages';

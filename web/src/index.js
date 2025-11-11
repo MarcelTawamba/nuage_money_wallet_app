@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 import { createRoot } from 'react-dom/client';
 import * as Sentry from '@sentry/react';
-import { getEnvVar } from './utils/env';
+import { getEnvVar } from '@nuage/shared/utils/env';
 import 'typeface-roboto';
 import CssBaseline from '@material-ui/core/CssBaseline';
 import 'components/rehive/icons.css';
@@ -14,7 +14,7 @@ import * as serviceWorker from './serviceWorker';
 import ErrorBoundary from 'components/error/ErrorBoundary';
 import { BrowserRouter as Router } from 'react-router-dom';
 import { persistor, store } from 'redux/root/store';
-import { initWithoutToken } from 'util/rehive';
+import { initWithoutToken } from '@nuage/shared/utils/rehive';
 import AppContainer from './components/app';
 import { ConfigurationProvider } from 'components/contexts/ConfigurationContext';
 import { LanguageProvider } from 'components/contexts/LanguageContext';

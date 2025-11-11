@@ -8,7 +8,7 @@ import RedeemVoucherPage from './pages/RedeemVoucherPage';
 import TopUpUserPage from './pages/TopUpUserPage';
 import PrintQRPage from './pages/PrintQRPage';
 import PointOfSalePage from './pages/PointOfSalePage';
-import { useRehive } from 'hooks/rehive';
+import { useRehive } from '@nuage/shared/hooks/rehive';
 import { useBusiness } from 'contexts';
 
 /* components */

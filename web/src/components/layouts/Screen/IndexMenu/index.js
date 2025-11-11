@@ -6,7 +6,7 @@ import Modal from 'components/layout/Modal';
 import IconButton from 'components/inputs/IconButton';
 import Menu from './Menu';
 import Content from './Content';
-import { objectToArray } from 'util/general';
+import { objectToArray } from '@nuage/shared/utils/general';
 import ProfileHelpModal from 'components/outputs/ProfileHelpModal';
 
 export default function IndexMenu(props) {

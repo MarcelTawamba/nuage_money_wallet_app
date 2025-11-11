@@ -3,12 +3,12 @@ import Layout from 'components/layout/LayoutNew';
 
 import { makeStyles } from '@material-ui/core/styles';
 
-import { getMetrics, getMetricPoints } from 'util/rehive';
+import { getMetrics, getMetricPoints } from '@nuage/shared/utils/rehive';
 import { userProfileSelector } from 'redux/rehive/selectors';
 import { useSelector } from 'react-redux';
 import { useTheme } from 'components/app/context';
 import { formatAmountString, formatConvAmount } from 'util/rates';
-import { formatTime } from 'util/general';
+import { formatTime } from '@nuage/shared/utils/general';
 import SummaryValue from './components/SummaryValue';
 import Graphs from './components/Graphs';
 import ReportingHeader from './components/ReportingHeader';

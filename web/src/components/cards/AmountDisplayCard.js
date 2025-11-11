@@ -5,7 +5,7 @@ import {
   addCommas,
   getCurrencyCode,
   displayFormatDivisibility,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 import CurrencyBadge from 'screens/accounts/components/currency/CurrencyBadge';
 import Card from 'components/card/Card';
 import { View } from 'components/layout/View';

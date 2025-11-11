@@ -9,7 +9,7 @@ import {
   displayFormatDivisibility,
   formatTime,
   standardizeString,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 import CloseIcon from '@material-ui/icons/Close';
 import IconButton from 'components/inputs/IconButton';
 import Spinner from 'components/outputs/Spinner';

@@ -1,7 +1,7 @@
 import React from 'react';
 import { get } from 'lodash';
 import ModalSelector from 'components/inputs/ModalSelector';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 import CardTitle from 'components/card/CardTitle';
 import StripePayment from './StripePayment';
 import PaymentMethodSkeleton from './PaymentMethodSkeleton';

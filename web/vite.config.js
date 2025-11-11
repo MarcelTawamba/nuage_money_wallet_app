@@ -12,7 +12,16 @@ const pathsFromConfig = jsConfigPaths.compilerOptions.paths || {};
 // Convert paths to Vite alias format
 const aliasEntries = Object.entries(pathsFromConfig).reduce((acc, [key, paths]) => {
   const aliasKey = key.replace('/*', '');
-  const aliasPath = paths[0].replace('./', './src/').replace('/*', '');
+  let aliasPath = paths[0];
+  // If the path starts with '../', keep as is; if './', replace with './src/'
+  if (aliasPath.startsWith('./')) {
+    aliasPath = aliasPath.replace('./', './src/').replace('/*', '');
+  } else if (aliasPath.startsWith('../')) {
+    aliasPath = aliasPath.replace('/*', '');
+    aliasPath = resolve(__dirname, aliasPath);
+    acc[aliasKey] = aliasPath;
+    return acc;
+  }
   acc[aliasKey] = resolve(__dirname, aliasPath);
   return acc;
 }, {});
@@ -32,7 +41,6 @@ export default defineConfig({
       // Ensure node_modules/redux is resolved before any path aliases
       { find: /^redux$/, replacement: 'redux' },
       // Then add other aliases
-      { find: 'src', replacement: resolve(__dirname, 'src') },
       ...Object.entries(aliasEntries).map(([key, value]) => ({
         find: key,
         replacement: value
@@ -68,7 +76,7 @@ export default defineConfig({
   // Configure esbuild to handle JSX in .js files
   esbuild: {
     loader: 'jsx',
-    include: /src\/.*\.jsx?$/,
+    include: [/src\/.*\.jsx?$/, /..\/shared\/.*\.js$/],
     exclude: [],
     jsx: 'react-jsx',
   },

@@ -1,7 +1,7 @@
 import React from 'react';
 import makeStyles from '@material-ui/styles/makeStyles';
 import Text from 'components/outputs/Text';
-import { hexToRgb, formatAmountString } from 'util/general';
+import { hexToRgb, formatAmountString } from '@nuage/shared/utils/general';
 import Output from 'components/outputs/Output';
 
 export default function UnderpaidNotice(props) {

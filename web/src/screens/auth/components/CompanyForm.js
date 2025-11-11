@@ -10,7 +10,7 @@ import Input from 'components/inputs/Input';
 import * as inputs from 'config/inputs';
 import CompanyList from './CompanyList';
 import PageTitle from 'components/layout/page/PageTitle';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 import CompanyListItem from './CompanyListItem';
 import colors from 'config/config/defaults/colors.json';
 

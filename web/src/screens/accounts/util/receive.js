@@ -15,7 +15,7 @@ import {
   generateUrl,
   generateQueryString,
   formatDivisibility,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 
 function actualAmount(amount, services, rates, currency, display) {
   let sentenceString = '';

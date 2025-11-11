@@ -6,7 +6,7 @@ import {
   getTransactions,
   getNextTransactions,
   getPaymentRequests,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import { fetchAccounts as _fetchAccounts } from 'screens/accounts/redux/actions';
 import { View } from 'components/layout/View';
 import Text from 'components/outputs/Text';
@@ -27,7 +27,7 @@ import EmptyListPlaceholderImage from 'components/outputs/PlaceholderImage/empty
 import EmptyListMessage from 'components/lists/EmptyListMessage';
 import TransactionListItemSkeleton from './TransactionListItemSkeleton';
 import FilterBar from 'components/filter/FilterBar';
-import { searchToObj } from 'util/general';
+import { searchToObj } from '@nuage/shared/utils/general';
 import { useHistory } from 'react-router-dom';
 import Scrollbars from 'react-custom-scrollbars-better';
 import { useConversionsTransactionList } from 'util/rates';

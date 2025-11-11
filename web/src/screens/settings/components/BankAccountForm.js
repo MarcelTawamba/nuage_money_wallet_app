@@ -30,7 +30,7 @@ import {
   createBankAccount,
   addBankAccountCurrency,
   deleteBankAccountCurrency,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import Input from 'components/inputs/Input';
 import { View } from 'components/layout/View';
 import ErrorOutput from 'components/outputs/Error';
@@ -38,7 +38,7 @@ import context from 'components/app/context';
 import PageButtons from 'components/layout/page/PageButtons';
 import { useSelector } from 'react-redux';
 import { configSettingsSelector, userAddressesSelector, userProfileSelector } from 'redux/rehive/selectors';
-import useI18Language from 'hooks/useI18Language';
+import useI18Language from '@nuage/shared/hooks/useI18Language';
 
 // Custom component for owner address fields
 const OwnerAddressFields = ({ formikProps, hideFields = [], explicitFields = [], showTitle = false }) => {

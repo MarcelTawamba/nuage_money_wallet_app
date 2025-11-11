@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import makeStyles from '@material-ui/styles/makeStyles';
 import { useSelector } from 'react-redux';
 
-import { formatAmountString } from 'util/general';
+import { formatAmountString } from '@nuage/shared/utils/general';
 import Text from 'components/outputs/Text';
 
 import Spinner from 'components/outputs/Spinner';

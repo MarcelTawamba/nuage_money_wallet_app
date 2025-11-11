@@ -7,7 +7,7 @@ import {
   getUserGroup,
   paramsToSearch,
 } from './general';
-import { getEnvVar } from './env';
+import { getEnvVar } from '../utils/env';
 export const staging = false;
 export let servicesInit = false;
 
@@ -194,6 +194,7 @@ export const getMFAAuthenticators = (query = '') =>
   callApi('GET', `${rehive_base_url}/auth/mfa/authenticators/?${query}`);
 
 export const createMFAAuthenticator = (type, details = {}) => {
+  // alternate to enableSMS, enableToken
   // type: "totp", "sms", "static"
 
   const payload = { type, details };
@@ -1997,230 +1998,140 @@ export const fetchItems = (type, context) => {
     default:
       break;
   }
+
+  return Promise.resolve(response);
 };
 
-// seller
-export const getOrders = (sellerId, search = '') =>
+export const fetchItem = (type, id) => {
+  let response = null;
+  switch (type) {
+    case 'mobile':
+    case 'mobiles':
+      response = getMobiles(id);
+      break;
+    case 'address':
+    case 'addresses':
+      response = getAddresses(id);
+      break;
+    case 'email':
+    case 'emails':
+      response = getEmails(id);
+      break;
+    case 'crypto_account':
+    case 'cryptoAccount':
+      response = getCryptoAccounts(id);
+      break;
+    case 'bank_account':
+    case 'bankAccount':
+      response = getBankAccounts(id);
+      break;
+    default:
+  }
+
+  return Promise.resolve(response);
+};
+export const getCompanyAppConfig = (companyId, doThrow = true) =>
   callApi(
     'GET',
-    product_service_url + '/manager/sellers/' + sellerId + '/orders/' + search,
+    app_service_url + '/public/company/?company_id=' + companyId,
+    null,
+    {
+      doThrow,
+    },
   );
 
-export const getOrder = (sellerId, orderId) =>
+export const getUserAppConfig = (doThrow = true) =>
+  callApi('GET', app_service_url + '/user/', null, {
+    doThrow,
+  });
+
+export const updateUserAppConfig = () =>
+  callApi('PATCH', app_service_url + '/user/');
+
+// WALLET SERVICE
+
+export const getCompanyByDomain = domain =>
+  callApi('GET', `${app_service_url}/public/company/?domain=${domain}`, null, {
+    doThrow: true,
+  });
+
+export const getCompanyByID = companyId =>
   callApi(
     'GET',
-    product_service_url +
-      '/manager/sellers/' +
-      sellerId +
-      '/orders/' +
-      orderId +
-      '/',
+    `${app_service_url}/public/company/?company=${companyId}`,
+    null,
+    {
+      doThrow: true,
+    },
   );
 
-export const createOrder = (sellerId, data) =>
-  callApi(
-    'POST',
-    product_service_url + '/manager/sellers/' + sellerId + '/orders/',
-    data,
-  );
-export const updateOrder = (sellerId, orderId, data) =>
-  callApi(
-    'PATCH',
-    product_service_url +
-      '/manager/sellers/' +
-      sellerId +
-      '/orders/' +
-      orderId +
-      '/',
-    data,
-  );
+export const getUserLocales = (doThrow = true) =>
+  callApi('GET', app_service_url + '/user/locales/', null, {
+    doThrow,
+  });
 
-// items
-export const getOrderItems = (sellerId, orderId) =>
+export const getUserLocale = (id, doThrow = true) =>
+  callApi('GET', app_service_url + '/user/locales/' + id + '/', null, {
+    doThrow,
+  });
+
+export const updateUserLocale = (id, data) =>
+  callApi('PATCH', app_service_url + '/user/locales/' + id + '/', data);
+
+export const getLocales = (company, doThrow = true) =>
   callApi(
     'GET',
-    product_service_url +
-      '/manager/sellers/' +
-      sellerId +
-      '/orders/' +
-      orderId +
-      '/items/',
+    app_service_url + `/public/company/${company}/locales/`,
+    null,
+    {
+      doThrow,
+    },
   );
 
-export const getOrderItem = (sellerId, orderId, itemId) =>
+export const getLocale = (company, id, doThrow = true) =>
   callApi(
     'GET',
-    product_service_url +
-      '/manager/sellers/' +
-      sellerId +
-      '/orders/' +
-      orderId +
-      '/items/' +
-      itemId +
-      '/',
+    app_service_url + `/public/company/${company}/locales/${id}/`,
+    null,
+    {
+      doThrow,
+    },
   );
 
-export const createOrderItem = (sellerId, orderId, data) =>
-  callApi(
-    'POST',
-    product_service_url +
-      '/manager/sellers/' +
-      sellerId +
-      '/orders/' +
-      orderId +
-      '/items/',
-    data,
-  );
+/* BRIDGE SERVICE */
+export const createUserKYCLink = data => {
+  return callApi('POST', bridge_service_url + '/user/kyc-links/', data);
+};
 
-export const updateOrderItem = (sellerId, orderId, itemId, data) =>
-  callApi(
-    'PATCH',
-    product_service_url +
-      '/manager/sellers/' +
-      sellerId +
-      '/orders/' +
-      orderId +
-      '/items/' +
-      itemId +
-      '/',
-    data,
-  );
+export const getBridgeCryptoDepositAddress = (currency_code, account_currency, chain) => {
+  return callApi('POST', bridge_service_url + '/user/crypto-deposit/', {
+    "currency": currency_code,
+    "account_currency": account_currency,
+    "chain": chain
+  });
+};
 
-export const deleteOrderItem = (sellerId, orderId, itemId) =>
-  callApi(
-    'DELETE',
-    product_service_url +
-      '/manager/sellers/' +
-      sellerId +
-      '/orders/' +
-      orderId +
-      '/items/' +
-      itemId +
-      '/',
-  );
+// Virtual Account endpoints
+export const getUserVirtualAccounts = () => {
+  return callApi('GET', bridge_service_url + '/user/virtual-accounts/');
+};
 
-// payments
-export const getOrderPayments = (sellerId, orderId) =>
-  callApi(
-    'GET',
-    product_service_url +
-      '/manager/sellers/' +
-      sellerId +
-      '/orders/' +
-      orderId +
-      '/payments/',
-  );
+export const createUserVirtualAccount = (data) => {
+  return callApi('POST', bridge_service_url + '/user/virtual-accounts/', data);
+};
 
-export const getOrderPayment = (sellerId, orderId, paymentId) =>
-  callApi(
-    'GET',
-    product_service_url +
-      '/manager/sellers/' +
-      sellerId +
-      '/orders/' +
-      orderId +
-      '/payments/' +
-      paymentId +
-      '/',
-  );
+export const getUserVirtualAccount = (identifier) => {
+  return callApi('GET', bridge_service_url + `/user/virtual-accounts/${identifier}/`);
+};
 
-export const createOrderPayment = (sellerId, orderId, data) =>
-  callApi(
-    'POST',
-    product_service_url +
-      '/manager/sellers/' +
-      sellerId +
-      '/orders/' +
-      orderId +
-      '/payments/',
-    data,
-  );
+export const getUserCurrencies = () => {
+  return callApi('GET', bridge_service_url + '/user/currencies/');
+};
 
-export const updateOrderPayment = (sellerId, orderId, paymentId, data) =>
-  callApi(
-    'PATCH',
-    product_service_url +
-      '/manager/sellers/' +
-      sellerId +
-      '/orders/' +
-      orderId +
-      '/payments/' +
-      paymentId +
-      '/',
-    data,
-  );
+export const getUserCurrency = (identifier) => {
+  return callApi('GET', bridge_service_url + `/user/currencies/${identifier}/`);
+};
 
-export const deleteOrderPayment = (sellerId, orderId, paymentId) =>
-  callApi(
-    'DELETE',
-    product_service_url +
-      '/manager/sellers/' +
-      sellerId +
-      '/orders/' +
-      orderId +
-      '/payments/' +
-      paymentId +
-      '/',
-  );
-
-// refunds
-export const getOrderRefunds = (sellerId, orderId) =>
-  callApi(
-    'GET',
-    product_service_url +
-      '/manager/sellers/' +
-      sellerId +
-      '/orders/' +
-      orderId +
-      '/refunds/',
-  );
-
-export const getOrderRefund = (sellerId, orderId, paymentId) =>
-  callApi(
-    'GET',
-    product_service_url +
-      '/manager/sellers/' +
-      sellerId +
-      '/orders/' +
-      orderId +
-      '/refunds/' +
-      paymentId +
-      '/',
-  );
-
-export const createOrderRefund = (sellerId, orderId, data) =>
-  callApi(
-    'POST',
-    product_service_url +
-      '/manager/sellers/' +
-      sellerId +
-      '/orders/' +
-      orderId +
-      '/refunds/',
-    data,
-  );
-
-export const updateOrderRefund = (sellerId, orderId, data) =>
-  callApi(
-    'PATCH',
-    product_service_url +
-      '/manager/sellers/' +
-      sellerId +
-      '/orders/' +
-      orderId +
-      '/refunds/',
-    data,
-  );
-
-export const deleteOrderRefund = (sellerId, orderId, paymentId) =>
-  callApi(
-    'DELETE',
-    product_service_url +
-      '/manager/sellers/' +
-      sellerId +
-      '/orders/' +
-      orderId +
-      '/refunds/' +
-      paymentId +
-      '/',
-  );
+export const getUserExchangeRates = (from, to) => {
+  return callApi('GET', bridge_service_url + `/user/exchange-rates/?from=${from}&to=${to}`);
+};

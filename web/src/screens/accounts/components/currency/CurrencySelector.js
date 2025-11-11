@@ -5,7 +5,7 @@ import InputLabel from '@material-ui/core/InputLabel';
 import Select from '@material-ui/core/Select';
 import context from 'components/app/context';
 import { get } from 'lodash';
-import { getCurrencyCode } from 'util/general';
+import { getCurrencyCode } from '@nuage/shared/utils/general';
 
 const CurrencySelector = props => {
   const {

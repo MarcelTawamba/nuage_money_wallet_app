@@ -11,7 +11,7 @@ import MuiTextField from '@material-ui/core/TextField';
 import AddCircleOutlineIcon from '@material-ui/icons/AddCircleOutline';
 import RemoveCircleOutlineIcon from '@material-ui/icons/RemoveCircleOutline';
 import ButtonList from 'components/lists/ButtonList';
-import { formatAmountString } from 'util/general';
+import { formatAmountString } from '@nuage/shared/utils/general';
 import { isArray } from 'lodash';
 
 const useStyles = makeStyles(() => ({

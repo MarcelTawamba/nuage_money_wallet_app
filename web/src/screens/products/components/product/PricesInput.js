@@ -1,7 +1,7 @@
 import React from 'react';
 import makeStyles from '@material-ui/styles/makeStyles';
 import Selector from 'components/inputs/Selector';
-import { mapOptions } from 'util/general';
+import { mapOptions } from '@nuage/shared/utils/general';
 import Input from 'components/inputs/Input';
 
 export default function PricesInput(props) {

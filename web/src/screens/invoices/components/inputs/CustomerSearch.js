@@ -4,7 +4,7 @@ import { throttle } from 'lodash';
 import TextField from '@material-ui/core/TextField';
 import Autocomplete from '@material-ui/lab/Autocomplete';
 import { Controller, useFormContext } from 'react-hook-form';
-import { getBusinessUsers } from 'util/rehive';
+import { getBusinessUsers } from '@nuage/shared/utils/rehive';
 import { useEffect } from 'react';
 import { Box } from '@material-ui/core';
 import Avatar from '@material-ui/core/Avatar';
@@ -12,7 +12,7 @@ import { View } from 'components/layout/View';
 import Text from 'components/outputs/Text';
 import { emailPattern, validateEmail, validateMobile } from 'util/validation';
 import Inputs from 'components/inputs';
-import useI18Language from 'hooks/useI18Language';
+import useI18Language from '@nuage/shared/hooks/useI18Language';
 
 const useStyles = makeStyles(theme => ({
   paper: {

@@ -8,9 +8,9 @@ import Text from 'components/outputs/Text';
 import ConfirmPage from 'components/layout/page/ConfirmPageNew';
 
 import { renderRate } from 'util/rates';
-import { formatAmountString, toDivisibility } from 'util/general';
+import { formatAmountString, toDivisibility } from '@nuage/shared/utils/general';
 import Spinner from 'components/outputs/Spinner';
-import { createConversion } from 'util/rehive';
+import { createConversion } from '@nuage/shared/utils/rehive';
 import ErrorOutput from 'components/outputs/Error';
 import PageButtons from 'components/layout/page/PageButtons';
 import PageContent from 'components/layout/page/PageContent';

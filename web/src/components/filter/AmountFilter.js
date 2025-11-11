@@ -7,7 +7,7 @@ import { makeStyles } from '@material-ui/styles';
 import Text from 'components/outputs/Text';
 import { amountFilterMap, parseFilters } from 'util/filters';
 import { useHistory } from 'react-router-dom';
-import { searchToObj } from 'util/general';
+import { searchToObj } from '@nuage/shared/utils/general';
 
 export default function AmountFilter(props) {
   const { config, currency, id } = props;

@@ -7,7 +7,7 @@ import TableCell from '@material-ui/core/TableCell';
 import TableContainer from '@material-ui/core/TableContainer';
 import TableHead from '@material-ui/core/TableHead';
 import TableRow from '@material-ui/core/TableRow';
-import { formatOutputValue } from 'util/general';
+import { formatOutputValue } from '@nuage/shared/utils/general';
 import Text from 'components/outputs/Text';
 import Scrollbars from 'react-custom-scrollbars-better';
 

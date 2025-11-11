@@ -1,7 +1,7 @@
 import React from 'react';
 
 import { makeStyles, useTheme as useMuiTheme } from '@material-ui/core/styles';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 import Text from 'components/outputs/Text';
 import { Button } from 'components/inputs/Button';
 

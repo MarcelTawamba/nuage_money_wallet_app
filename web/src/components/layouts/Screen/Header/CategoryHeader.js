@@ -2,7 +2,7 @@ import React from 'react';
 import { makeStyles } from '@material-ui/core/styles';
 import Hidden from '@material-ui/core/Hidden';
 import Text from 'components/outputs/Text';
-import { objectToArray } from 'util/general';
+import { objectToArray } from '@nuage/shared/utils/general';
 import Tabs from './Tabs';
 import { Box } from '@material-ui/core';
 import FilterBar from 'components/filter/FilterBar';

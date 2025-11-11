@@ -6,7 +6,7 @@ import Spinner from 'components/outputs/Spinner';
 import { useLocation } from 'react-router-dom';
 import makeStyles from '@material-ui/styles/makeStyles';
 import Text from 'components/outputs/Text';
-import { safeParams } from 'util/general';
+import { safeParams } from '@nuage/shared/utils/general';
 import LottieImage from 'components/outputs/LottieImage';
 
 const PublicStripeRedirectPage = props => {

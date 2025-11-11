@@ -2,7 +2,7 @@ import React from 'react';
 import { View } from 'components/layout/View';
 import Text from 'components/outputs/Text';
 import PrivacyText from 'components/outputs/PrivacyText';
-import { addCommas, getCurrencyCode } from 'util/general';
+import { addCommas, getCurrencyCode } from '@nuage/shared/utils/general';
 import makeStyles from '@material-ui/styles/makeStyles';
 import IconLabelButton from './IconLabelButton';
 import AccountIcon from './account/AccountIcon';

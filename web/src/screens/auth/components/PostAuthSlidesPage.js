@@ -8,7 +8,7 @@ import { intersection } from 'lodash';
 import { onAuthSuccess } from 'redux/auth/actions';
 import Slides from 'components/outputs/Slides';
 import { currentCompanyServicesSelector } from 'redux/auth/selectors';
-import { useKYCLink } from 'hooks/bridgeAPI';
+import { useKYCLink } from '@nuage/shared/hooks/bridgeAPI';
 import { SplashScreen } from 'components/rehive/SplashScreen';
 
 const PostAuthSlidesPage = props => {

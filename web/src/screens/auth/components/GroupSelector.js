@@ -4,7 +4,7 @@ import makeStyles from '@material-ui/styles/makeStyles';
 import CardBase from '@material-ui/core/Card';
 import CardTitle from 'components/card/CardTitle';
 import Text from 'components/outputs/Text';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 import DropdownSelector from 'components/inputs/DropdownSelector';
 
 const availableIcons = ['merchant', 'business', 'supplier', 'customer'];

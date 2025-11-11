@@ -11,7 +11,7 @@ import Avatar from '@material-ui/core/Avatar';
 import { View } from 'components/layout/View';
 import Text from 'components/outputs/Text';
 import { getProducts } from 'screens/products_admin/util/rehive';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 import { useTranslation } from 'react-i18next';
 
 const useStyles = makeStyles(theme => ({

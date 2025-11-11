@@ -1,7 +1,8 @@
 import React from 'react';
 
 import { Box } from '@material-ui/core';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
+import { formatAmountString } from '@nuage/shared/utils/general';
 import Text from 'components/outputs/Text';
 import Status from 'components/outputs/Status';
 import { formatAmountString } from 'util/general';

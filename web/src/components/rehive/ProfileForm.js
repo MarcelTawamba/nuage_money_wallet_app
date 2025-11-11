@@ -4,7 +4,7 @@ import { Formik, Form as HtmlForm } from 'formik';
 import { get, set, isEmpty, get as lodashGet } from 'lodash'; // Ensure lodashGet is imported
 
 import * as inputs from 'config/inputs';
-import { updateItem } from 'util/rehive';
+import { updateItem } from '@nuage/shared/utils/rehive';
 import Input from 'components/inputs/Input';
 import { View } from 'components/layout/View';
 import Text from 'components/outputs/Text';
@@ -12,7 +12,7 @@ import Text from 'components/outputs/Text';
 import Empty from 'config/empty';
 import ButtonList from 'components/lists/ButtonList';
 import { getName, getCode } from 'country-list';
-// import { isBusiness } from 'util/general';
+// import { isBusiness } from '@nuage/shared/utils/general';
 import { useToast } from 'components/contexts/ToastContext'; // Import useToast
 
 // Helper to flatten nested objects

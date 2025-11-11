@@ -5,7 +5,7 @@ import FormControl from '@material-ui/core/FormControl';
 import SimpleSelect from '@material-ui/core/Select';
 import { FormHelperText, Chip } from '@material-ui/core';
 import { makeStyles, useTheme } from '@material-ui/styles';
-import useI18Language from 'hooks/useI18Language';
+import useI18Language from '@nuage/shared/hooks/useI18Language';
 import { isObject } from 'lodash';
 
 const useStyles = makeStyles(theme => ({

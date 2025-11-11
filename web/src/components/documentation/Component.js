@@ -3,7 +3,7 @@ import { Typography, Box } from '@material-ui/core';
 import FeaturesList from './FeaturesList';
 import PropsList from './PropsList';
 import Text from 'components/outputs/Text';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 
 import Components from 'components';
 import EmptyListMessage from 'components/lists/EmptyListMessage';

@@ -1,10 +1,10 @@
-import { concatAddress } from 'util/general';
+import { concatAddress } from '@nuage/shared/utils/general';
 
 import { deleteData } from 'util/api';
 import { EMPTY_ADDRESS } from 'config/empty';
 import * as Inputs from 'config/inputs';
 import { getCode } from 'country-list';
-import { createAddress, updateItem } from 'util/rehive';
+import { createAddress, updateItem } from '@nuage/shared/utils/rehive';
 
 export async function createData(values, control, props) {
   const { itemId, onSuccess, pageId, showToast, setSubmitting } = props;

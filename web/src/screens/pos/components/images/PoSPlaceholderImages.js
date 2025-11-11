@@ -14,7 +14,7 @@ import Sale from './Sale';
 import QR from './QR';
 import makeStyles from '@material-ui/styles/makeStyles';
 import Text from 'components/outputs/Text';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 import { useTheme } from 'components/app/context';
 import Hover from 'components/layout/Hover';
 

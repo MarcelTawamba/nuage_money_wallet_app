@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 
 import { useQuery } from 'react-query';
-import { getBusinessCategories } from 'util/rehive';
+import { getBusinessCategories } from '@nuage/shared/utils/rehive';
 import RadioMultiList from 'components/inputs/RadioMultiList';
 import Spinner from 'components/outputs/Spinner';
 

@@ -2,7 +2,7 @@ import React, { useMemo, useState, useEffect } from 'react';
 import FileUpload from 'components/inputs/NewFileUpload';
 import { View } from 'components/layout/View';
 import Text from 'components/outputs/Text';
-import { useDocumentsFetch } from 'hooks/documentAPI';
+import { useDocumentsFetch } from '@nuage/shared/hooks/documentAPI';
 import { isEmpty } from 'lodash';
 import { ListItem } from '@material-ui/core';
 import moment from 'moment';

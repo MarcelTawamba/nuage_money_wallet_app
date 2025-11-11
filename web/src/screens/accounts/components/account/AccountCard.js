@@ -5,7 +5,7 @@ import Card from 'components/card/Card';
 import { View } from 'components/layout/View';
 import Text from 'components/outputs/Text';
 import AccountIcon from './AccountIcon';
-import { addCommas, getCurrencyCode } from 'util/general';
+import { addCommas, getCurrencyCode } from '@nuage/shared/utils/general';
 import { useSelector } from 'react-redux';
 import { conversionRatesSelector } from 'screens/accounts/redux/selectors';
 import { calculateAccountTotal } from 'screens/accounts/util/accounts';

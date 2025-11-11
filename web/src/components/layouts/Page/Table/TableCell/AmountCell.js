@@ -4,7 +4,7 @@ import { makeStyles } from '@material-ui/core/styles';
 import TableCell from '@material-ui/core/TableCell';
 
 import Text from 'components/outputs/Text';
-import { displayFormatDivisibility, getCurrencyCode } from 'util/general';
+import { displayFormatDivisibility, getCurrencyCode } from '@nuage/shared/utils/general';
 
 const useStyles = makeStyles(theme => ({
   container: {

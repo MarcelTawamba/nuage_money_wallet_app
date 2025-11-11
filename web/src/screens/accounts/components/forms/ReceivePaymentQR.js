@@ -5,7 +5,7 @@ import moment from 'moment';
 import { View } from 'components/layout/View';
 import Text from 'components/outputs/Text';
 import { formatDecimals, calculateRate, renderRate } from 'util/rates';
-import { paramsToSearch, getCurrencyCode } from 'util/general';
+import { paramsToSearch, getCurrencyCode } from '@nuage/shared/utils/general';
 
 const ReceivePaymentQR = props => {
   const {

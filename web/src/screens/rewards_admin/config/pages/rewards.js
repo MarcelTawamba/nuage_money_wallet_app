@@ -2,7 +2,7 @@ import {
   getRewardsAdmin,
   updateRewardAdmin,
   createRewardAdmin,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 
 async function fetchData() {
   try {

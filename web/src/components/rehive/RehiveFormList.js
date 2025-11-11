@@ -22,14 +22,14 @@ import {
   concatAddress,
   concatBankAccount,
   getCurrencyCode,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 import {
   primaryItem,
   setActiveCurrency,
   deleteItem,
   resendVerification,
   submitOTP,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import { AddressForm } from './AddressForm';
 
 class RehiveFormList extends Component {

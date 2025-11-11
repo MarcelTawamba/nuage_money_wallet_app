@@ -4,7 +4,7 @@ import Screen from 'components/layouts/Screen';
 import screen from './config/screen';
 import { useSelector } from 'react-redux';
 import { walletsSelector } from 'screens/accounts/redux/selectors';
-import { useGetSellers } from 'hooks/businessAPI';
+import { useGetSellers } from '@nuage/shared/hooks/businessAPI';
 import { useRehiveContext } from 'contexts';
 
 export default function OrdersContainer(props) {

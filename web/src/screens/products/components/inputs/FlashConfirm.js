@@ -7,7 +7,7 @@ import ResultPage from 'components/layout/ResultPage';
 import ConfirmPage from 'components/layout/ConfirmPageNew';
 import ErrorOutput from 'components/outputs/ErrorOutput';
 import { Input } from '.';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 import { formatAmountString } from 'util/rates';
 import { InputGroup } from 'native-base';
 

@@ -7,7 +7,7 @@ import DoneIcon from '@material-ui/icons/Done';
 import ErrorIcon from '@material-ui/icons/Error';
 import PendingIcon from '@material-ui/icons/HourglassEmpty';
 import { Tooltip } from '@material-ui/core';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 
 const OutputStatus = props => {
   const { value, values, label, onClick, status, disabled } = props;

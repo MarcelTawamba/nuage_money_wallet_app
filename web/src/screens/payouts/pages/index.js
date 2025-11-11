@@ -3,7 +3,7 @@ import {
   getBusinessPayouts,
   getBusinessPayoutTransactions,
   createBusinessPayout,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import PayoutDetailHeader from '../components/PayoutDetailHeader';
 import DestinationsSection from '../components/DestinationsSection';
 

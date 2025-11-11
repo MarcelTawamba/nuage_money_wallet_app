@@ -5,7 +5,7 @@ import { useSelector } from 'react-redux';
 import { companiesSelector } from 'redux/auth/selectors';
 import { View } from 'components/layout/View';
 import { Button } from 'components/inputs/Button';
-import { resendMobileVerification } from 'util/rehive';
+import { resendMobileVerification } from '@nuage/shared/utils/rehive';
 import { useToast } from 'components/contexts/ToastContext';
 import Icon from 'components/outputs/NewIcon';
 import Text from 'components/outputs/Text';

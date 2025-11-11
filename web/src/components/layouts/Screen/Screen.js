@@ -8,7 +8,7 @@ import {
   parseScreenUrl,
   calculateInvoiceTotal,
   compareValue,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 import { useForm } from 'react-hook-form';
 import Modal from 'components/layout/Modal';
 import ReceiptPage from 'screens/checkout/pages/ReceiptPage';
@@ -18,7 +18,7 @@ import { LanguageProvider } from 'components/contexts/LanguageContext';
 import ApiToken from 'screens/developers/components/modals/ApiToken';
 import InvoiceRefundModal from 'screens/invoices/components/modals/InvoiceRefundModal';
 import { userTiersSelector } from 'screens/accounts/redux/selectors';
-import { useRehive } from 'hooks/rehive';
+import { useRehive } from '@nuage/shared/hooks/rehive';
 import { useDispatch } from 'react-redux';
 
 export default function Screen(props) {

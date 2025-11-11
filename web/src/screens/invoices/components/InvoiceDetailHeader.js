@@ -2,15 +2,13 @@ import React, { useEffect, useState } from 'react';
 import moment from 'moment';
 
 import { Box, CircularProgress } from '@material-ui/core';
-import { standardizeString } from 'util/general';
-import Text from 'components/outputs/Text';
-import Status from 'components/outputs/Status';
-import { formatAmountString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
+import { formatAmountString } from '@nuage/shared/utils/general';
 // import { Button } from 'components/inputs/Button';
 
 import FormControlLabel from '@material-ui/core/FormControlLabel';
 import MuiSwitch from '@material-ui/core/Switch';
-import { updateBusinessInvoice } from 'util/rehive';
+import { updateBusinessInvoice } from '@nuage/shared/utils/rehive';
 import { useTranslation } from 'react-i18next';
 
 export default function InvoiceDetailHeader(props) {

@@ -5,7 +5,7 @@ import { useTheme as useMuiTheme } from '@material-ui/core/styles';
 import { Grid, useMediaQuery } from '@material-ui/core';
 import CardLayout from 'components/card/CardLayout';
 import { get } from 'lodash';
-import { formatAmountString } from 'util/general';
+import { formatAmountString } from '@nuage/shared/utils/general';
 import { Button } from 'components/inputs/Button';
 import { View } from 'components/layout/View';
 import Text from 'components/outputs/Text';

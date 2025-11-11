@@ -1,8 +1,8 @@
 import React, { useEffect, useState } from 'react';
 import { get } from 'lodash';
 import { makeStyles } from '@material-ui/styles';
-import { getProductCategories } from 'util/rehive';
-import { arrayToObject } from 'util/general';
+import { getProductCategories } from '@nuage/shared/utils/rehive';
+import { arrayToObject } from '@nuage/shared/utils/general';
 import Spinner from 'components/outputs/Spinner';
 import CheckboxMultiList from 'components/inputs/CheckboxMultiList';
 import Modal from 'components/layout/Modal';

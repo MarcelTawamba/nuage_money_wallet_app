@@ -1,6 +1,6 @@
 import React from 'react';
 import { useTheme } from 'components/app/context';
-import { getCurrencyCode } from 'util/general';
+import { getCurrencyCode } from '@nuage/shared/utils/general';
 import { useTheme as useThemeMui } from '@material-ui/core/styles';
 import useMediaQuery from '@material-ui/core/useMediaQuery';
 

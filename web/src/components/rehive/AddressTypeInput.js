@@ -2,7 +2,7 @@ import React from 'react';
 import { useSelector } from 'react-redux';
 import RadioSelector from 'components/inputs/RadioSelector';
 import addresses from './config/addresses';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 import CheckboxList from 'components/inputs/CheckboxList';
 import { configProfileStateSelector } from 'redux/rehive/selectors';
 

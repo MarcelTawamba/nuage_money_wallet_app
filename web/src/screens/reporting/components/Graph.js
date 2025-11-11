@@ -7,7 +7,7 @@ import { Defs, linearGradientDef } from '@nivo/core';
 import Text from 'components/outputs/Text';
 import Spinner from 'components/outputs/Spinner';
 import { formatAmountString, formatConvAmount } from 'util/rates';
-import { formatTime, objectToArray } from 'util/general';
+import { formatTime, objectToArray } from '@nuage/shared/utils/general';
 import EmptyListMessage from 'components/lists/EmptyListMessage';
 import { range, unionBy, orderBy } from 'lodash';
 import { TIMES } from 'util/date';

@@ -1,5 +1,5 @@
 import { useQuery } from 'react-query';
-import { getAddresses } from 'shared/utils/rehive';
+import { getAddresses } from '@nuage/shared/utils/rehive';
 
 export function useAddressesFetch(key = '', enabled = true) {
   const queryResult = useQuery(

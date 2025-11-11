@@ -1,7 +1,7 @@
 import React from 'react';
 import { get } from 'lodash';
 
-import { formatOutputValue, standardizeString } from 'util/general';
+import { formatOutputValue, standardizeString } from '@nuage/shared/utils/general';
 import MuiTableCell from '@material-ui/core/TableCell';
 import Skeleton from '@material-ui/lab/Skeleton';
 

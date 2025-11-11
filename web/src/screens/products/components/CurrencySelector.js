@@ -3,7 +3,7 @@ import FormControl from '@material-ui/core/FormControl';
 import MenuItem from '@material-ui/core/MenuItem';
 import Select from '@material-ui/core/Select';
 import { useTheme } from 'components/app/context';
-import { getCurrencyCode } from 'util/general';
+import { getCurrencyCode } from '@nuage/shared/utils/general';
 import CurrencyBadge from 'screens/accounts/components/currency/CurrencyBadge';
 import Text from 'components/outputs/Text';
 

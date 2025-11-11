@@ -10,7 +10,7 @@ import { useHistory } from 'react-router-dom';
 
 import Spinner from 'components/outputs/Spinner';
 import Text from 'components/outputs/Text';
-import { createManagerRedemption, verifyManagerVoucherCode } from 'util/rehive';
+import { createManagerRedemption, verifyManagerVoucherCode } from '@nuage/shared/utils/rehive';
 import ErrorOutput from 'components/outputs/Error';
 import OutputList from 'components/lists/OutputList';
 

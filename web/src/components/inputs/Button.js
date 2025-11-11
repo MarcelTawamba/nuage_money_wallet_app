@@ -8,7 +8,7 @@ import { makeStyles } from '@material-ui/styles';
 import Text from 'components/outputs/Text';
 import Hover from 'components/layout/Hover';
 import Icon from 'components/outputs/Icon';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 import en from '../../config/locales/en';
 import { Tooltip } from '@material-ui/core';
 import { useTranslation } from 'react-i18next';

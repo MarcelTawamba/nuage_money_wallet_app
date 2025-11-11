@@ -4,7 +4,7 @@ import { makeStyles } from '@material-ui/styles';
 
 import Text from 'components/outputs/Text';
 import NotificationManageList from './NotificationManageList';
-import { getNotifications } from 'util/rehive';
+import { getNotifications } from '@nuage/shared/utils/rehive';
 import Spinner from 'components/outputs/Spinner';
 import PageContent from 'components/layout/page/PageContent';
 import Tabs from 'components/menu/Tabs';

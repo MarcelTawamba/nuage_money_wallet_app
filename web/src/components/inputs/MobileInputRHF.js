@@ -3,7 +3,7 @@ import PhoneInput from 'react-phone-input-2';
 import { makeStyles } from '@material-ui/core/styles';
 import 'react-phone-input-2/lib/material.css';
 import { FormHelperText } from '@material-ui/core';
-import useI18Language from 'hooks/useI18Language';
+import useI18Language from '@nuage/shared/hooks/useI18Language';
 
 export default function MobileInputRHF(props) {
   const { getI18Translation } = useI18Language();

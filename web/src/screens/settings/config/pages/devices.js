@@ -1,5 +1,5 @@
 import { statusText } from 'screens/settings/util';
-import { getDevices, deleteDevice } from 'util/rehive';
+import { getDevices, deleteDevice } from '@nuage/shared/utils/rehive';
 import FormList from 'screens/settings/components/FormList';
 import DeviceItem from 'screens/settings/components/DeviceItem';
 

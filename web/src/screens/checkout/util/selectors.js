@@ -5,7 +5,7 @@ import {
   arrayToObjectNested,
   shiftToStart,
   removeDuplicates,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 
 // when making accs selector, create helper function that checks code and returns crypto type / add to crypto services??!
 export const walletsSelector = items => {

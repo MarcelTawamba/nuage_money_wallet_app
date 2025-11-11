@@ -2,7 +2,7 @@ import React from 'react';
 
 import RewardCard from '../../components/RewardCard';
 import RewardDetail from '../../components/RewardDetail';
-import { getRewards } from 'util/rehive';
+import { getRewards } from '@nuage/shared/utils/rehive';
 
 async function fetchData() {
   try {

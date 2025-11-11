@@ -7,7 +7,7 @@ import {
   uploadMassSendCSV,
   getUploadCsvStatus,
   getMassTransactionStatus,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import IconButton from 'components/inputs/IconButton';
 import Icon from 'components/outputs/Icon';
 import PageContent from 'components/layout/page/PageContent';

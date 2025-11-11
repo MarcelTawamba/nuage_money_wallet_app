@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 
 import { get } from 'lodash';
 import { choosePaymentRequestMethod } from 'screens/checkout/util/rehive';
-import { getProfile } from 'util/rehive';
+import { getProfile } from '@nuage/shared/utils/rehive';
 import Form from 'components/form';
 import Inputs from '../components/inputs';
 import { useForm } from 'react-hook-form';

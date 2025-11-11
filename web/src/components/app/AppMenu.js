@@ -16,7 +16,7 @@ import {
   configDevelopersSelector,
   configMenuSelector,
 } from 'redux/rehive/selectors';
-import { isBusiness, parseScreenUrl, isAdmin } from 'util/general';
+import { isBusiness, parseScreenUrl, isAdmin } from '@nuage/shared/utils/general';
 import UserAvatar from 'components/layouts/Screen/Header/MenuUserAvatar';
 import AppMenuSkeleton from './AppMenuSkeleton';
 import { useMediaQuery, useTheme } from '@material-ui/core';

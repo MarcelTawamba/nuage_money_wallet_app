@@ -4,7 +4,7 @@ import InputAdornment from '@material-ui/core/InputAdornment';
 import TextField from '../inputs/TextField';
 import { View } from 'components/layout/View';
 import NewIcon from 'components/outputs/NewIcon';
-import { copyToClipboard } from 'util/general';
+import { copyToClipboard } from '@nuage/shared/utils/general';
 import { useToast } from 'components/contexts/ToastContext';
 
 export default function CopyInput(props) {

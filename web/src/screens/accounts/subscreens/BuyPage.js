@@ -7,7 +7,7 @@ import {
   paramsToObj,
   formatDecimals,
   getCurrencyCode,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 import { companyBankAccountsSelector } from 'screens/accounts/redux/selectors';
 import ChevronBackIcon from '@material-ui/icons/ChevronLeft';
 import IconButton from 'components/inputs/IconButton';

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 import Spinner from 'components/outputs/Spinner';
 import Selector from 'components/inputs/Selector';
 import { Box } from '@material-ui/core';

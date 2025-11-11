@@ -3,8 +3,8 @@ import makeStyles from '@material-ui/styles/makeStyles';
 
 import Text from 'components/outputs/Text';
 import ConfirmPage from 'components/layout/page/ConfirmPageNew';
-import { formatAmountString } from 'util/general';
-import { makeStripePayment, getStripePayment } from 'util/rehive';
+import { formatAmountString } from '@nuage/shared/utils/general';
+import { makeStripePayment, getStripePayment } from '@nuage/shared/utils/rehive';
 
 import { useConfiguration } from 'components/contexts/ConfigurationContext';
 import { get } from 'lodash';

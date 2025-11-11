@@ -9,7 +9,7 @@ import PageTitle from 'components/layout/page/PageTitle';
 import PageButtons from 'components/layout/page/PageButtons';
 import PaymentMethodSelector from './PaymentMethodSelector';
 import PageContent from 'components/layout/page/PageContent';
-import { getStripePaymentMethods } from 'util/rehive';
+import { getStripePaymentMethods } from '@nuage/shared/utils/rehive';
 import ErrorOutput from 'components/outputs/Error';
 import ResultPage from 'components/layout/page/ResultPage';
 import AddFundsActions from './AddFundsActions';

@@ -39,7 +39,48 @@ import PageTitle from 'components/layout/page/PageTitle';
 import PageContent from 'components/layout/page/PageContent';
 import { View } from 'components/layout/View';
 import Skeleton from '@material-ui/lab/Skeleton';
-import { useUserCurrencies } from 'hooks/bridgeAPI';
+import { useUserCurrencies } from '@nuage/shared/hooks/bridgeAPI';
+
+import BatchSendForm from './components/forms/BatchSendForm';
+import SendForm from './components/forms/SendFormContainer';
+import BuyPage from './subscreens/BuyPage';
+import SellPage from './subscreens/SellPage';
+import DonateForm from './components/forms/DonateForm';
+import TopUpForm from './components/forms/TopUpForm';
+import ReceiveForm from './components/forms/ReceiveForm';
+import TransactionList from './components/transactions/TransactionList';
+
+/* util */
+import { arrayMove, getUserGroup } from '@nuage/shared/utils/general';
+import { userProfileSelector } from 'redux/rehive/selectors';
+import { currentCompanyServicesSelector } from 'redux/auth/selectors';
+import { cryptoSelector } from 'redux/crypto/selectors';
+import Spinner from 'components/outputs/Spinner';
+import { fetchCrypto } from 'redux/crypto/actions';
+import TransferForm from './components/forms/TransferForm';
+import Hidden from 'components/layout/Hidden';
+import ExchangeForm from './components/forms/ExchangeForm';
+import {
+  configActionsSelector,
+  configAccountsSelector,
+} from 'redux/rehive/selectors';
+import { getSubtypes } from '@nuage/shared/utils/rehive';
+import { TransactionFilterConfig } from './config/filters';
+import ReceivePaymentForm from './components/forms/ReceivePaymentForm';
+import ErrorBoundary from 'components/error/ErrorBoundary';
+import AccountsIndex from './components/AccountsIndex';
+import EmptyListPlaceholderImage from 'components/outputs/PlaceholderImage/empty/EmptyListPlaceholderImage';
+import ChiplessCardPage from './components/forms/ChiplessCardPage';
+import RequestPaymentPage from './components/forms/RequestPaymentPage';
+import { hideAction, showAction } from './util/actions';
+import { checkBusinessGroup } from 'util/business';
+import { useLocation } from 'react-router-dom/cjs/react-router-dom.min';
+import { useFetchCurrencyDetails } from '@nuage/shared/hooks/accountsAPI';
+import {
+  useFetchGroupFees,
+  useFetchTierFees,
+  useFetchTierLimits,
+} from '@nuage/shared/hooks/groupAPI';
 
 // Component to handle routing decision between DepositForm and OnDemandDepositForm
 function DepositRouter(props) {
@@ -93,46 +134,6 @@ function DepositRouter(props) {
     </>
   );
 }
-import BatchSendForm from './components/forms/BatchSendForm';
-import SendForm from './components/forms/SendFormContainer';
-import BuyPage from './subscreens/BuyPage';
-import SellPage from './subscreens/SellPage';
-import DonateForm from './components/forms/DonateForm';
-import TopUpForm from './components/forms/TopUpForm';
-import ReceiveForm from './components/forms/ReceiveForm';
-import TransactionList from './components/transactions/TransactionList';
-
-/* util */
-import { arrayMove, getUserGroup } from 'util/general';
-import { userProfileSelector } from 'redux/rehive/selectors';
-import { currentCompanyServicesSelector } from 'redux/auth/selectors';
-import { cryptoSelector } from 'redux/crypto/selectors';
-import Spinner from 'components/outputs/Spinner';
-import { fetchCrypto } from 'redux/crypto/actions';
-import TransferForm from './components/forms/TransferForm';
-import Hidden from 'components/layout/Hidden';
-import ExchangeForm from './components/forms/ExchangeForm';
-import {
-  configActionsSelector,
-  configAccountsSelector,
-} from 'redux/rehive/selectors';
-import { getSubtypes } from 'util/rehive';
-import { TransactionFilterConfig } from './config/filters';
-import ReceivePaymentForm from './components/forms/ReceivePaymentForm';
-import ErrorBoundary from 'components/error/ErrorBoundary';
-import AccountsIndex from './components/AccountsIndex';
-import EmptyListPlaceholderImage from 'components/outputs/PlaceholderImage/empty/EmptyListPlaceholderImage';
-import ChiplessCardPage from './components/forms/ChiplessCardPage';
-import RequestPaymentPage from './components/forms/RequestPaymentPage';
-import { hideAction, showAction } from './util/actions';
-import { checkBusinessGroup } from 'util/business';
-import { useLocation } from 'react-router-dom/cjs/react-router-dom.min';
-import { useFetchCurrencyDetails } from 'hooks/accountsAPI';
-import {
-  useFetchGroupFees,
-  useFetchTierFees,
-  useFetchTierLimits,
-} from 'hooks/groupAPI';
 
 const actionsConfigDefault = [
   { id: 'history', labelId: 'history' },

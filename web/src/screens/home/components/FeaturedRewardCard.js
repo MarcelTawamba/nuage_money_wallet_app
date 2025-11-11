@@ -1,7 +1,7 @@
 import React from 'react';
 import Skeleton from '@material-ui/lab/Skeleton';
 import { makeStyles } from '@material-ui/core/styles';
-import { displayFormatDivisibility } from 'util/general';
+import { displayFormatDivisibility } from '@nuage/shared/utils/general';
 import RewardPlaceholderImage from 'screens/rewards/components/images';
 import ButtonBase from '@material-ui/core/ButtonBase';
 import Text from 'components/outputs/Text';

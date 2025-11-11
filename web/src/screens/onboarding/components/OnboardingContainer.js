@@ -25,12 +25,12 @@ import {
   getProfile,
   updateProfile,
   updateProfileImage,
-} from 'util/rehive';
-import { useDocumentsFetch } from 'hooks/documentAPI';
-import { useAddressesFetch } from 'hooks/addressAPI';
-import useI18Language from 'hooks/useI18Language';
+} from '@nuage/shared/utils/rehive';
+import { useDocumentsFetch } from '@nuage/shared/hooks/documentAPI';
+import { useAddressesFetch } from '@nuage/shared/hooks/addressAPI';
+import useI18Language from '@nuage/shared/hooks/useI18Language';
 import { hasFormAddressData } from '../config/utils';
-import { useFetchActiveTier } from 'hooks/tierRequirementAPI';
+import { useFetchActiveTier } from '@nuage/shared/hooks/tierRequirementAPI';
 import { validateRequiredFieldsCompletion } from '../util';
 import Toolbar from '@material-ui/core/Toolbar';
 import IconButton from '@material-ui/core/IconButton';

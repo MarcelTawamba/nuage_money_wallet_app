@@ -2,7 +2,7 @@ import React from 'react';
 import MuiAlert from '@material-ui/lab/Alert';
 import Snackbar from '@material-ui/core/Snackbar';
 import en from 'config/locales/en';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 
 let openSnackbarFn = () => {};
 

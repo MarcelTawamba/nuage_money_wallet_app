@@ -4,7 +4,7 @@ import makeStyles from '@material-ui/styles/makeStyles';
 import Text from 'components/outputs/Text';
 
 import SectionList from './SectionList';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 import { Box } from '@material-ui/core';
 import Output from 'components/outputs/Output';
 

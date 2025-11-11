@@ -1,6 +1,6 @@
 import { EMPTY_PROFILE } from 'config/empty';
-import { updateItem } from 'util/rehive';
-import { errorMapper } from 'util/general';
+import { updateItem } from '@nuage/shared/utils/rehive';
+import { errorMapper } from '@nuage/shared/utils/general';
 import { intersectTierRequirements } from 'screens/onboarding/config/utils';
 import { updateUserProfile } from 'redux/auth/actions';
 import { ProfileForm } from 'components/rehive/ProfileForm';

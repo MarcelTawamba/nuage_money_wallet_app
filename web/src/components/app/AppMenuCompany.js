@@ -12,9 +12,9 @@ import Text from 'components/outputs/Text';
 import CurrentSessions from 'components/app/CurrentSessions';
 
 import { useConfiguration } from 'components/contexts/ConfigurationContext';
-import { useAuthConfig } from 'hooks/useAppConfig';
+import { useAuthConfig } from '@nuage/shared/hooks/useAppConfig';
 import { Button } from 'components/inputs/Button';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 
 const AppMenuCompany = ({ company }) => {
   const { name, icon, id, logo, mode = '' } = company;

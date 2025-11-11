@@ -5,7 +5,7 @@ import Text from 'components/outputs/Text';
 
 import Accordion from './AccordionItem';
 import ConfigList from './ConfigList';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 import ComponentList from './ComponentList';
 import UtilList from './UtilItem';
 export default function ScreenList(props) {

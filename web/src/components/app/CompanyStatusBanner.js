@@ -12,7 +12,7 @@ import Icon from 'components/outputs/NewIcon';
 import { useSelector } from 'react-redux';
 import { currentCompanySelector } from 'redux/auth/selectors';
 import { useMediaQuery } from '@material-ui/core';
-import { reservedPages } from 'util/general';
+import { reservedPages } from '@nuage/shared/utils/general';
 
 export default function CompanyStatusBanner(props) {
   const companyRedux = useSelector(currentCompanySelector);

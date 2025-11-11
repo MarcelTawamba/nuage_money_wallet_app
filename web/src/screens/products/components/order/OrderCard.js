@@ -1,6 +1,6 @@
 import React, { Component } from 'react';
 import moment from 'moment';
-import { displayFormatDivisibility, getCurrencyCode } from 'util/general';
+import { displayFormatDivisibility, getCurrencyCode } from '@nuage/shared/utils/general';
 import { View } from 'components/layout/View';
 import Text from 'components/outputs/Text';
 import context from 'components/app/context';

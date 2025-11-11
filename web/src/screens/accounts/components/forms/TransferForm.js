@@ -8,9 +8,9 @@ import {
   standardizeString,
   getCurrencyCode,
   displayFormatDivisibility,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 import Text from 'components/outputs/Text';
-import { createTransfer } from 'util/rehive';
+import { createTransfer } from '@nuage/shared/utils/rehive';
 import { calculateRate, formatAmountString } from 'util/rates';
 import AccountSelector from 'components/inputs/AccountSelector';
 import * as Inputs from 'config/inputs';

@@ -8,13 +8,13 @@ import {
 } from './actions';
 
 import { LOGOUT_USER } from 'redux/auth/actions';
-import { getProducts, getOrders, getNext, getVouchers } from 'util/rehive';
+import { getProducts, getOrders, getNext, getVouchers } from '@nuage/shared/utils/rehive';
 import {
   productsNextSelector,
   ordersNextSelector,
   vouchersNextSelector,
 } from './selectors';
-import { queryMap } from 'util/general';
+import { queryMap } from '@nuage/shared/utils/general';
 import filterMap from 'util/filterMap';
 
 function* fetchProducts(action) {

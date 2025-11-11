@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { makeStyles } from '@material-ui/core/styles';
 import PageContent from 'components/layout/page/PageContent';
-import { formatTime } from 'util/general';
+import { formatTime } from '@nuage/shared/utils/general';
 import OutputList from 'components/lists/OutputList';
 import Text from 'components/outputs/Text';
 import MfaVerify from '../MfaVerify';

@@ -3,7 +3,7 @@ import { useTheme } from 'components/app/context';
 import MaterialIcons from './NewIcon/materialIcons';
 import makeStyles from '@material-ui/styles/makeStyles';
 import CurrencyPlaceholderImage, { images } from './CurrencyPlaceholderImage';
-import { validateColor } from 'util/general';
+import { validateColor } from '@nuage/shared/utils/general';
 
 export default function Icon(props) {
   let {

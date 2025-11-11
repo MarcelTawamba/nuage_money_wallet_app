@@ -2,7 +2,7 @@ import React from 'react';
 
 import Text from 'components/outputs/Text';
 import CompanyBankAccountDeposit from './CompanyBankAccountDeposit';
-import { formatAmountString } from 'util/general';
+import { formatAmountString } from '@nuage/shared/utils/general';
 import { get } from 'lodash';
 
 export default function BankConfirm(props) {

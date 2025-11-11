@@ -1,5 +1,5 @@
 import { EMPTY_PROFILE } from 'config/empty';
-import { updateProfileImage } from 'util/rehive';
+import { updateProfileImage } from '@nuage/shared/utils/rehive';
 import { updateUserProfile } from 'redux/auth/actions';
 
 export const formConfig = props => {

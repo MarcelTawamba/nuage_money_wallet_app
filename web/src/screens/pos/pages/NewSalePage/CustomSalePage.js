@@ -11,8 +11,8 @@ import Input from 'components/inputs/Input';
 import { customSale } from 'screens/products/config/inputs';
 import AmountInput from 'screens/accounts/components/AmountInput';
 import moment from 'moment';
-import { createBusinessInvoice } from 'util/rehive';
-import { toDivisibility } from 'util/general';
+import { createBusinessInvoice } from '@nuage/shared/utils/rehive';
+import { toDivisibility } from '@nuage/shared/utils/general';
 import ErrorOutput from 'components/common/outputs/Error';
 
 export default function CustomSalePage(props) {

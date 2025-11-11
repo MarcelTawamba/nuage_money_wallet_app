@@ -6,7 +6,7 @@ import Text from 'components/outputs/Text';
 import Input from 'components/inputs/Input';
 import ErrorOutput from 'components/outputs/Error';
 import * as inputs from 'config/inputs';
-import { verifyMFA } from 'util/rehive';
+import { verifyMFA } from '@nuage/shared/utils/rehive';
 import PlaceholderImage from 'components/outputs/PlaceholderImage';
 import ButtonList from 'components/lists/ButtonList';
 

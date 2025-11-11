@@ -6,8 +6,8 @@ import {
   displayFormatDivisibility,
   standardizeString,
   getCurrencyCode,
-} from 'util/general';
-import { getOrder } from 'util/rehive';
+} from '@nuage/shared/utils/general';
+import { getOrder } from '@nuage/shared/utils/rehive';
 import { View } from 'components/layout/View';
 import { Button } from 'components/inputs/Button';
 import { useQuery } from 'react-query';

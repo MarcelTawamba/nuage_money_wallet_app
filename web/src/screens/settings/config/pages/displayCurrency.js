@@ -1,4 +1,4 @@
-import { setConversionSettings } from 'util/rehive';
+import { setConversionSettings } from '@nuage/shared/utils/rehive';
 import Inputs from '../../components/inputs';
 import { fetchData } from 'redux/rehive/actions';
 

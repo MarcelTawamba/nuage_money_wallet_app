@@ -1,7 +1,7 @@
 import React from 'react';
 import { View } from 'components/layout/View';
 import Text from 'components/outputs/Text';
-import { formatAmountString } from 'util/general';
+import { formatAmountString } from '@nuage/shared/utils/general';
 import { formatVariantsString } from 'util/products';
 import Image from 'components/common/outputs/Image';
 import Skeleton from '@material-ui/lab/Skeleton';

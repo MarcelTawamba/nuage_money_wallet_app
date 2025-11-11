@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import { makeStyles } from '@material-ui/styles';
-import { getCurrencyCode, paramsToObj } from 'util/general';
+import { getCurrencyCode, paramsToObj } from '@nuage/shared/utils/general';
 import CurrencySelector from './CurrencySelector';
 import ShoppingCartIcon from '@material-ui/icons/ShoppingCartOutlined';
 import IconButton from 'components/inputs/IconButton';

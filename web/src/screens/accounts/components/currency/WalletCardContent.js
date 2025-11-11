@@ -1,5 +1,5 @@
 import React from 'react';
-import { formatAmountString, fromDivisibility } from 'util/general';
+import { formatAmountString, fromDivisibility } from '@nuage/shared/utils/general';
 import Text from 'components/outputs/Text';
 import PrivacyText from 'components/outputs/PrivacyText';
 import { calculateRate } from 'util/rates';

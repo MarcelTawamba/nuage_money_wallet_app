@@ -8,7 +8,7 @@ import { DatePicker, MuiPickersUtilsProvider } from '@material-ui/pickers';
 import Chip from '@material-ui/core/Chip';
 
 import { getName } from 'country-list';
-import { standardizeString, formatTime, objectToArray } from 'util/general';
+import { standardizeString, formatTime, objectToArray } from '@nuage/shared/utils/general';
 import Text from 'components/outputs/Text';
 
 import KeyboardArrowDownIcon from '@material-ui/icons/KeyboardArrowDown';

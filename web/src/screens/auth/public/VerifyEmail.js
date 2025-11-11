@@ -15,7 +15,7 @@ import {
   getPublicCompany,
   resendEmailVerification,
   getCompanyAppConfig,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import { SplashScreen } from 'components/rehive/SplashScreen';
 import { Box } from '@material-ui/core';
 import colors from 'config/config/defaults/colors.json';
@@ -25,7 +25,7 @@ import muiConfig from 'config/config/mui';
 import { useTheme, ThemeProvider } from 'components/app/context';
 
 import { useConfiguration } from 'components/contexts/ConfigurationContext';
-import { paramsToObj } from 'util/general';
+import { paramsToObj } from '@nuage/shared/utils/general';
 
 export default function VerifyEmail() {
   const [loading, setLoading] = useState(true);

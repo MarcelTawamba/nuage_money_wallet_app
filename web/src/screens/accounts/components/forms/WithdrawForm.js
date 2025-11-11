@@ -7,8 +7,8 @@ import { Box, Grid } from '@material-ui/core';
 import { withStyles } from '@material-ui/core/styles';
 import AccountSelector from '../selectors/AccountSelector';
 import AccountSelectingCard from '../selectors/AccountSelectingCard';
-import { createDebit, createTransfer, deleteItem } from 'util/rehive';
-import { getCurrencyCode, getSmartBankAccountDisplay } from 'util/general';
+import { createDebit, createTransfer, deleteItem } from '@nuage/shared/utils/rehive';
+import { getCurrencyCode, getSmartBankAccountDisplay } from '@nuage/shared/utils/general';
 import { isV2Config, getAvailableBankCurrenciesForCountry, getBankCurrency, getAvailableSourceCurrencies, getZoneFeeSubtypes, getAvailableZonesForCountry, shouldShowZoneSelector, getZoneDisplayInfo, requiresManualWithdrawal, isManualProcessingZone, getManualProcessingPaddingBps, getManualProcessingSubtypes, isManualProcessingSubtype } from 'util/bankConfig';
 import { getName as getCountryName } from 'country-list';
 import Text from 'components/outputs/Text';
@@ -27,8 +27,8 @@ import {
   useFeeWithConversion as _useFeeWithConversion,
   getFees,
 } from 'util/fees';
-import { useWithdrawSubtypeConfig } from 'hooks/useAppConfig';
-import { useUserExchangeRates } from 'hooks/bridgeAPI';
+import { useWithdrawSubtypeConfig } from '@nuage/shared/hooks/useAppConfig';
+import { useUserExchangeRates } from '@nuage/shared/hooks/bridgeAPI';
 import { useQuery } from 'react-query';
 import { getCompanyCurrencies } from 'util/rehive';
 import Info from 'components/outputs/Info';

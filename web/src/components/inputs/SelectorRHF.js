@@ -10,7 +10,7 @@ import Select from '@material-ui/core/Select';
 import Icon from 'components/outputs/Icon';
 import Text from 'components/outputs/Text';
 import { Box } from '@material-ui/core';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 import Spinner from 'components/outputs/Spinner';
 
 const useStyles = makeStyles(theme => ({

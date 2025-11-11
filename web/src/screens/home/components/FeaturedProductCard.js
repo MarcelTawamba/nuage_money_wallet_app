@@ -6,7 +6,7 @@ import ButtonBase from '@material-ui/core/ButtonBase';
 import { View } from 'components/layout/View';
 import PlaceholderSvg from 'components/outputs/PlaceholderSvg';
 import { displayCurrencySelector } from 'screens/accounts/redux/selectors';
-import { formatAmountString } from 'util/general';
+import { formatAmountString } from '@nuage/shared/utils/general';
 import Image from 'components/outputs/Image';
 
 export default function FeaturedProductCard(props) {

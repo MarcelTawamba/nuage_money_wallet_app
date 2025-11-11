@@ -5,8 +5,8 @@ import {
   getChiplessCardLimits,
   updateChiplessCardLimit,
   createChiplessCardLimit,
-} from 'util/rehive';
-import { formatDivisibility, getCurrencyCode } from 'util/general';
+} from '@nuage/shared/utils/rehive';
+import { formatDivisibility, getCurrencyCode } from '@nuage/shared/utils/general';
 import Spinner from 'components/outputs/Spinner';
 import { View } from 'components/layout/View';
 import Input from 'components/inputs/Input';

@@ -9,7 +9,7 @@ import { Button } from 'components/inputs/Button';
 import ChiplessCard from './ChiplessCard';
 import { View } from 'components/layout/View';
 import Spinner from 'components/outputs/Spinner';
-import { getChiplessCards } from 'util/rehive';
+import { getChiplessCards } from '@nuage/shared/utils/rehive';
 import ButtonList from 'components/lists/ButtonList';
 import EmptyListMessage from 'components/lists/EmptyListMessage';
 

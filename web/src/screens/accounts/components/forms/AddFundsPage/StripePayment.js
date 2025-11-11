@@ -3,7 +3,7 @@ import { get } from 'lodash';
 import { Elements, useStripe } from '@stripe/react-stripe-js';
 import { loadStripe } from '@stripe/stripe-js';
 
-import { setupStripeSession, getStripeCompany } from 'util/rehive';
+import { setupStripeSession, getStripeCompany } from '@nuage/shared/utils/rehive';
 
 import { useConfiguration } from 'components/contexts/ConfigurationContext';
 import Spinner from 'components/outputs/Spinner';

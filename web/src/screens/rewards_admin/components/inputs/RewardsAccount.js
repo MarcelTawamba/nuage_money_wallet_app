@@ -13,7 +13,7 @@ import { walletsSelector } from 'screens/accounts/redux/selectors';
 import { useSelector } from 'react-redux';
 
 import Autocomplete from '@material-ui/lab/Autocomplete';
-import { getBusinessUsers } from 'util/rehive';
+import { getBusinessUsers } from '@nuage/shared/utils/rehive';
 import { useEffect } from 'react';
 import { Box } from '@material-ui/core';
 import Avatar from '@material-ui/core/Avatar';

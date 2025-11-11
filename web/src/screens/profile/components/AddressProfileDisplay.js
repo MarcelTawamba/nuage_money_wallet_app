@@ -1,6 +1,6 @@
 import React from 'react';
 import { SettingsOverviewItem } from 'components/layout/SettingsOverviewSection';
-import { standardizeString, concatAddress } from 'util/general';
+import { standardizeString, concatAddress } from '@nuage/shared/utils/general';
 
 const AddressProfileDisplay = props => {
   const { items, type, handleStateChange } = props;

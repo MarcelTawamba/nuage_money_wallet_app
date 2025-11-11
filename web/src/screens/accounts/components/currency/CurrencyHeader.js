@@ -8,7 +8,7 @@ import {
   getCurrencyCode,
   objectToArray,
   displayFormatDivisibility,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 import { View } from 'components/layout/View';
 import Text from 'components/outputs/Text';
 import PrivacyText from 'components/outputs/PrivacyText';

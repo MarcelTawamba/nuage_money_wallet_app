@@ -7,7 +7,7 @@ import EmptyListMessage from 'components/lists/EmptyListMessage';
 import Form from '../../form';
 import { FormProvider } from 'react-hook-form';
 import Detail from '../Detail';
-import { paramsToObj, paramsToSearch } from 'util/general';
+import { paramsToObj, paramsToSearch } from '@nuage/shared/utils/general';
 
 const useStyles = makeStyles(theme => ({
   spinner: {

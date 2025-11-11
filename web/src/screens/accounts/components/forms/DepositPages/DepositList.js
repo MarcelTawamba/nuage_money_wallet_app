@@ -1,5 +1,5 @@
 import React, { Fragment, useEffect } from 'react';
-import { concatAddress } from 'util/general';
+import { concatAddress } from '@nuage/shared/utils/general';
 import { useSelector } from 'react-redux';
 import { configSettingsSelector, configActionsStateSelector } from 'redux/rehive/selectors';
 import OutputList from 'components/lists/OutputList';

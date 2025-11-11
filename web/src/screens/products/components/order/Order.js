@@ -9,7 +9,7 @@ import IconLabelButton from 'components/inputs/IconLabelButton';
 import Image from 'components/outputs/Image';
 import PlaceholderImage from 'components/outputs/PlaceholderImage';
 import moment from 'moment';
-import { standardizeString, formatAmountString } from 'util/general';
+import { standardizeString, formatAmountString } from '@nuage/shared/utils/general';
 import OrderItems from './OrderItems';
 
 export default function Order(props) {

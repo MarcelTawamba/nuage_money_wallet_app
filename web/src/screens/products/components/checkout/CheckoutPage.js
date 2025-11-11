@@ -19,8 +19,8 @@ import CheckoutResult from './CheckoutResult';
 import CheckoutPending from './CheckoutPending';
 import { walletsSelector } from 'screens/accounts/redux/selectors';
 import { useHistory } from 'react-router-dom';
-import { createOrderPayment, updateOrder } from 'util/rehive';
-import { paramsToObj, objectToArray } from 'util/general';
+import { createOrderPayment, updateOrder } from '@nuage/shared/utils/rehive';
+import { paramsToObj, objectToArray } from '@nuage/shared/utils/general';
 import { getOrderPayment } from 'util/rehive';
 import { fetchVouchers } from '../../redux/actions';
 

@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { View } from 'components/layout/View';
 import Text from 'components/outputs/Text';
-import { getProfile, resendVerification } from 'util/rehive';
+import { getProfile, resendVerification } from '@nuage/shared/utils/rehive';
 import ErrorOutput from 'components/outputs/Error';
 import PlaceholderImage from 'components/outputs/PlaceholderImage';
 import ButtonList from 'components/lists/ButtonList';

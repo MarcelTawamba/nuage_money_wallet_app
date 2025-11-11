@@ -5,7 +5,7 @@ import _ from 'lodash';
 import { EMPTY_CRYPTO } from 'config/empty';
 import { cryptoAccounts } from '../config/inputs';
 
-import { updateItem, getStellarKnownPublicAddresses } from 'util/rehive';
+import { updateItem, getStellarKnownPublicAddresses } from '@nuage/shared/utils/rehive';
 import { validateCrypto2 } from 'util/validation';
 
 import Input from 'components/inputs/Input';
@@ -13,7 +13,7 @@ import { View } from 'components/layout/View';
 import ButtonList from 'components/lists/ButtonList';
 import ErrorOutput from 'components/outputs/Error';
 import RadioSelector from 'components/inputs/RadioSelector';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 import Info from 'components/outputs/Info';
 
 export default function CryptoAccountForm(props) {

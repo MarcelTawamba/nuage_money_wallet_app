@@ -1,14 +1,14 @@
 import React, { useState, useCallback } from 'react';
 import PropTypes from 'prop-types';
 import { makeStyles } from '@material-ui/styles';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 import Text from 'components/outputs/Text';
 import { Checkbox, ListItem } from '@material-ui/core';
 import Spinner from 'components/outputs/Spinner';
 
 import CheckBoxOutlineBlankIcon from '@material-ui/icons/CheckBoxOutlineBlank';
 import CheckBoxIcon from '@material-ui/icons/CheckBox';
-import { updateNotification } from 'util/rehive';
+import { updateNotification } from '@nuage/shared/utils/rehive';
 
 const useStyles = makeStyles(theme => ({
   name: {

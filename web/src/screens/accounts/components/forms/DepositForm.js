@@ -23,7 +23,7 @@ import { useSelector } from 'react-redux';
 import { configActionsStateSelector } from 'redux/rehive/selectors';
 import InfoOutlined from '@material-ui/icons/InfoOutlined';
 
-import { getBankAccountsByFilter } from 'util/rehive';
+import { getBankAccountsByFilter } from '@nuage/shared/utils/rehive';
 
 const ViewNames = {
   manualDepositInit: 'manualDepositInit',

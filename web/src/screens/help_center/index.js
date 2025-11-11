@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import LinkList from './components/LinkList';
 import QuestionsList from './components/QuestionsList';
 import pages from './pages';
-import { useRehive } from 'hooks/rehive';
+import { useRehive } from '@nuage/shared/hooks/rehive';
 import { useSelector } from 'react-redux';
 import { currentCompanyServicesSelector } from 'redux/auth/selectors';
 import { View } from 'components/layout/View';

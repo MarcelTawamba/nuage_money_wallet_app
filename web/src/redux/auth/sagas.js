@@ -8,7 +8,7 @@ import {
   LOGOUT_USER,
 } from '../auth/actions';
 import { FETCH_DATA_ASYNC } from '../rehive/actions';
-import { logout } from 'util/rehive';
+import { logout } from '@nuage/shared/utils/rehive';
 
 function* appLoad(login = true) {
   try {

@@ -3,7 +3,7 @@ import { View } from 'components/layout/View';
 import { Button } from 'components/inputs/Button';
 import { useLanguage } from 'components/contexts/LanguageContext';
 import { ListItem } from '@material-ui/core';
-import { createDocumentWithType } from 'util/rehive';
+import { createDocumentWithType } from '@nuage/shared/utils/rehive';
 import { useToast } from 'components/contexts/ToastContext';
 import EmptyListPlaceholderImage from 'components/outputs/PlaceholderImage/empty/EmptyListPlaceholderImage';
 import Skeleton from '@material-ui/lab/Skeleton';
@@ -15,7 +15,7 @@ import IconButtonList from 'components/inputs/IconButtonList';
 // import DatePicker from 'components/inputs/DateNew';
 import BackButton from 'components/inputs/BackButton';
 import UnablePreview from './UnablePreview';
-import { useDocumentsFetch, useFetchDocumentTypes } from 'hooks/documentAPI';
+import { useDocumentsFetch, useFetchDocumentTypes } from '@nuage/shared/hooks/documentAPI';
 import { useRehiveContext } from 'contexts';
 
 const STATUS_COLORS = {

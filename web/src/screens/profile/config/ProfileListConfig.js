@@ -1,4 +1,4 @@
-import { concatAddress } from 'util/general';
+import { concatAddress } from '@nuage/shared/utils/general';
 import { get } from 'lodash';
 
 const ProfileListConfig = {

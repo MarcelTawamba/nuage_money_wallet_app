@@ -3,7 +3,7 @@ import moment from 'moment';
 import { View } from 'components/layout/View';
 import Text from 'components/outputs/Text';
 import PrivacyText from 'components/outputs/PrivacyText';
-import { formatTime } from 'util/general';
+import { formatTime } from '@nuage/shared/utils/general';
 import NewIcon from 'components/outputs/NewIcon';
 import TransactionIconWithChain from 'components/outputs/TransactionIconWithChain';
 import Hover from 'components/layout/Hover';

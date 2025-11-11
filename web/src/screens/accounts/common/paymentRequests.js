@@ -5,13 +5,13 @@ import { View } from 'components/layout/View';
 
 import { calculateRate } from 'util/rates';
 import { get } from 'lodash';
-import { copyToClipboard, formatAmountString, uuidv4 } from 'util/general';
+import { copyToClipboard, formatAmountString, uuidv4 } from '@nuage/shared/utils/general';
 import {
   updatePaymentRequest,
   notifyPaymentRequest,
   createTransactionCollection,
   cancelPaymentRequest,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 
 export function copyLink({ request, showToast }) {
   return copyToClipboard(request.redirect_url, showToast);

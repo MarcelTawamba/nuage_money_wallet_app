@@ -1,6 +1,6 @@
 import React, { useMemo, useEffect } from 'react';
-import { useModal } from 'hooks/general';
-import { useRehive } from 'hooks/rehive';
+import { useModal } from '@nuage/shared/hooks/general';
+import { useRehive } from '@nuage/shared/hooks/rehive';
 import { checkDocumentsStatus } from 'util/documents';
 import DepositBlocker from '../DepositBlocker';
 

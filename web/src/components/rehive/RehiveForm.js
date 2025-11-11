@@ -2,7 +2,7 @@ import React, { Component } from 'react';
 import * as yup from 'yup';
 import { Formik, Form } from 'formik';
 import Inputs from './config/inputs';
-import { updateItem } from 'util/rehive';
+import { updateItem } from '@nuage/shared/utils/rehive';
 import Input from 'components/inputs/Input';
 import { View } from 'components/layout/View';
 import Text from 'components/outputs/Text';

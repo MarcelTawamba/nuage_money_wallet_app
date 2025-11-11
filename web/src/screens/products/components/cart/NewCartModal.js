@@ -7,7 +7,7 @@ import { useTheme } from 'components/app/context';
 import { useCart } from 'screens/products/util/contexts/CartContext';
 import ProductPlaceholder from 'components/outputs/PlaceholderImage/product/ProductPlaceholder';
 import { useHistory } from 'react-router-dom';
-import { searchToObj, paramsToSearch } from 'util/general';
+import { searchToObj, paramsToSearch } from '@nuage/shared/utils/general';
 
 export default function NewCartModal(props) {
   const { open, onDismiss } = props;

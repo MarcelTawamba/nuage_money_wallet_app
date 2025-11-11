@@ -6,13 +6,13 @@ import { makeStyles } from '@material-ui/styles';
 import { Button } from 'components/inputs/Button';
 import { IconButton } from '@material-ui/core';
 import { useQuery } from 'react-query';
-import { getBusinessInvoices, getTransactions } from 'util/rehive';
+import { getBusinessInvoices, getTransactions } from '@nuage/shared/utils/rehive';
 import Spinner from 'components/outputs/Spinner';
 import { getProducts } from 'screens/products_admin/util/rehive';
-import { useDismissed } from 'hooks/general';
+import { useDismissed } from '@nuage/shared/hooks/general';
 import { useHistory } from 'react-router-dom';
 import { useTheme } from '@material-ui/core';
-import { useGetSellers } from 'hooks/businessAPI';
+import { useGetSellers } from '@nuage/shared/hooks/businessAPI';
 
 const useStyles = makeStyles(theme => ({
   container: {

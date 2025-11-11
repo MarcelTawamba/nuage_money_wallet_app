@@ -3,7 +3,7 @@ import Text from 'components/outputs/Text';
 import Image from 'components/outputs/Image';
 import PlaceholderImage from 'components/outputs/PlaceholderImage';
 import { View } from 'components/layout/View';
-import { formatAmountString, standardizeString } from 'util/general';
+import { formatAmountString, standardizeString } from '@nuage/shared/utils/general';
 
 export default function OrderItem(props) {
   const {

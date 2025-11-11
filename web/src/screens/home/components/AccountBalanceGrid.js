@@ -7,7 +7,7 @@ import Text from 'components/outputs/Text';
 import PrivacyText from 'components/outputs/PrivacyText';
 import Card from 'components/card/Card';
 import { walletsSelector, conversionRatesSelector } from 'screens/accounts/redux/selectors';
-import { addCommas, getCurrencyCode } from 'util/general';
+import { addCommas, getCurrencyCode } from '@nuage/shared/utils/general';
 import Skeleton from '@material-ui/lab/Skeleton';
 
 const useStyles = makeStyles(theme => ({

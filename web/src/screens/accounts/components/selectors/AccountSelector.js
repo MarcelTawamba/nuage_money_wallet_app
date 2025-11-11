@@ -23,7 +23,7 @@ import EditIcon from '@material-ui/icons/Edit';
 import DeleteIcon from '@material-ui/icons/Delete';
 import ConfirmModal from 'components/layout/ConfirmModal';
 import IconButton from 'components/inputs/IconButton';
-import { getSmartBankAccountDisplay } from 'util/general';
+import { getSmartBankAccountDisplay } from '@nuage/shared/utils/general';
 
 const useStyles = makeStyles(theme => ({
   headerWrapper: {

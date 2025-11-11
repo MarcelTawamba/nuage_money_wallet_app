@@ -2,7 +2,7 @@ import {
   generateUrl,
   generateQueryString,
   formatDivisibility,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 
 export function generateCryptoQR(values) {
   const  {currency, payment_processor, amount} = values;

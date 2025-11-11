@@ -25,14 +25,14 @@ import {
   currentCompanySelector,
 } from 'redux/auth/selectors';
 import { walletsSelector } from 'screens/accounts/redux/selectors';
-import { getProducts, getCampaigns } from 'util/rehive';
+import { getProducts, getCampaigns } from '@nuage/shared/utils/rehive';
 import Image from './components/images';
-import { getUserGroup } from 'util/general';
+import { getUserGroup } from '@nuage/shared/utils/general';
 import { checkBusinessGroup } from 'util/business';
 import WelcomeCard from './components/WelcomeCard';
-import { useDismissed } from 'hooks/general';
+import { useDismissed } from '@nuage/shared/hooks/general';
 import { useRehiveContext } from 'contexts';
-import { useDocumentsFetch } from 'hooks/documentAPI';
+import { useDocumentsFetch } from '@nuage/shared/hooks/documentAPI';
 import AccountBalanceGrid from './components/AccountBalanceGrid';
 
 export default function HomeContainer(props) {

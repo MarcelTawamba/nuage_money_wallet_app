@@ -14,7 +14,7 @@ import * as _inputs from 'config/inputs';
 import { isEqual } from 'lodash';
 import DocumentOptionSelection from './DocumentOptionSelection';
 import { validateRequiredFieldsNew } from '../config/utils';
-import { useAddressesFetch } from 'hooks/addressAPI';
+import { useAddressesFetch } from '@nuage/shared/hooks/addressAPI';
 import { IconButton } from '@material-ui/core';
 import { ArrowForwardIos, Done } from '@material-ui/icons';
 

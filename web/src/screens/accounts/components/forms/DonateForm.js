@@ -10,7 +10,7 @@ import { get } from 'lodash';
 // import { createCryptoTransfer, createTransfer } from '../../core/util/rehive';
 import * as Inputs from 'config/inputs';
 
-import { createCryptoTransfer, createTransfer } from 'util/rehive';
+import { createCryptoTransfer, createTransfer } from '@nuage/shared/utils/rehive';
 import { View } from 'components/layout/View';
 import Text from 'components/outputs/Text';
 import { validateCrypto, validateMobile } from 'util/validation';
@@ -35,7 +35,7 @@ import {
   useFeeWithConversion as _useFeeWithConversion,
 } from 'util/fees';
 import SearchSelector from 'components/inputs/SearchSelector';
-import { getCurrencyCode } from 'util/general';
+import { getCurrencyCode } from '@nuage/shared/utils/general';
 
 class DonateForm extends Component {
   constructor(props) {

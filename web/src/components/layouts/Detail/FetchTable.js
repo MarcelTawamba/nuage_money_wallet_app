@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 
 import { makeStyles } from '@material-ui/core/styles';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 import { useState } from 'react';
 import Table from 'components/layouts/Page/Table';
 import Spinner from 'components/outputs/Spinner';

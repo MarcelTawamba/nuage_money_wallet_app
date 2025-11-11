@@ -5,7 +5,7 @@ import 'react-phone-input-2/lib/material.css';
 import FormHelperText from '@material-ui/core/FormHelperText';
 import { useSelector } from 'react-redux';
 import { configAuthSelector } from 'redux/rehive/selectors';
-import useI18Language from 'hooks/useI18Language';
+import useI18Language from '@nuage/shared/hooks/useI18Language';
 import { isValidMobile } from 'util/validation';
 export default function MobileInput(props) {
   const { getI18Translation } = useI18Language();

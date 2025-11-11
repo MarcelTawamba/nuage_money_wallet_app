@@ -10,7 +10,8 @@
       "redux/*": ["./redux/*"],
       "screens/*": ["./screens/*"],
       "stories/*": ["./stories/*"],
-      "util/*": ["./util/*"]
+      "util/*": ["./util/*"],
+      "@nuage/shared/*": ["../shared/*"]
     }
   }
 }

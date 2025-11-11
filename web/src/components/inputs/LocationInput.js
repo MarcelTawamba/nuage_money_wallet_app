@@ -2,7 +2,7 @@
 import React, { useEffect, useState, useMemo } from 'react';
 import { makeStyles } from '@material-ui/core/styles';
 import { throttle, isEqual } from 'lodash';
-import { getPlacePredictions, getPlaceDetails } from 'util/rehive';
+import { getPlacePredictions, getPlaceDetails } from '@nuage/shared/utils/rehive';
 import TextField from '@material-ui/core/TextField';
 import Autocomplete from '@material-ui/lab/Autocomplete';
 import LocationOnIcon from '@material-ui/icons/LocationOn';

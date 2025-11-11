@@ -6,7 +6,7 @@ import { Button } from 'components/inputs/Button';
 import Grid from 'components/layout/Grid';
 import TablePagination from '@material-ui/core/TablePagination';
 import { TablePaginationActions } from './Table';
-import { paramsToObj, paramsToSearch } from 'util/general';
+import { paramsToObj, paramsToSearch } from '@nuage/shared/utils/general';
 
 export function List(props) {
   const {

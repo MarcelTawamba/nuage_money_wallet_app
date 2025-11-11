@@ -14,7 +14,7 @@ import {
   formatAmountString,
   standardizeString,
   concatName,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 import OutputList from 'components/lists/OutputList';
 import { renderRate } from 'util/rates';
 import BitcoinTransactionList from '../components/CheckoutTransactionList';

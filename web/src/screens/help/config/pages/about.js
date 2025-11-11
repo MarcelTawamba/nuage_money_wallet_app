@@ -1,5 +1,5 @@
 import AboutPage from 'screens/help/components/AboutPage';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 
 const exportConfigs = {
   menuTitleId: 'about',

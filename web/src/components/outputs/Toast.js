@@ -5,7 +5,7 @@ import { View } from 'components/layout/View';
 import MuiAlert from '@material-ui/lab/Alert';
 import Snackbar from '@material-ui/core/Snackbar';
 import en from 'config/locales/en';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 import { useToast } from 'components/contexts/ToastContext';
 import { useLanguage } from 'components/contexts/LanguageContext';
 

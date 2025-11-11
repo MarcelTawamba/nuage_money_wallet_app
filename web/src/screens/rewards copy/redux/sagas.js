@@ -4,7 +4,7 @@ import { all, call, put, takeEvery, select } from 'redux-saga/effects';
 import { FETCH_REWARDS_ASYNC, FETCH_CAMPAIGNS_ASYNC } from './actions';
 
 import { LOGOUT_USER } from 'redux/auth/actions';
-import { getCampaigns, getRewards, getNext } from 'util/rehive';
+import { getCampaigns, getRewards, getNext } from '@nuage/shared/utils/rehive';
 import { campaignsNextSelector, rewardsNextSelector } from './selectors';
 // import moment from 'moment';
 

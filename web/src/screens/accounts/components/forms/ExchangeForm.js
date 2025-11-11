@@ -2,9 +2,9 @@ import React, { Component } from 'react';
 import * as yup from 'yup';
 import { Formik } from 'formik';
 import AmountInput from 'screens/accounts/components/AmountInput';
-import { getCurrencyCode } from 'util/general';
+import { getCurrencyCode } from '@nuage/shared/utils/general';
 
-import { updateConversion } from 'util/rehive';
+import { updateConversion } from '@nuage/shared/utils/rehive';
 import * as Inputs from 'config/inputs';
 import Input from 'components/inputs/Input';
 

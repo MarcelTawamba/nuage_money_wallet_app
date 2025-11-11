@@ -2,8 +2,8 @@ import React, { useEffect } from 'react';
 import UAParser from 'ua-parser-js';
 
 import { makeStyles } from '@material-ui/core/styles';
-import { standardizeString, objectToArray } from 'util/general';
-import { getBusinessInvoiceLogs, createBusinessUser } from 'util/rehive';
+import { standardizeString, objectToArray } from '@nuage/shared/utils/general';
+import { getBusinessInvoiceLogs, createBusinessUser } from '@nuage/shared/utils/rehive';
 import Text from 'components/outputs/Text';
 import OutputList from 'components/lists/OutputList';
 import { useState } from 'react';

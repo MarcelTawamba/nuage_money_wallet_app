@@ -5,7 +5,7 @@ import Text from 'components/outputs/Text';
 import Modal from 'components/layout/Modal';
 import { Button } from 'components/inputs/Button';
 import WalletCard from '../currency/CurrencyCard';
-import { getCurrencyCode } from 'util/general';
+import { getCurrencyCode } from '@nuage/shared/utils/general';
 import { conversionRatesSelector } from 'screens/accounts/redux/selectors';
 import { useSelector } from 'react-redux';
 import CurrencyBadge from 'screens/accounts/components/currency/CurrencyBadge';

@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { makeStyles } from '@material-ui/core/styles';
 import Text from 'components/outputs/Text';
-import { objectToArray } from 'util/general';
+import { objectToArray } from '@nuage/shared/utils/general';
 import Tabs from './TabsNew';
 import { Box } from '@material-ui/core';
 import ChevronBackIcon from '@material-ui/icons/ChevronLeft';

@@ -1,4 +1,4 @@
-import { createUserToken, getUserTokens, deleteUserToken } from 'util/rehive';
+import { createUserToken, getUserTokens, deleteUserToken } from '@nuage/shared/utils/rehive';
 
 const defaultValues = {
   'password-new': '',

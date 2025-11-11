@@ -1,5 +1,5 @@
 import React from 'react';
-import { displayFormatDivisibility, standardizeString } from 'util/general';
+import { displayFormatDivisibility, standardizeString } from '@nuage/shared/utils/general';
 import CardLayout from 'components/card/CardLayout';
 import moment from 'moment';
 import { View } from 'components/layout/View';

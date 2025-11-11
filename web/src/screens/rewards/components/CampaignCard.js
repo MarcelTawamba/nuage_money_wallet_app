@@ -1,14 +1,14 @@
 import React, { useState, useRef, useLayoutEffect } from 'react';
 
 import { makeStyles } from '@material-ui/styles';
-import { displayFormatDivisibility, getCurrencyCode } from 'util/general';
+import { displayFormatDivisibility, getCurrencyCode } from '@nuage/shared/utils/general';
 import CardLayout from 'components/card/CardLayout';
 import moment from 'moment';
 import { View } from 'components/layout/View';
 import { Button } from 'components/inputs/Button';
 import Text from 'components/outputs/Text';
 import Title from 'components/outputs/Title';
-import { claimReward } from 'util/rehive';
+import { claimReward } from '@nuage/shared/utils/rehive';
 import { useToast } from 'components/contexts/ToastContext';
 import RewardPlaceholderImage from './images';
 import Hover from 'components/layout/Hover';

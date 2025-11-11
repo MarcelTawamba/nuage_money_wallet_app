@@ -4,7 +4,7 @@ import Lottie from 'react-lottie-player';
 import images from './images';
 import { replaceColor } from 'lottie-colorify';
 import { useTheme } from 'components/app/context';
-import { validateColor } from 'util/general';
+import { validateColor } from '@nuage/shared/utils/general';
 
 function LottieImage(props) {
   const {

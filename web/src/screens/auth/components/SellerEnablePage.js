@@ -1,13 +1,13 @@
 import React, { useState, useEffect } from 'react';
 import { useQuery } from 'react-query';
 import { View } from 'components/layout/View';
-import { getBusinessServiceSettings, getBusinesses } from 'util/rehive';
-import { getUserGroup } from 'util/general';
+import { getBusinessServiceSettings, getBusinesses } from '@nuage/shared/utils/rehive';
+import { getUserGroup } from '@nuage/shared/utils/general';
 import { checkBusinessGroup } from 'util/business';
 import { createSeller } from 'screens/products_admin/util/rehive';
 import ButtonList from 'components/lists/ButtonList';
 import Text from 'components/outputs/Text';
-import { useBusinessSettings } from 'hooks/businessAPI';
+import { useBusinessSettings } from '@nuage/shared/hooks/businessAPI';
 import Spinner from 'components/outputs/Spinner';
 
 export default function SellerEnablePage(props) {

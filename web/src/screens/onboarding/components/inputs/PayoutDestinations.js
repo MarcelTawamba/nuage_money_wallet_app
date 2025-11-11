@@ -18,7 +18,7 @@ import {
   concatCryptoAccount,
   objectToArray,
   sum,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 import TextField from 'components/inputs/TextField';
 import Info from 'components/outputs/Info';
 // import { Button } from 'components/inputs/Button';

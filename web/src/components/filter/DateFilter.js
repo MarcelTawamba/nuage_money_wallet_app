@@ -7,7 +7,7 @@ import MomentUtils from '@date-io/moment';
 import { DatePicker, MuiPickersUtilsProvider } from '@material-ui/pickers';
 import { dateFilterMap, parseFilters } from 'util/filters';
 import { useHistory } from 'react-router-dom';
-import { searchToObj } from 'util/general';
+import { searchToObj } from '@nuage/shared/utils/general';
 
 const DateFilter = props => {
   const { label, options, id, profile } = props;

@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { getExports } from 'util/rehive';
+import { getExports } from '@nuage/shared/utils/rehive';
 import Spinner from 'components/outputs/Spinner';
 import { makeStyles } from '@material-ui/styles';
 import ExportListItem from './ExportListItem';

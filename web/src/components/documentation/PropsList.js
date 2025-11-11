@@ -1,7 +1,7 @@
 import React from 'react';
 import { Typography, Box } from '@material-ui/core';
 import Text from 'components/outputs/Text';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 
 export default function PropsList(props) {
   const { item, variant = 'h3', title = 'Props' } = props;

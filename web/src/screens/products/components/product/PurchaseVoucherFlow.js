@@ -12,7 +12,7 @@ import {
   createOrderItemNew,
   createOrderPayment,
   getProducts,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import { fetchData } from 'redux/rehive/actions';
 import { walletsSelector } from 'screens/accounts/redux/selectors';
 // import Form from 'components/form';

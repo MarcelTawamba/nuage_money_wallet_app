@@ -1,8 +1,8 @@
 import React from 'react';
 import { View } from 'components/layout/View';
-import { getPaymentRequestTransactions } from 'util/rehive';
+import { getPaymentRequestTransactions } from '@nuage/shared/utils/rehive';
 import PaymentPending from 'components/outputs/PaymentPending';
-import { usePolling } from 'hooks/data';
+import { usePolling } from '@nuage/shared/hooks/data';
 
 export default function PaymentRequestPending(props) {
   const { setResult, result } = props;

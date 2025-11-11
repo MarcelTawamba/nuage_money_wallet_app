@@ -8,7 +8,7 @@ import FormControl from '@material-ui/core/FormControl';
 import Select from '@material-ui/core/Select';
 import Text from 'components/outputs/Text';
 import { Box } from '@material-ui/core';
-import { standardizeString, formatAmountString } from 'util/general';
+import { standardizeString, formatAmountString } from '@nuage/shared/utils/general';
 
 const useStyles = makeStyles(theme => ({
   input: {

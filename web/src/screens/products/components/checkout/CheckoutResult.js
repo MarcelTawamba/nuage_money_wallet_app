@@ -5,7 +5,7 @@ import { sum } from 'lodash';
 import { View } from 'components/layout/View';
 import { useConversion } from 'util/rates';
 import ButtonList from 'components/lists/ButtonList';
-import { formatAmountString } from 'util/general';
+import { formatAmountString } from '@nuage/shared/utils/general';
 import { conversionRatesSelector } from 'screens/accounts/redux/selectors';
 import Image from 'components/outputs/Image';
 import LottieImage from 'components/outputs/LottieImage';

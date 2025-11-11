@@ -8,8 +8,8 @@ import SimpleSelect from '@material-ui/core/Select';
 import { FormHelperText } from '@material-ui/core';
 import { makeStyles } from '@material-ui/styles';
 import Text from 'components/outputs/Text';
-import { standardizeString } from 'util/general';
-import useI18Language from 'hooks/useI18Language';
+import { standardizeString } from '@nuage/shared/utils/general';
+import useI18Language from '@nuage/shared/hooks/useI18Language';
 
 const useStyles = makeStyles(theme => ({
   root: {

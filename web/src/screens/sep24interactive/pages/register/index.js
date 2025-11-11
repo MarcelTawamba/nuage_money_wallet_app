@@ -12,12 +12,12 @@ import {
   initWithToken,
   register,
   setRefereeCode,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import FormikForm from 'components/inputs/FormikForm';
 import TermsLabel from 'screens/auth/components/TermsLabel';
 
 import { useConfiguration } from 'components/contexts/ConfigurationContext';
-import { parseUrl } from 'util/general';
+import { parseUrl } from '@nuage/shared/utils/general';
 import { getCode } from 'country-list';
 import { currentCompanyServicesSelector } from 'redux/auth/selectors';
 import { configProfileStateSelector } from 'redux/rehive/selectors';

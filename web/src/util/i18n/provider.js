@@ -1,9 +1,9 @@
 import React, { useEffect } from 'react';
 import { I18nextProvider } from 'react-i18next';
 import i18n from './i18n';
-import { servicesInit, getLocales } from 'util/rehive';
+import { servicesInit, getLocales } from '@nuage/shared/utils/rehive';
 import { useQuery } from 'react-query';
-import { arrayToObject } from 'util/general';
+import { arrayToObject } from '@nuage/shared/utils/general';
 import { uniq, merge } from 'lodash';
 import { localeKeys } from './locales';
 import { changeLanguage } from 'i18next';

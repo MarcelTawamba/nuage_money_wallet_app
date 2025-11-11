@@ -5,7 +5,7 @@ import Text from 'components/outputs/Text';
 import PageContent from './PageContent';
 // import { SimpleImg } from 'react-simple-img';
 import Badge from 'components/outputs/Badge';
-import { arrayToObject } from 'util/general';
+import { arrayToObject } from '@nuage/shared/utils/general';
 import PageButtons from 'components/layout/page/PageButtons';
 import Info from 'components/outputs/Info';
 import { View } from '../View';

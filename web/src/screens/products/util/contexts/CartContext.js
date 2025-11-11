@@ -7,14 +7,14 @@ import {
   getOrdersNew as getOrders,
   getOrderItemsNew as getOrderItems,
   deleteOrder,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import { useQueryClient, useQuery, useMutation } from 'react-query';
 import { useSelector } from 'react-redux';
 import { primaryCurrenciesSelector } from 'screens/accounts/redux/selectors';
 import { configProductSelector } from 'redux/rehive/selectors';
 import { useToast } from 'components/contexts/ToastContext';
 import { useHistory } from 'react-router-dom';
-import { paramsToObj } from 'util/general';
+import { paramsToObj } from '@nuage/shared/utils/general';
 
 const CartContext = React.createContext({
   cart: null,

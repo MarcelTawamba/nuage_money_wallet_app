@@ -1,7 +1,7 @@
 import React, { useRef, useState, useEffect } from 'react';
 import { get } from 'lodash';
 
-import { submitOTP, resendVerification, getProfile } from 'util/rehive';
+import { submitOTP, resendVerification, getProfile } from '@nuage/shared/utils/rehive';
 import { Toast } from 'native-base';
 import { Spinner, View, Text, CodeInput, Button } from 'components';
 import ErrorOutput from 'components/outputs/ErrorOutput';

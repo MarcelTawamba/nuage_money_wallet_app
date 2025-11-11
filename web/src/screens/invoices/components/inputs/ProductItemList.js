@@ -7,11 +7,11 @@ import {
   calculateInvoiceTotal,
   displayFormatDivisibility,
   getCurrencyCode,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 import { useFieldArray, Controller, useFormContext } from 'react-hook-form';
 import Input from 'components/inputs';
 import Spinner from 'components/outputs/Spinner';
-import { getProducts } from 'util/rehive';
+import { getProducts } from '@nuage/shared/utils/rehive';
 import { Box, TextField } from '@material-ui/core';
 import { Autocomplete, createFilterOptions } from '@material-ui/lab';
 import { formatPriceString } from 'screens/products/util/products';

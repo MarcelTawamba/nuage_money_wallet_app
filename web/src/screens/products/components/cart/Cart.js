@@ -5,11 +5,11 @@ import EmptyListMessage from 'components/lists/EmptyListMessage';
 import Spinner from 'components/outputs/Spinner';
 import CartItem from './CartItem';
 import Text from 'components/outputs/Text';
-import { displayFormatDivisibility } from 'util/general';
+import { displayFormatDivisibility } from '@nuage/shared/utils/general';
 
 import ErrorOutput from 'components/outputs/Error';
 import { Button } from 'components/inputs/Button';
-import { deleteOrder } from 'util/rehive';
+import { deleteOrder } from '@nuage/shared/utils/rehive';
 
 const Cart = props => {
   const {

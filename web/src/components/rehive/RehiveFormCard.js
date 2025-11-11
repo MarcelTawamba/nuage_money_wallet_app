@@ -1,10 +1,10 @@
 import React, { Component } from 'react';
-import { resendVerification } from 'util/rehive';
+import { resendVerification } from '@nuage/shared/utils/rehive';
 import { View } from 'components/layout/View';
 import Card from 'components/card/Card';
 import { RehiveForm } from './RehiveForm';
 // import Inputs from 'config/inputs';
-import { safe } from 'util/general';
+import { safe } from '@nuage/shared/utils/general';
 import CardLayout from 'components/card/CardLayout';
 
 class RehiveFormCard extends Component {

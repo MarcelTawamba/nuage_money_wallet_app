@@ -6,7 +6,7 @@ import {
   paramsToObj,
   paramsToSearch,
   removeEmptyFields,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 import FilterBarOption from './FilterBarOption';
 import FilterLayout from './FilterLayout';
 import { useHistory } from 'react-router-dom';

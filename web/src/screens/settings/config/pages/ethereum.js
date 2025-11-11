@@ -1,8 +1,8 @@
-import { concatCryptoAccount } from 'util/general';
+import { concatCryptoAccount } from '@nuage/shared/utils/general';
 import { statusText } from 'screens/settings/util';
 import { EMPTY_CRYPTO_MAINNET, EMPTY_CRYPTO_TESTNET } from 'config/empty';
 
-import { updateItem } from 'util/rehive';
+import { updateItem } from '@nuage/shared/utils/rehive';
 import FormList from 'screens/settings/components/FormList';
 
 export const formConfig = props => {

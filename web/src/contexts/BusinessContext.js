@@ -1,11 +1,11 @@
 import React, { useContext, useState, useEffect, useMemo } from 'react';
 import { useQuery } from 'react-query';
-import { getBusinesses, getBusinessServiceSettings } from 'util/rehive';
+import { getBusinesses, getBusinessServiceSettings } from '@nuage/shared/utils/rehive';
 import { useRehiveContext } from './RehiveContext';
-import { arrayToObject } from 'util/general';
+import { arrayToObject } from '@nuage/shared/utils/general';
 import { checkBusinessGroup } from 'util/business';
 import { useHistory } from 'react-router';
-import { useBusinessSettings } from 'hooks/businessAPI';
+import { useBusinessSettings } from '@nuage/shared/hooks/businessAPI';
 
 const initialContext = {
   businesses: [],

@@ -1,4 +1,4 @@
-import { updateItem, deleteItem } from 'util/rehive';
+import { updateItem, deleteItem } from '@nuage/shared/utils/rehive';
 
 export async function createData(values, control, props) {
   const { itemId, onSuccess, pageId, showToast } = props;

@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
-import { concatBankAccount } from 'util/general';
+import { concatBankAccount } from '@nuage/shared/utils/general';
 import { statusText } from 'screens/settings/util';
 import { EMPTY_BANK_ACCOUNT } from 'config/empty';
 import Inputs from '../../components/inputs';
@@ -12,7 +12,7 @@ import {
   getBankAccounts,
   getBankAccountsByFilter,
   deleteItem,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import { getCode, getName } from 'country-list';
 import { BankAccountForm } from 'screens/settings/components/BankAccountForm';
 // Import required components for styling

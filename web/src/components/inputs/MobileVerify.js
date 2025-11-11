@@ -6,7 +6,7 @@ import Text from 'components/outputs/Text';
 import Modal from 'components/layout/Modal';
 import ButtonList from 'components/lists/ButtonList';
 import Image from 'components/outputs/Image';
-import { createMobile, resendVerification, submitOTP } from 'util/rehive';
+import { createMobile, resendVerification, submitOTP } from '@nuage/shared/utils/rehive';
 import { useToast } from 'components/contexts/ToastContext';
 import MobileInput from './PhoneInput';
 import OTPInput from './OTPInput';

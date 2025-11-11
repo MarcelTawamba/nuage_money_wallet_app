@@ -6,8 +6,8 @@ import VisibilityOff from '@material-ui/icons/VisibilityOff';
 import ToggleIcon from 'material-ui-toggle-icon';
 import TextField from './TextField';
 import { View } from 'components/layout/View';
-import useCapsLock from 'hooks/capsLock';
-import useCapsLockField from 'hooks/useCapsLockField';
+import useCapsLock from '@nuage/shared/hooks/capsLock';
+import useCapsLockField from '@nuage/shared/hooks/useCapsLockField';
 
 const Password = forwardRef((props, ref) => {
   const [showPassword, setShowPassword] = useState(false);

@@ -1,5 +1,5 @@
 import Amplitude from 'amplitude-js';
-import { getEnvVar } from '../utils/env';
+import { getEnvVar } from '@nuage/shared/utils/env';
 
 let disable = true;
 let isInitialized = false;

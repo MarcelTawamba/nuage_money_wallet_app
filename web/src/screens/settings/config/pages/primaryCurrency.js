@@ -1,4 +1,4 @@
-import { setActiveCurrency } from 'util/rehive';
+import { setActiveCurrency } from '@nuage/shared/utils/rehive';
 import Inputs from '../../components/inputs';
 import { fetchAccounts } from 'screens/accounts/redux/actions';
 

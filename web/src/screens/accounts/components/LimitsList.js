@@ -5,7 +5,7 @@ import {
   standardizeString,
   getCurrencyCode,
   displayFormatDivisibility,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 
 const lang = {
   max: 'Maximum',

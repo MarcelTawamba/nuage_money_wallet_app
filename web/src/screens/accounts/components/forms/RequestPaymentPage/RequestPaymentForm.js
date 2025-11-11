@@ -3,8 +3,8 @@ import { Formik, Form } from 'formik';
 import { Button } from 'components/inputs/Button';
 import { View } from 'components/layout/View';
 import { isEmail, isMobile } from 'util/validation';
-import { createPaymentRequest } from 'util/rehive';
-import { formatAmountString, cleanMobile } from 'util/general';
+import { createPaymentRequest } from '@nuage/shared/utils/rehive';
+import { formatAmountString, cleanMobile } from '@nuage/shared/utils/general';
 import { calculateRate } from 'util/rates';
 import Text from 'components/outputs/Text';
 import PageContent from 'components/layout/page/PageContent';
@@ -15,7 +15,7 @@ import AmountInput from '../../AmountInput';
 import Input from 'components/inputs/Input';
 import ConfirmModal from 'components/layout/ConfirmModal';
 import Big from 'big.js';
-import { toDivisibility } from 'util/general';
+import { toDivisibility } from '@nuage/shared/utils/general';
 
 export default function PaymentRequestForm(props) {
   const {

@@ -20,7 +20,7 @@ import {
   deleteMfaAuthenticator,
   createMFAAuthenticator,
   getMFAAuthenticators,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import ResponsiveFlexBox from 'components/layout/ResponsiveFlexBox';
 import QR from 'components/outputs/QR';
 

@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useMemo } from 'react';
 import { makeStyles } from '@material-ui/styles';
-import { formatAmountString } from 'util/general';
+import { formatAmountString } from '@nuage/shared/utils/general';
 import { useTheme as useMuiTheme } from '@material-ui/core/styles';
 import { useMediaQuery } from '@material-ui/core';
 import moment from 'moment';

@@ -1,5 +1,5 @@
 import { EMPTY_PASSWORD } from 'config/empty';
-import { changePassword } from 'util/rehive';
+import { changePassword } from '@nuage/shared/utils/rehive';
 
 const formConfig = props => {
   const { authConfig } = props?.reduxContext ?? {};

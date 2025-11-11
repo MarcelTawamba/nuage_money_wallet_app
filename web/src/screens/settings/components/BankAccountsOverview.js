@@ -2,7 +2,7 @@ import React from 'react';
 import { SettingsOverviewItem } from 'components/layout/SettingsOverviewSection';
 
 /* util */
-import { concatCryptoAccount } from 'util/general';
+import { concatCryptoAccount } from '@nuage/shared/utils/general';
 
 export default function BankAccountsOverview(props) {
   const { item, handleStateChange, page } = props;

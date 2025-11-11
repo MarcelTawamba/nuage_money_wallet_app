@@ -28,8 +28,8 @@ import { fetchData } from 'redux/rehive/actions';
 
 /* components */
 import Head from './Head';
-import { initWithoutToken, initWithToken, verifyToken } from 'util/rehive';
-import { parseUrl } from 'util/general';
+import { initWithoutToken, initWithToken, verifyToken } from '@nuage/shared/utils/rehive';
+import { parseUrl } from '@nuage/shared/utils/general';
 import { ThemeProvider } from './context';
 import ErrorBoundary from '../error/ErrorBoundary';
 import { SplashScreen } from '../rehive/SplashScreen';

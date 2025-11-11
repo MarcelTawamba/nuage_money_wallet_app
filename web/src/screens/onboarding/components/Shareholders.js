@@ -5,7 +5,7 @@ import { View } from 'components/layout/View';
 import { Formik, Form } from 'formik';
 import { FormikFields } from 'components/inputs/FormikForm';
 import { Button } from 'components/inputs/Button';
-import { createBusinessDocument } from 'util/rehive';
+import { createBusinessDocument } from '@nuage/shared/utils/rehive';
 import Skeleton from '@material-ui/lab/Skeleton';
 import lang from 'screens/profile/config/profile_en.json';
 import moment from 'moment';

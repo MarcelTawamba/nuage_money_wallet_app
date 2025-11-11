@@ -9,7 +9,7 @@ import PageButtons from 'components/layout/page/PageButtons';
 
 import * as Inputs from 'config/inputs';
 import Input from 'components/inputs/Input';
-import { setStellarUsername } from 'util/rehive';
+import { setStellarUsername } from '@nuage/shared/utils/rehive';
 
 async function submitUsername(
   formikProps,

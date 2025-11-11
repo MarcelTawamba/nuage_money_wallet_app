@@ -6,7 +6,7 @@ import Date from './Date';
 import { Box, InputAdornment } from '@material-ui/core';
 import * as inputConfigs from 'config/inputs';
 import en from 'config/locales/en';
-import { standardizeString, mapOptions } from 'util/general';
+import { standardizeString, mapOptions } from '@nuage/shared/utils/general';
 import RadioSelector from './RadioSelectorNew';
 import Password from './Password';
 import Selector from './SelectorRHF';

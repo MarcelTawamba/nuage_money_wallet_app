@@ -5,7 +5,7 @@ import {
   paramsToObj,
   formatDecimals,
   getCurrencyCode,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 import ChevronBackIcon from '@material-ui/icons/ChevronLeft';
 import IconButton from 'components/inputs/IconButton';
 import Text from 'components/outputs/Text';

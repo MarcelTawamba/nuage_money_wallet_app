@@ -8,7 +8,7 @@ import Hidden from '@material-ui/core/Hidden';
 import NoSsr from '@material-ui/core/NoSsr';
 import { makeStyles, withStyles } from '@material-ui/core/styles';
 import { Toolbar, Typography } from '@material-ui/core';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 import {
   configOnboardingSelector,
   userProfileSelector,

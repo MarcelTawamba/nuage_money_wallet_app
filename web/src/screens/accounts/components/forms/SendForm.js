@@ -7,8 +7,8 @@ import { get } from 'lodash';
 
 import * as Inputs from 'config/inputs';
 import { getRecipientType, detectCryptoAddressType } from 'util/validation';
-import { createCryptoTransfer, createTransfer, createDebit } from 'util/rehive';
-import { getCurrencyCode, arrayToPlaceholder, toDivisibility } from 'util/general';
+import { createCryptoTransfer, createTransfer, createDebit } from '@nuage/shared/utils/rehive';
+import { getCurrencyCode, arrayToPlaceholder, toDivisibility } from '@nuage/shared/utils/general';
 import { View } from 'components/layout/View';
 import Text from 'components/outputs/Text';
 

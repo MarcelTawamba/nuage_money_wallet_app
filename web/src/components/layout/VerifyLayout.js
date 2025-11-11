@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 
-import { resendVerification, fetchItem, submitOTP } from 'util/rehive';
+import { resendVerification, fetchItem, submitOTP } from '@nuage/shared/utils/rehive';
 // import { useToast } from 'util/contexts/toast';
 // import CodeInput from 'components/inputs/CodeInput';
 import { View } from './View';

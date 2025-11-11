@@ -8,7 +8,7 @@ import Text from 'components/outputs/Text';
 import Card from 'components/card/Card';
 import CurrencyBadge from 'screens/accounts/components/currency/CurrencyBadge';
 import { walletsSelector, conversionRatesSelector } from 'screens/accounts/redux/selectors';
-import { addCommas, getCurrencyCode, displayFormatDivisibility } from 'util/general';
+import { addCommas, getCurrencyCode, displayFormatDivisibility } from '@nuage/shared/utils/general';
 import { useConversion } from 'util/rates';
 import Skeleton from '@material-ui/lab/Skeleton';
 

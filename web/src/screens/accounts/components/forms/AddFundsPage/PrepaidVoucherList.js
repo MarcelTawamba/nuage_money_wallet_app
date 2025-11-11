@@ -3,10 +3,10 @@ import { get } from 'lodash';
 import Grid from '@material-ui/core/Grid';
 import makeStyles from '@material-ui/styles/makeStyles';
 
-import { objectToArray } from 'util/general';
+import { objectToArray } from '@nuage/shared/utils/general';
 import Text from 'components/outputs/Text';
 import ErrorOutput from 'components/outputs/Error';
-import { formatAmountString } from 'util/general';
+import { formatAmountString } from '@nuage/shared/utils/general';
 
 const PrepaidVoucherList = props => {
   let { items, formikProps, config, currency, children } = props;

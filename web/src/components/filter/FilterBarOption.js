@@ -6,7 +6,7 @@ import StartDateFilterBarOption from './StartDateFilterBarOption';
 import DateRangeFilter from './DateRangeFilter';
 import { formatValue } from 'util/filters';
 import { isEmpty } from 'lodash';
-import useI18Language from 'hooks/useI18Language';
+import useI18Language from '@nuage/shared/hooks/useI18Language';
 
 function FilterBarOption(props) {
   const { getI18Translation } = useI18Language();

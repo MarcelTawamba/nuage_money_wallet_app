@@ -6,7 +6,7 @@ import {
   addCommas,
   getCurrencyCode,
   displayFormatDivisibility,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 import MuiListItem from '@material-ui/core/ListItem';
 import Chip from 'components/inputs/Chip';
 import CurrencyBadge from 'screens/accounts/components/currency/CurrencyBadge';

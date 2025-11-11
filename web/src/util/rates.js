@@ -1,14 +1,14 @@
 import { useMemo } from 'react';
 import { chunk, get } from 'lodash';
 import moment from 'moment';
-import { getConversionRate, getConversionRateSnapshots } from './rehive';
+import { getConversionRate, getConversionRateSnapshots } from '@nuage/shared/utils/rehive';
 import {
   formatDecimals,
   formatDivisibility,
   formatAmountString,
   getCurrencyCode,
   addCommas,
-} from './general';
+} from '@nuage/shared/utils/general';
 import Big from 'big.js';
 import { useQuery, useQueries } from 'react-query';
 

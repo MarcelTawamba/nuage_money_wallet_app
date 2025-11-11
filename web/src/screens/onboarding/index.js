@@ -7,7 +7,7 @@ import { useSelector } from 'react-redux';
 import lang from './config/locales';
 import BusinessOnboarding from './business_onboarding/pages/index';
 import { useHistory } from 'react-router-dom';
-import { useKYCLink } from 'hooks/bridgeAPI';
+import { useKYCLink } from '@nuage/shared/hooks/bridgeAPI';
 import { SplashScreen } from 'components/rehive/SplashScreen';
 
 export default function Onboarding(props) {

@@ -4,8 +4,8 @@ import { Button } from 'components/inputs/Button';
 import Text from 'components/outputs/Text';
 import { makeStyles } from '@material-ui/core/styles';
 import Icon from 'components/outputs/Icon';
-import { useRehive } from 'hooks/rehive';
-import { useCountdown } from 'hooks/general';
+import { useRehive } from '@nuage/shared/hooks/rehive';
+import { useCountdown } from '@nuage/shared/hooks/general';
 
 function ThrottlingScreen(props) {
   const classes = useStyles(props);

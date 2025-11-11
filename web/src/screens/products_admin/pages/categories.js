@@ -3,7 +3,7 @@ import {
   updateProductCategoryAdmin,
   createProductCategoryAdmin,
   deleteProductCategoryAdmin,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import Inputs from '../components/inputs';
 import CategoryCard from 'screens/products/components/product/CategoryCard';
 

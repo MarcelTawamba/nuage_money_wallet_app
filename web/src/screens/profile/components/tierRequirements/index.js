@@ -9,16 +9,16 @@ import TierRequirements from './TierRequirements';
 import EmptyListMessage from 'components/lists/EmptyListMessage';
 import Tabs from 'components/menu/Tabs';
 import TierLimitsList from './TierLimitsList';
-import { useRehive } from 'hooks/rehive';
+import { useRehive } from '@nuage/shared/hooks/rehive';
 import IncreaseKycLimitCard from '../IncreaseKycLimitCard';
-import { useFetchMultiTierRequirementSets } from 'hooks/tierRequirementAPI';
+import { useFetchMultiTierRequirementSets } from '@nuage/shared/hooks/tierRequirementAPI';
 import { getTierConfiguration } from 'screens/onboarding/config';
-import { useFetchDocumentTypes } from 'hooks/documentAPI';
+import { useFetchDocumentTypes } from '@nuage/shared/hooks/documentAPI';
 import Text from 'components/outputs/Text';
 import TierAccordion from './TierAccordion';
 import { isRequirementMet } from './TierRequirement';
 
-import { useFetchTierLimits } from 'hooks/groupAPI';
+import { useFetchTierLimits } from '@nuage/shared/hooks/groupAPI';
 const tabs = [
   { label: 'requirements', value: 'requirements' },
   { label: 'limits', value: 'limits' },

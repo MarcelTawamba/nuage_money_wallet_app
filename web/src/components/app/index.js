@@ -45,8 +45,8 @@ import {
   verifyToken,
   getPublicCompany,
   getCompanyAppConfig,
-} from 'util/rehive';
-import { parseUrl } from 'util/general';
+} from '@nuage/shared/utils/rehive';
+import { parseUrl } from '@nuage/shared/utils/general';
 import { ThemeProvider } from './context';
 import ErrorBoundary from '../error/ErrorBoundary';
 import { SplashScreen } from '../rehive/SplashScreen';

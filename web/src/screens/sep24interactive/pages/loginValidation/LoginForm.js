@@ -6,7 +6,7 @@ import { onAuthSuccess } from 'redux/auth/actions';
 import { configAuthSelector } from 'redux/rehive/selectors';
 import { get } from 'lodash';
 import { login, resetPassword, verifyMFA } from 'screens/checkout/util/rehive';
-import { initWithoutToken, initWithToken } from 'util/rehive';
+import { initWithoutToken, initWithToken } from '@nuage/shared/utils/rehive';
 import Form from 'components/form';
 import { useForm } from 'react-hook-form';
 import { Box } from '@material-ui/core';

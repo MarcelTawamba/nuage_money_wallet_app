@@ -4,7 +4,7 @@ import {
   getUserTokens,
   deleteUserToken,
   getBusinessTransactions,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import { dataMachine } from 'util/machines/DataMachine';
 import PayoutDetailHeader from '../../components/Documentation';
 

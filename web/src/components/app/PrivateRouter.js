@@ -21,20 +21,20 @@ import AppMenu from './AppMenu';
 import {
   getBusinessServiceSettings,
   getProductServiceSettings,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import { Providers } from 'contexts';
 import ThrottlingScreen from './ThrottlingScreen';
-import { useBusinessSettings } from 'hooks/businessAPI';
-import { isAdmin } from 'util/general';
+import { useBusinessSettings } from '@nuage/shared/hooks/businessAPI';
+import { isAdmin } from '@nuage/shared/utils/general';
 import { checkBusinessGroup } from 'util/business';
 import { useBusiness } from 'contexts';
-import { useAddressesFetch } from 'hooks/addressAPI';
-import { useDocumentsFetch, useFetchDocumentTypes } from 'hooks/documentAPI';
-import { useFetchMultiTierRequirementSets, useFetchActiveTier } from 'hooks/tierRequirementAPI';
+import { useAddressesFetch } from '@nuage/shared/hooks/addressAPI';
+import { useDocumentsFetch, useFetchDocumentTypes } from '@nuage/shared/hooks/documentAPI';
+import { useFetchMultiTierRequirementSets, useFetchActiveTier } from '@nuage/shared/hooks/tierRequirementAPI';
 import { getTierConfiguration } from 'screens/onboarding/config';
 import businessFormConfig from 'screens/onboarding/config/business';
 import { validateRequiredFieldsCompletionHome } from 'screens/onboarding/util';
-import { useKYCLink } from 'hooks/bridgeAPI';
+import { useKYCLink } from '@nuage/shared/hooks/bridgeAPI';
 import { currentCompanyServicesSelector, appLoadedSelector } from 'redux/auth/selectors';
 
 // Lazy load components without try-catch to avoid page refresh on error

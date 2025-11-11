@@ -12,7 +12,7 @@ import QR from 'components/outputs/QR';
 import { generateReceive } from 'screens/accounts/util/receive';
 import IconButton from 'components/inputs/IconButton';
 
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 import Icon from 'components/outputs/Icon';
 import AccountCircleIcon from '@material-ui/icons/AccountCircle';
 import RecipientButtons from '../RecipientButtons';

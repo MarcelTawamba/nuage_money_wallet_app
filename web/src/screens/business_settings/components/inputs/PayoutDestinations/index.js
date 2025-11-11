@@ -13,7 +13,7 @@ import {
   concatCryptoAccount,
   objectToArray,
   sum,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 import EmptyListMessage from 'components/lists/EmptyListMessage';
 import IconButton from 'components/inputs/IconButton';
 import Info from 'components/outputs/Info';

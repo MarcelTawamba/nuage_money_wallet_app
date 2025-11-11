@@ -6,7 +6,7 @@ import BackButton from 'components/inputs/BackButton';
 import PageContent from 'components/layout/page/PageContent';
 import { View } from 'components/layout/View';
 import OutputList from 'components/lists/OutputList';
-import { formatTime, standardizeString } from 'util/general';
+import { formatTime, standardizeString } from '@nuage/shared/utils/general';
 import { Button } from 'components/inputs/Button';
 
 export default function Businesses(props) {

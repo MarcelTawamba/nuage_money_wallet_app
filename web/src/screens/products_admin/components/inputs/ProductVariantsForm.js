@@ -17,7 +17,7 @@ import {
   formatDivisibility,
   arrayToObject,
   multiplyDivisibility,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 import { walletsSelector } from 'screens/accounts/redux/selectors';
 import { useSelector } from 'react-redux';
 

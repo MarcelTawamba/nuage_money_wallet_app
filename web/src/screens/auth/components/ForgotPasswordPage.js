@@ -1,7 +1,7 @@
 import React from 'react';
 import * as authInputs from 'config/inputs';
 import * as yup from 'yup';
-import { resetPassword } from 'util/rehive';
+import { resetPassword } from '@nuage/shared/utils/rehive';
 import FormikForm from 'components/inputs/FormikForm';
 import { validateEmail } from 'util/validation';
 

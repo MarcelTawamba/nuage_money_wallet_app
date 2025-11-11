@@ -3,7 +3,7 @@ import Layout from './Layout';
 import PageLayout from '../Page';
 import { useToast } from 'components/contexts/ToastContext';
 import Header from './Header';
-import { parseScreenUrl, calculateInvoiceTotal } from 'util/general';
+import { parseScreenUrl, calculateInvoiceTotal } from '@nuage/shared/utils/general';
 import { useForm } from 'react-hook-form';
 import Modal from 'components/layout/Modal';
 import ReceiptPage from 'screens/checkout/pages/ReceiptPage';

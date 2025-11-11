@@ -9,7 +9,7 @@ import { currentCompanySelector, authUserSelector } from 'redux/auth/selectors';
 import CheckCircleIcon from '@material-ui/icons/CheckCircle';
 import RadioButtonUncheckedIcon from '@material-ui/icons/RadioButtonUnchecked';
 import { makeStyles } from '@material-ui/core/styles';
-import { useKYCLink } from 'hooks/bridgeAPI';
+import { useKYCLink } from '@nuage/shared/hooks/bridgeAPI';
 import { useHistory, useLocation } from 'react-router-dom';
 import Spinner from 'components/outputs/Spinner';
 import SyncIcon from '@material-ui/icons/Sync';
@@ -22,8 +22,8 @@ import { userTierSelector } from 'screens/accounts/redux/selectors';
 import { intersection, get } from 'lodash';
 import { SplashScreen } from 'components/rehive/SplashScreen';
 import Info from 'components/outputs/Info';
-import { useFetchActiveTier } from 'hooks/tierRequirementAPI';
-import { isAdmin } from 'util/general';
+import { useFetchActiveTier } from '@nuage/shared/hooks/tierRequirementAPI';
+import { isAdmin } from '@nuage/shared/utils/general';
 
 const useStyles = makeStyles(theme => ({
   stepContainer: {

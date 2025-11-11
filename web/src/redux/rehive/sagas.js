@@ -3,7 +3,7 @@ import { get, uniq } from 'lodash';
 
 import { FETCH_DATA_ASYNC } from './actions';
 
-import * as Rehive from 'util/rehive';
+import * as Rehive from '@nuage/shared/utils/rehive';
 import {
   currentCompanyServicesSelector,
   authUserSelector,

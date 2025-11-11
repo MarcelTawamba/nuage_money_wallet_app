@@ -10,7 +10,7 @@ import IconButton from 'components/inputs/IconButton';
 import { Button } from 'components/inputs/Button';
 import ReactJson from 'react-json-view';
 import en from 'config/locales/en';
-import { standardizeString, getCurrencyCode } from 'util/general';
+import { standardizeString, getCurrencyCode } from '@nuage/shared/utils/general';
 import Markdown from './Markdown';
 import Spinner from 'components/outputs/Spinner';
 import { useTranslation } from 'react-i18next';

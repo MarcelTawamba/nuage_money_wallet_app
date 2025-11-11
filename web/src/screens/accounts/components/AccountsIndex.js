@@ -6,7 +6,7 @@ import CardList from 'components/card/CardList';
 import CurrencyCard from './currency/CurrencyCard';
 import CurrencyCardSkeleton from './currency/CurrencyCardSkeleton';
 import AccountDefinitionCard from './account/AccountCard';
-import { objectToArray, standardizeString } from 'util/general';
+import { objectToArray, standardizeString } from '@nuage/shared/utils/general';
 import { calculateAccountTotal } from '../util/accounts';
 import { View } from 'components/layout/View';
 import { Button } from 'components/inputs/Button';

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { SectionList } from 'react-native-web';
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 import SectionListHeader from 'components/lists/SectionListHeader';
 
 import NotificationManageListItem from './NotificationManageListItem';

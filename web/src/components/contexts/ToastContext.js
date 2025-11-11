@@ -1,4 +1,4 @@
-import useI18Language from 'hooks/useI18Language';
+import useI18Language from '@nuage/shared/hooks/useI18Language';
 import React, { useContext, useState } from 'react';
 
 const ToastContext = React.createContext({

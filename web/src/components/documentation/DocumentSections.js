@@ -6,7 +6,7 @@ import SectionList from './SectionList';
 
 import ConfigList from './ConfigList';
 
-import { standardizeString } from 'util/general';
+import { standardizeString } from '@nuage/shared/utils/general';
 import Resource from './Resource';
 import Component from './Component';
 import Feature from './FeatureItem';

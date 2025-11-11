@@ -10,7 +10,7 @@ import {
   multiplyDivisibility,
   sum,
   toDivisibility,
-} from 'util/general';
+} from '@nuage/shared/utils/general';
 import InvoiceDetailHeader from '../components/InvoiceDetailHeader';
 import InvoiceDetail from '../components/InvoiceDetail';
 import InvoiceModal from '../components/InvoiceModal';
@@ -26,7 +26,7 @@ import {
   getBusinessInvoice,
   createBusinessUser,
   notifyInvoice,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import CustomerSection from '../components/CustomerSection';
 import Big from 'big.js';
 

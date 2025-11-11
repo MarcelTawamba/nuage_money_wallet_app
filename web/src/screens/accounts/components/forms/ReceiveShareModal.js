@@ -5,7 +5,7 @@ import { makeStyles } from '@material-ui/styles';
 import Text from 'components/outputs/Text';
 import { MyCheckbox } from 'components/inputs/Input';
 import ButtonList from 'components/lists/ButtonList';
-import { copyToClipboard } from 'util/general';
+import { copyToClipboard } from '@nuage/shared/utils/general';
 import PageContent from 'components/layout/page/PageContent';
 import { useToast } from 'components/contexts/ToastContext';
 

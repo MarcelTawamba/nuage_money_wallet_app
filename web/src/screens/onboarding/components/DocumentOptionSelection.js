@@ -4,7 +4,7 @@ import { View } from 'components/layout/View';
 import Text from 'components/outputs/Text';
 import RadioSelector from 'components/inputs/RadioSelector';
 import CheckboxList from 'components/inputs/CheckboxList';
-import { useDocumentsFetch } from 'hooks/documentAPI';
+import { useDocumentsFetch } from '@nuage/shared/hooks/documentAPI';
 import {
   DocumentPreviewModal,
   STATUS_COLORS,

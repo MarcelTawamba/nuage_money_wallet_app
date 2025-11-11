@@ -5,8 +5,8 @@ import {
   conversionRatesSelector,
   walletsSelector,
 } from 'screens/accounts/redux/selectors';
-import { toDivisibility, sum, standardizeString } from 'util/general';
-import { createInvoiceRefund, getBusinessInvoice } from 'util/rehive';
+import { toDivisibility, sum, standardizeString } from '@nuage/shared/utils/general';
+import { createInvoiceRefund, getBusinessInvoice } from '@nuage/shared/utils/rehive';
 import InvoiceRefundError from './InvoiceRefundError';
 import InvoiceRefundSuccess from './InvoiceRefundSuccess';
 import InvoicePaidRefundForm from './InvoicePaidRefundForm';

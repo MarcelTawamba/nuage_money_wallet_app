@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useTheme } from 'components/app/context';
-import { convertToFormData } from 'util/methods';
+import { convertToFormData } from '@nuage/shared/utils/methods';
 import { useHistory } from 'react-router-dom';
 import {
   updateBusinessProfile,
@@ -15,11 +15,11 @@ import {
   updateBusinessCategories,
   deleteBusinessCategory,
   getBusinessCategories,
-} from 'util/rehive';
+} from '@nuage/shared/utils/rehive';
 import BusinessSettingsConfig from '../config';
 import { useSelector, useDispatch } from 'react-redux';
 import { walletsSelector } from 'screens/accounts/redux/selectors';
-import { snakeString } from 'util/general';
+import { snakeString } from '@nuage/shared/utils/general';
 import { omit, pick, difference, groupBy } from 'lodash';
 import momentTz from 'moment-timezone';
 import SettingsContainer from '../components/SettingsContainer';

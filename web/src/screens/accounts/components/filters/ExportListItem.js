@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import Text from 'components/outputs/Text';
-import { getExport } from 'util/rehive';
+import { getExport } from '@nuage/shared/utils/rehive';
 import Spinner from 'components/outputs/Spinner';
 import { makeStyles } from '@material-ui/styles';
 import moment from 'moment';
